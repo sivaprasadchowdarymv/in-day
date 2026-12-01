@@ -1,0 +1,7 @@
+streamlit>=1.40
+yfinance>=0.2.54
+pandas>=2.0
+numpy
+pytesseract>=0.3.10
+pillow>=10.0
+requests>=2.31

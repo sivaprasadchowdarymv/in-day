@@ -1,0 +1,1444 @@
+"""
+premarket_agent.py — Intraday Premarket Watchlist Agent (NSE)
+=============================================================
+Reads premarket-report screenshots (e.g. "STOCKS IN NEWS", F&O ban, GIFT Nifty,
+FII/DII, ADR cards), parses them, scores every stock on news sentiment x
+materiality x liquidity x market tone, and ranks a top-N intraday watchlist with
+trade plans. After 09:30 IST it computes live Opening-Range + VWAP signals.
+
+Research / paper-trading aid only. It never places orders.
+
+Run:   streamlit run streamlit_app.py
+CLI:   python streamlit_app.py shot1.jpg shot2.jpg ... [--news] [--offline]
+       python streamlit_app.py --news          (top-20 news + watchlist from free sources only)
+Cloud: push this folder to GitHub -> share.streamlit.io -> New app -> streamlit_app.py
+
+Deps:  pip install streamlit yfinance pandas pytesseract pillow
+       + Tesseract binary  (Ubuntu: sudo apt install tesseract-ocr ;
+         Windows: UB-Mannheim installer, then set TESSERACT_CMD below or in env)
+"""
+from __future__ import annotations
+
+import difflib
+import io
+import math
+import os
+import re
+import sys
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
+
+import pandas as pd
+
+IST = timezone(timedelta(hours=5, minutes=30))
+IMG_SEP = "<<<NEXT_IMAGE>>>"
+TESSERACT_CMD = os.environ.get("TESSERACT_CMD", "")  # e.g. C:\Program Files\Tesseract-OCR\tesseract.exe
+
+# --------------------------------------------------------------------------- #
+# 1. OCR
+# --------------------------------------------------------------------------- #
+def ocr_image(data: bytes) -> str:
+    """OCR one screenshot. Upscales + grayscales for better accuracy."""
+    import pytesseract
+    from PIL import Image, ImageOps
+
+    if TESSERACT_CMD:
+        pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
+    elif os.name == "nt" and os.path.exists(r"C:\Program Files\Tesseract-OCR\tesseract.exe"):
+        pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    img = Image.open(io.BytesIO(data)).convert("L")
+    if img.width < 1600:
+        s = 1600 / img.width
+        img = img.resize((int(img.width * s), int(img.height * s)))
+    # these reports are light text on dark background -> invert for tesseract
+    small = img.resize((50, 50))
+    if sum(small.getpixel((x, y)) for x in range(50) for y in range(50)) / 2500 < 110:
+        img = ImageOps.invert(img)
+    return pytesseract.image_to_string(img, config="--psm 4")
+
+
+# --------------------------------------------------------------------------- #
+# 2. Parsing
+# --------------------------------------------------------------------------- #
+@dataclass
+class NewsItem:
+    company: str
+    text: str
+    derived: bool = False          # True if extracted as a counter-party (e.g. stake target)
+
+
+@dataclass
+class MarketCues:
+    gift_nifty: float | None = None
+    gift_chg_pct: float | None = None   # signed; set from Nifty prev close or manually
+    gift_abs_pct: float | None = None   # unsigned, as OCR'd
+    fii_net: float | None = None
+    dii_net: float | None = None
+    fno_ban: list[str] = field(default_factory=list)
+    nasdaq_pct: float | None = None
+    sp500_pct: float | None = None
+    max_call_oi: float | None = None
+    max_put_oi: float | None = None
+    expiry_today: bool = False
+    ipos: list[str] = field(default_factory=list)
+
+
+SECTION_HEADERS = re.compile(
+    r"(STOCKS IN NEWS|WORLD MARKETS|IPO UPDATES|INDIAN ADR|F&O CUES|FIIs? ?& ?DIIs?|"
+    r"MAJOR GLOBAL EVENTS|STOCKS UNDER F&O BAN|IPO LISTING|IPO ALLOTMENT)",
+    re.I,
+)
+ENTRY_START = re.compile(
+    r"^\s*(?:[e•●·*¢©o]\s+)?([A-Z|][A-Za-z0-9&.'’\-|]*(?:\s+(?:[A-Z&(][A-Za-z0-9&.'’\-)]*|of|and|the|for|de|da)){0,6})\s*:\s+(.*)$"
+)
+NOT_COMPANY = {"nifty options", "nifty", "note", "source", "disclaimer", "ipo name"}
+OCR_FIX = {"|SW": "JSW", "|TC": "ITC", "|RCTC": "IRCTC", "|DFC": "IDFC", "|CICI": "ICICI"}
+
+
+def _clean_company(name: str) -> str:
+    for bad, good in OCR_FIX.items():
+        if name.startswith(bad):
+            name = good + name[len(bad):]
+    return re.sub(r"\s+", " ", name.replace("|", "I")).strip(" .-")
+
+
+def parse_news(text: str) -> list[NewsItem]:
+    """Extract 'Company: headline' bullets from every STOCKS IN NEWS block."""
+    items: list[NewsItem] = []
+    in_news, cur = False, None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        hdr = SECTION_HEADERS.search(line)
+        if hdr:
+            if cur:
+                items.append(cur)
+                cur = None
+            in_news = hdr.group(1).upper() == "STOCKS IN NEWS"
+            continue
+        if not in_news:
+            continue
+        if line == IMG_SEP or re.search(r"Join Stocks|Link in bio|minutes ago|See translation|"
+                                        r"Tradelogbook|^S\W?[WwUu]\W?[IiLl1|]\W?P\W?E", line, re.I):
+            if cur:
+                items.append(cur)
+                cur = None
+            in_news = False
+            continue
+        m = ENTRY_START.match(line)
+        if m and m.group(1).lower() not in NOT_COMPANY and len(m.group(1)) <= 60:
+            if cur:
+                items.append(cur)
+            cur = NewsItem(_clean_company(m.group(1)), m.group(2).strip())
+        elif cur:
+            cur.text += " " + line
+    if cur:
+        items.append(cur)
+
+    # derived counter-parties: "Acquires X shares of <Target> for Rs ..."
+    extra = []
+    for it in items:
+        t = re.search(r"shares of ([A-Z][A-Za-z&.' ]{2,50}?) (?:for|from|at)\b", it.text)
+        if t and re.search(r"acquir|buy|purchas|stake rises", it.text, re.I):
+            amt = deal_value_cr(it.text)
+            extra.append(NewsItem(t.group(1).strip(),
+                                  f"Promoter/parent {it.company} buys stake"
+                                  + (f" worth Rs {amt:g} crore" if amt else ""), derived=True))
+    # de-dup by company
+    seen, out = set(), []
+    for it in items + extra:
+        k = it.company.lower()
+        if k not in seen:
+            seen.add(k)
+            out.append(it)
+    return out
+
+
+def _num(s: str) -> float | None:
+    try:
+        return float(s.replace(",", ""))
+    except (ValueError, AttributeError):
+        return None
+
+
+def parse_cues(text: str, today: datetime | None = None) -> MarketCues:
+    c = MarketCues()
+    T = text
+    # FII / DII (OCR reads ₹ as %, €, ¢ ... so allow junk between label and number)
+    for lab, attr in (("F", "fii_net"), ("D", "dii_net")):
+        m = re.search(r"^\s*" + lab + r"[Il1|i]{1,3}[lsS]{0,2}\b[^\d+\-\n]{0,6}([+\-]\s?[\d,]+\.?\d*)\s*cr",
+                      T, re.M)
+        if m:
+            setattr(c, attr, _num(m.group(1).replace(" ", "")))
+    # US markets
+    for key, attr in (("Nasdaq", "nasdaq_pct"), ("S&P ?500", "sp500_pct")):
+        m = re.search(key + r"[^\n]*?([+\-]\d+\.\d+)%", T, re.I)
+        if m:
+            setattr(c, attr, float(m.group(1)))
+    # GIFT Nifty: first 5-digit level ~ 15k-40k on the Asian-markets line
+    m = re.search(r"(?:Gift\s*Nifty|NIKKEI|ASIAN MARKETS)[\s\S]{0,120}?\b(\d{2},\d{3}\.\d{2})", T, re.I)
+    if m:
+        v = _num(m.group(1))
+        if v and 15000 < v < 40000:
+            c.gift_nifty = v
+            # point change & % (sign is colour-coded in the image -> unknown here)
+            m2 = re.search(re.escape(m.group(1)) + r"[\s\S]{0,80}?\n\s*([\d.]+)\s+([\d.]+)%", T)
+            if m2:
+                c.gift_abs_pct = float(m2.group(2))  # magnitude only; sign is colour-coded
+    # F&O cues
+    m = re.search(r"Maximum\s+Call\s+Open\s+Interest\s+at\s+([\d,]+)", T, re.I)
+    c.max_call_oi = _num(m.group(1)) if m else None
+    m = re.search(r"Maximum\s+Put\s+Open\s+Interest\s+at\s+([\d,]+)", T, re.I)
+    c.max_put_oi = _num(m.group(1)) if m else None
+    today = today or datetime.now(IST)
+    m = re.search(r"\((\w{3})\.? ?(\d{1,2}) expiry\)", T)
+    if m:
+        try:
+            d = datetime.strptime(f"{m.group(2)} {m.group(1)} {today.year}", "%d %b %Y")
+            c.expiry_today = d.date() == today.date()
+        except ValueError:
+            pass
+    # F&O ban list: ALL-CAPS tokens after the header
+    m = re.search(r"F&O BAN([\s\S]{0,400})", T, re.I)
+    if m:
+        block = m.group(1)
+        block = block.split(IMG_SEP)[0]
+        toks = re.findall(r"^\s*(?:[e•●·*¢©o]\s+|\W{0,3})([A-Z][A-Z0-9&\-]{2,15})\W{0,2}$", block, re.M)
+        nse = load_nse_list()
+        valid = set(nse.SYMBOL) if nse is not None else None
+        c.fno_ban = [w for w in toks
+                     if (valid is None or w in valid)
+                     and not difflib.get_close_matches(w, ["SWIPE", "IPO", "GMP"], cutoff=0.6)]
+    # IPOs
+    c.ipos = sorted(set(re.findall(r"([A-Z][a-z]+\s?[A-Z][a-z]+)\s?IPO", T)))
+    return c
+
+
+# --------------------------------------------------------------------------- #
+# 3. News scoring (rule lexicon — transparent and tweakable)
+# --------------------------------------------------------------------------- #
+# (pattern, score, tag). Positive = bullish. "two_way" tags flag event volatility.
+RULES: list[tuple[str, float, str]] = [
+    (r"\b(bags|wins|secures|secured|receives|bagged)\b.*\border", 2.0, "order win"),
+    (r"promoter.*\b(infuse|buy|bought|acquire|increase)", 1.5, "promoter buying"),
+    (r"Promoter/parent .* buys stake", 2.0, "parent raises stake"),
+    (r"acquires .*shares of", -0.3, "cash outflow for acquirer"),
+    (r"\bstake rises\b", 0.3, "stake up"),
+    (r"buyback", 0.6, "buyback"),
+    (r"\b(power|wind|solar).*(agreement|ppa)|captive", 1.0, "power-cost saving"),
+    (r"\b(launches|inaugurates|opens)\b", 0.5, "expansion"),
+    (r"showroom count|store count|stores", 0.3, "retail expansion"),
+    (r"\bmerger\b.*effective|scheme of arrangement.*effective", 0.3, "restructuring done"),
+    (r"\bcertification|rating\b", 0.2, "ESG/cert"),
+    (r"no (inventory )?loss|no (material|financial) impact", 0.6, "relief clarification"),
+    (r"\bclarifies\b", 0.1, "clarification"),
+    (r"\b(sell|sale|divest)\w*\b.*\bbusiness\b", 1.0, "two_way:asset sale"),
+    (r"promoters?.*\b(sell|sold|offload|pledge)", -2.0, "promoter selling"),
+    (r"\b(defers?|deferred|delay\w*|postpone\w*)\b", -1.5, "project delay"),
+    (r"pending approvals", -0.3, "approval risk"),
+    (r"\bstrike\b", -0.5, "strike"),
+    (r"\bterminat\w+", -0.5, "two_way:termination"),
+    (r"\b(penalty|raid|fraud|probe|downgrade|resign\w*|default|fire at)\b", -2.0, "red flag"),
+    (r"burglary|theft", -0.3, "incident"),
+    (r"allot\w*.*\bNCDs?\b|\bNCDs?\b.*private placement", 0.0, "debt raise (neutral)"),
+    (r"term loan|loan to its", -0.1, "debt raise"),
+    (r"allot\w*.*(warrant|preferential)|warrant conversion", 0.4, "equity infusion"),
+    (r"board approves allotment", 0.2, "equity allotment"),
+    (r"\bbid\b|awaiting", 0.2, "two_way:pending bid"),
+    # results / brokerage / regulatory (used by the news radar too)
+    (r"(profit|pat|net income|earnings|ebitda|revenue)\b.{0,40}\b(jumps?|surges?|soars?|rises?|climbs?|beats?|doubles?|up \d)", 1.5, "strong results"),
+    (r"(profit|pat|net income|earnings|ebitda|revenue)\b.{0,40}\b(falls?|drops?|slumps?|declines?|plunges?|misses|down \d)", -1.5, "weak results"),
+    (r"\b(net )?loss\b.{0,30}\b(widens?|swells?)", -1.5, "loss widens"),
+    (r"\bupgrades?\b|raises? target|target price (raised|hiked)|initiates? .*\bbuy\b", 1.0, "broker upgrade"),
+    (r"\bdowngrades?\b|cuts? target|target price (cut|lowered)|\bsell rating", -1.0, "broker downgrade"),
+    (r"block deal|bulk deal|stake sale|\bOFS\b", 0.0, "two_way:block/stake deal"),
+    (r"\bQIP\b|rights issue|fund ?rais", -0.3, "equity dilution"),
+    (r"\b(dividend|bonus issue|stock split)\b", 0.5, "shareholder payout"),
+    (r"USFDA.{0,40}(approval|nod|clears?)|(approval|nod).{0,20}USFDA", 1.0, "USFDA approval"),
+    (r"warning letter|form 483|import alert|observations", -1.5, "USFDA/regulatory flag"),
+    (r"tax demand|show.cause|gst notice|income tax notice", -0.8, "tax notice"),
+    (r"\b(shutdown|accident|explosion|blaze)\b", -1.0, "operational disruption"),
+    (r"\b(contract|deal) worth|\bLoA\b|letter of award", 1.5, "contract win"),
+    (r"\b(acquisition|acquires|to acquire)\b", 0.0, "two_way:M&A"),
+    (r"52.week high|record high|all.time high", 0.5, "momentum high"),
+    (r"52.week low|hits? lower circuit|crash(es)?", -0.5, "momentum low"),
+]
+
+# Macro / sector rules: (pattern, score, tag, affected sectors)
+MACRO_RULES: list[tuple[str, float, str, str]] = [
+    (r"repo rate.{0,30}(cut|reduc|lower)|rate cut", 1.5, "RBI rate cut", "Banks, NBFCs, Auto, Realty"),
+    (r"repo rate.{0,30}(hike|rais|increas)|rate hike", -1.5, "RBI rate hike", "Banks, NBFCs, Auto, Realty"),
+    (r"repo rate.{0,30}(unchanged|status quo|holds?|pause)", 0.2, "RBI on hold", "Banks, NBFCs"),
+    (r"(crude|brent|oil prices?).{0,30}(jumps?|surges?|spikes?|rises?|climbs?|soars?)", -1.0, "crude up", "OMCs, Paints, Aviation, Tyres"),
+    (r"(crude|brent|oil prices?).{0,30}(falls?|slips?|drops?|slumps?|eases?|tumbles?)", 1.0, "crude down", "OMCs, Paints, Aviation, Tyres"),
+    (r"rupee.{0,30}(falls?|slumps?|weakens?|record low|depreciat)", -0.8, "rupee weak", "Importers (+IT, Pharma exporters)"),
+    (r"rupee.{0,30}(gains?|rises?|strengthens?|appreciat)", 0.6, "rupee strong", "Importers"),
+    (r"\bF(II|PI)s?\b.{0,40}(buy|bought|inflow|net buyers?|pump)", 0.8, "FII buying", "Large caps, Banks"),
+    (r"\bF(II|PI)s?\b.{0,40}(sell|sold|outflow|net sellers?|pull out|dump)", -0.8, "FII selling", "Large caps, Banks"),
+    (r"inflation.{0,30}(eases?|cools?|softens?|falls?|lowest)", 0.8, "inflation easing", "Rate-sensitives, FMCG"),
+    (r"inflation.{0,30}(rises?|accelerat|jumps?|highest|spikes?)", -0.8, "inflation rising", "Rate-sensitives, FMCG"),
+    (r"\bfed\b.{0,40}(cut|dovish|eas)", 0.8, "Fed dovish", "IT, Metals, Broad market"),
+    (r"\bfed\b.{0,40}(hike|hawkish|tighten)", -0.8, "Fed hawkish", "IT, Metals, Broad market"),
+    (r"\bGDP\b.{0,40}(beats?|grows?|accelerat|expands?|faster)", 0.8, "GDP strong", "Broad market"),
+    (r"\bGDP\b.{0,40}(slows?|misses|contracts?|slowest|decelerat)", -0.8, "GDP weak", "Broad market"),
+    (r"\btariffs?\b|sanctions?|trade war", -1.0, "tariff / sanctions risk", "Exporters, Metals, Auto parts"),
+    (r"\bGST\b.{0,30}(cut|rationalis|lower|reduc)", 1.0, "GST cut", "Consumption, Auto"),
+    (r"\bPMI\b.{0,40}(rises?|expands?|beats?|high)", 0.5, "PMI strong", "Manufacturing, Capital goods"),
+    (r"\bPMI\b.{0,40}(falls?|contracts?|slows?|low)", -0.5, "PMI weak", "Manufacturing, Capital goods"),
+    (r"monsoon.{0,40}(deficient|below.normal|weak|delay)", -0.8, "weak monsoon", "FMCG, Agri, Tractors"),
+    (r"monsoon.{0,40}(above.normal|normal|good|surplus)", 0.6, "good monsoon", "FMCG, Agri, Tractors"),
+    (r"\b(SEBI|RBI)\b.{0,40}(bans?|penal|restrict|curbs?|tightens?)", -1.0, "regulatory curb", "Affected financials"),
+    (r"\b(war|missile|attack|conflict|geopolitic)", -1.0, "geopolitical risk", "Broad market, OMCs"),
+    (r"\bstrike\b", -0.3, "strike", "Affected sector"),
+    (r"PLI|capex push|infrastructure spending|budget allocation", 0.8, "policy support", "Capital goods, Infra"),
+    (r"gift nifty.{0,30}(up|higher|positive|gains?)|nifty.{0,20}(rall|gains?|jumps?|record)", 0.5, "positive open cue", "Broad market"),
+    (r"gift nifty.{0,30}(down|lower|negative|falls?)|nifty.{0,20}(falls?|slumps?|tumbles?|crash)", -0.5, "negative open cue", "Broad market"),
+]
+
+
+def score_news(text: str) -> tuple[float, list[str], bool]:
+    s, tags, two_way = 0.0, [], False
+    for pat, w, tag in RULES:
+        if re.search(pat, text, re.I):
+            s += w
+            if tag.startswith("two_way:"):
+                two_way, tag = True, tag[8:]
+            tags.append(tag)
+    # relief clarification neutralises the incident
+    if "relief clarification" in tags and "incident" in tags:
+        s += 0.3
+    return round(s, 2), tags, two_way
+
+
+def deal_value_cr(text: str) -> float | None:
+    """Largest INR/USD amount mentioned, in ₹ crore."""
+    vals = []
+    for m in re.finditer(r"Rs\.?\s?([\d,]+\.?\d*)\s*(crore|cr|lakh)", text, re.I):
+        v = _num(m.group(1)) or 0
+        vals.append(v / 100 if m.group(2).lower() == "lakh" else v)
+    for m in re.finditer(r"\$\s?([\d,]+\.?\d*)\s*(million|mn|billion|bn)", text, re.I):
+        v = _num(m.group(1)) or 0
+        usd = v * (1000 if m.group(2).lower() in ("billion", "bn") else 1)
+        vals.append(usd * 1e6 * 88 / 1e7)  # approx USDINR 88
+    return max(vals) if vals else None
+
+
+# --------------------------------------------------------------------------- #
+# 4. Symbol mapping
+# --------------------------------------------------------------------------- #
+ALIASES = {
+    "acevector": "ACEVECTOR", "hd fire protect": "HDFIRE", "ethos": "ETHOSLTD", "ncc": "NCC",
+    "l&t finance": "LTF", "gujarat alkalies & chemicals": "GUJALKALI", "gujarat alkalies": "GUJALKALI",
+    "united polyfab gujarat": "UNITEDPOLY", "senco gold": "SENCO", "zee entertainment": "ZEEL",
+    "narayana hrudayalaya": "NH", "jindal stainless": "JSL", "aditya vision": "AVL",
+    "grasim industries": "GRASIM", "aditya birla capital": "ABCAPITAL", "fiem industries": "FIEMIND",
+    "rategain travel technologies": "RATEGAIN", "jsw infrastructure": "JSWINFRA",
+    "kansai nerolac paints": "KANSAINER", "puravankara": "PURVA", "cantabil retail": "CANTABIL",
+    "delta corp": "DELTACORP", "crescentis capital": "", "bank of baroda": "BANKBARODA",
+    "motilal oswal financial services": "MOTILALOFS", "ugro capital": "UGROCAP",
+    "reliance industries": "RELIANCE", "tata motors": "TATAMOTORS", "infosys": "INFY",
+    "hdfc bank": "HDFCBANK", "icici bank": "ICICIBANK", "state bank of india": "SBIN",
+    "sbi": "SBIN", "larsen & toubro": "LT", "l&t": "LT", "wipro": "WIPRO", "tcs": "TCS",
+    "bharti airtel": "BHARTIARTL", "adani enterprises": "ADANIENT", "dr reddy's lab": "DRREDDY",
+    "ril": "RELIANCE", "reliance": "RELIANCE", "airtel": "BHARTIARTL", "maruti": "MARUTI",
+    "maruti suzuki": "MARUTI", "hul": "HINDUNILVR", "hindustan unilever": "HINDUNILVR", "itc": "ITC",
+    "m&m": "M&M", "mahindra & mahindra": "M&M", "kotak mahindra bank": "KOTAKBANK", "kotak bank": "KOTAKBANK",
+    "axis bank": "AXISBANK", "bajaj finance": "BAJFINANCE", "sun pharma": "SUNPHARMA", "hcltech": "HCLTECH",
+    "hcl tech": "HCLTECH", "tech mahindra": "TECHM", "asian paints": "ASIANPAINT", "titan": "TITAN",
+    "ultratech": "ULTRACEMCO", "ultratech cement": "ULTRACEMCO", "ntpc": "NTPC", "ongc": "ONGC",
+    "coal india": "COALINDIA", "tata steel": "TATASTEEL", "jsw steel": "JSWSTEEL", "hindalco": "HINDALCO",
+    "adani ports": "ADANIPORTS", "power grid": "POWERGRID", "nestle india": "NESTLEIND", "cipla": "CIPLA",
+    "zomato": "ETERNAL", "eternal": "ETERNAL", "paytm": "PAYTM", "nykaa": "NYKAA", "lic": "LICI",
+    "indusind bank": "INDUSINDBK", "yes bank": "YESBANK", "vedanta": "VEDL", "bel": "BEL",
+    "bharat electronics": "BEL", "hal": "HAL", "hindustan aeronautics": "HAL", "irfc": "IRFC",
+    "tata power": "TATAPOWER", "bpcl": "BPCL", "hpcl": "HINDPETRO", "ioc": "IOC", "indian oil": "IOC",
+    "dmart": "DMART", "avenue supermarts": "DMART", "trent": "TRENT", "eicher motors": "EICHERMOT",
+    "hero motocorp": "HEROMOTOCO", "bajaj auto": "BAJAJ-AUTO", "tvs motor": "TVSMOTOR", "ltimindtree": "LTIM",
+}
+_NSE_LIST: pd.DataFrame | None = None
+
+
+def load_nse_list() -> pd.DataFrame | None:
+    """NSE equity master (symbol, name). Cached to disk; works offline after first fetch."""
+    global _NSE_LIST
+    if _NSE_LIST is not None:
+        return _NSE_LIST
+    import tempfile
+    cache = os.path.join(tempfile.gettempdir(), "premarket_agent_EQUITY_L.csv")
+    try:
+        if not os.path.exists(cache) or (datetime.now().timestamp() - os.path.getmtime(cache)) > 7 * 86400:
+            import urllib.request
+            req = urllib.request.Request(
+                "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+                headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=10) as r, open(cache, "wb") as f:
+                f.write(r.read())
+        df = pd.read_csv(cache)
+        df.columns = [c.strip() for c in df.columns]
+        _NSE_LIST = df[["SYMBOL", "NAME OF COMPANY"]].rename(columns={"NAME OF COMPANY": "NAME"})
+    except Exception:
+        _NSE_LIST = None
+    return _NSE_LIST
+
+
+def _norm(s: str) -> str:
+    s = s.lower().replace("’", "'")
+    s = re.sub(r"\b(limited|ltd|india|the|co|company|corporation|corp)\b\.?", " ", s)
+    return re.sub(r"[^a-z0-9& ]", " ", re.sub(r"\s+", " ", s)).strip()
+
+
+def map_symbol(company: str) -> str:
+    k = company.lower().strip()
+    if k in ALIASES:
+        return ALIASES[k]
+    nse = load_nse_list()
+    if nse is not None:
+        names = {_norm(n): s for n, s in zip(nse["NAME"], nse["SYMBOL"])}
+        tgt = _norm(company)
+        for n, s in names.items():          # prefix match first
+            if n.startswith(tgt) and len(tgt) >= 4:
+                return s
+        best = difflib.get_close_matches(tgt, list(names), n=1, cutoff=0.72)
+        if best:
+            return names[best[0]]
+    return re.sub(r"[^A-Z0-9]", "", company.upper())[:10]  # last-resort guess (edit in UI)
+
+
+# --------------------------------------------------------------------------- #
+# 5. Market data (yfinance — free, ~15 min delayed intraday)
+# --------------------------------------------------------------------------- #
+def _history(ticker: str, **kw) -> pd.DataFrame:
+    """yfinance history with 2 retries (shared cloud IPs get rate-limited)."""
+    import time
+    import yfinance as yf
+    for i in range(3):
+        try:
+            h = yf.Ticker(ticker).history(**kw)
+            if not h.empty:
+                return h
+        except Exception:
+            pass
+        time.sleep(1.5 * (i + 1))
+    return pd.DataFrame()
+
+
+def fetch_daily(symbol: str) -> dict:
+    """Prev-day OHLC, ATR14, 20d avg traded value (₹ cr), market cap (₹ cr)."""
+    import yfinance as yf
+    out = {"symbol": symbol}
+    if not symbol:
+        return out
+    try:
+        t = yf.Ticker(symbol + ".NS")
+        h = _history(symbol + ".NS", period="2mo", interval="1d", auto_adjust=False)
+        if h.empty:
+            return out
+        h = h.dropna()
+        today = datetime.now(IST).date()
+        if h.index[-1].date() == today:      # during market hours, drop today's partial bar
+            h = h.iloc[:-1]
+        last = h.iloc[-1]
+        tr = pd.concat([h.High - h.Low, (h.High - h.Close.shift()).abs(),
+                        (h.Low - h.Close.shift()).abs()], axis=1).max(axis=1)
+        out.update(
+            prev_close=round(last.Close, 2), prev_high=round(last.High, 2), prev_low=round(last.Low, 2),
+            atr=round(tr.tail(14).mean(), 2),
+            atr_pct=round(tr.tail(14).mean() / last.Close * 100, 2),
+            avg_value_cr=round((h.Close * h.Volume).tail(20).mean() / 1e7, 1),
+            ret_5d=round((last.Close / h.Close.iloc[-6] - 1) * 100, 2) if len(h) > 6 else None,
+        )
+        try:
+            mc = t.fast_info.get("marketCap")
+            out["mcap_cr"] = round(mc / 1e7, 0) if mc else None
+        except Exception:
+            out["mcap_cr"] = None
+    except Exception as e:
+        out["error"] = str(e)[:80]
+    return out
+
+
+def fetch_index_context() -> dict:
+    """Nifty prev close (to sign GIFT Nifty) and US ADR moves of Indian heavyweights."""
+    import yfinance as yf
+    ctx = {}
+    try:
+        n = _history("^NSEI", period="5d")
+        today = datetime.now(IST).date()
+        if n.index[-1].date() == today:
+            n = n.iloc[:-1]
+        ctx["nifty_prev_close"] = float(n.Close.iloc[-1])
+    except Exception:
+        pass
+    adrs = {"INFY": "IT", "WIT": "IT", "IBN": "BANK", "HDB": "BANK", "RDY": "PHARMA"}
+    moves = {}
+    for a, sec in adrs.items():
+        try:
+            h = _history(a, period="5d")
+            moves[a] = (sec, round((h.Close.iloc[-1] / h.Close.iloc[-2] - 1) * 100, 2))
+        except Exception:
+            pass
+    ctx["adr"] = moves
+    return ctx
+
+
+def fetch_intraday(symbol: str) -> pd.DataFrame:
+    import yfinance as yf
+    try:
+        d = _history(symbol + ".NS", period="1d", interval="5m")
+        return d.tz_convert(IST) if not d.empty else d
+    except Exception:
+        return pd.DataFrame()
+
+
+# --------------------------------------------------------------------------- #
+# 6. Ranking + trade plans
+# --------------------------------------------------------------------------- #
+SECTOR_HINTS = {
+    "BANK": r"bank|finance|financial|capital|ncd", "IT": r"infosys|wipro|tech|software|infotech",
+    "PHARMA": r"pharma|lab|hrudayalaya|health",
+}
+
+
+def market_tone(c: MarketCues, ctx: dict) -> tuple[float, list[str]]:
+    """-1 (risk-off) .. +1 (risk-on) + human-readable notes."""
+    t, notes = 0.0, []
+    if c.gift_chg_pct is None and c.gift_nifty and ctx.get("nifty_prev_close"):
+        g = (c.gift_nifty / ctx["nifty_prev_close"] - 1) * 100
+        c.gift_chg_pct = round(g, 2)
+    if c.gift_chg_pct is not None:
+        t += max(-0.5, min(0.5, c.gift_chg_pct / 0.6))
+        notes.append(f"GIFT Nifty {c.gift_chg_pct:+.2f}%")
+    elif c.gift_abs_pct is not None:
+        notes.append(f"GIFT Nifty ±{c.gift_abs_pct:.2f}% (sign unknown — set it in sidebar)")
+    if c.fii_net is not None:
+        t += max(-0.3, min(0.3, c.fii_net / 10000))
+        notes.append(f"FII net ₹{c.fii_net:+,.0f} cr")
+    if c.nasdaq_pct is not None:
+        t += max(-0.2, min(0.2, c.nasdaq_pct / 5))
+        notes.append(f"Nasdaq {c.nasdaq_pct:+.2f}%")
+    if c.expiry_today:
+        notes.append("⚠ Weekly expiry today — expect whipsaws")
+    if c.max_call_oi and c.max_put_oi:
+        notes.append(f"OI range {c.max_put_oi:,.0f} (PE) – {c.max_call_oi:,.0f} (CE)")
+    return round(max(-1, min(1, t)), 2), notes
+
+
+def rank(news: list[NewsItem], cues: MarketCues, ctx: dict, data: dict[str, dict],
+         symbols: dict[str, str], min_value_cr: float = 15.0, top_n: int = 5) -> pd.DataFrame:
+    tone, _ = market_tone(cues, ctx)
+    sector_adr = {}
+    for _, (sec, mv) in ctx.get("adr", {}).items():
+        sector_adr.setdefault(sec, []).append(mv)
+    rows = []
+    for it in news:
+        sym = symbols.get(it.company, "")
+        s, tags, two_way = score_news(it.text)
+        d = data.get(sym, {})
+        deal = deal_value_cr(it.text)
+        mcap = d.get("mcap_cr")
+        if deal is None and d.get("prev_close"):       # "12.3 lakh shares" -> ₹ value
+            q = re.search(r"([\d.]+)\s*(lakh|crore)\s+(?:equity\s+)?shares", it.text, re.I)
+            if q:
+                n = float(q.group(1)) * (1e5 if q.group(2).lower() == "lakh" else 1e7)
+                deal = round(n * d["prev_close"] / 1e7, 1)
+        # materiality: deal size as % of market cap (saturates at 5%)
+        if deal and mcap:
+            mat = min(deal / mcap * 100, 5) / 5
+        elif deal:
+            mat = 0.5
+        else:
+            mat = 0.25
+        liq = d.get("avg_value_cr")
+        liq_f = 0.6 if liq is None else (0 if liq < min_value_cr else min(1.0, 0.4 + math.log10(liq) / 3))
+        vol_f = 1.0 if d.get("atr_pct") is None else min(1.5, max(0.5, d["atr_pct"] / 2.5))
+        sec_bonus = 0.0
+        for sec, pat in SECTOR_HINTS.items():
+            if re.search(pat, it.company, re.I) and sec in sector_adr:
+                sec_bonus = sum(sector_adr[sec]) / len(sector_adr[sec]) / 2
+        bias_dir = 0 if two_way and abs(s) < 1.5 else (1 if s > 0 else -1 if s < 0 else 0)
+        tone_adj = 0.3 * tone * bias_dir
+        conviction = (abs(s) + (1.0 if two_way else 0)) * (0.5 + mat) * liq_f * vol_f
+        conviction += tone_adj + sec_bonus * (bias_dir or 1)
+        banned = sym.upper() in {b.upper() for b in cues.fno_ban}
+        bias = "TWO-WAY" if bias_dir == 0 and (two_way or abs(s) >= 0.5) else \
+               "LONG" if bias_dir > 0 else "SHORT" if bias_dir < 0 else "NEUTRAL"
+        rows.append(dict(
+            company=it.company, symbol=sym, bias=bias, conviction=round(conviction, 2),
+            news_score=s, tags=", ".join(tags), deal_cr=deal, mcap_cr=mcap,
+            deal_pct_mcap=round(deal / mcap * 100, 2) if deal and mcap else None,
+            avg_value_cr=liq, atr_pct=d.get("atr_pct"), prev_close=d.get("prev_close"),
+            prev_high=d.get("prev_high"), prev_low=d.get("prev_low"), atr=d.get("atr"),
+            fno_ban=banned, derived=it.derived, headline=it.text,
+        ))
+    df = pd.DataFrame(rows)
+    if df.empty:
+        return df
+    df = df[(df.bias != "NEUTRAL") & (~df.fno_ban) & (df.symbol != "")]
+    if "avg_value_cr" in df and df.avg_value_cr.notna().any():
+        df = df[df.avg_value_cr.isna() | (df.avg_value_cr >= min_value_cr)]
+    df = df.sort_values("conviction", ascending=False).reset_index(drop=True)
+    df["plan"] = df.apply(trade_plan, axis=1)
+    df.attrs["all"] = rows
+    return df.head(top_n)
+
+
+def trade_plan(r) -> str:
+    atr = r.get("atr")
+    stop = f"{0.4 * atr:.1f} pts (0.4×ATR)" if atr and not pd.isna(atr) else "0.6–1.2%"
+    pdh = f" | PDH {r.prev_high} / PDL {r.prev_low}" if r.get("prev_high") and not pd.isna(r.prev_high) else ""
+    if r.bias == "LONG":
+        return f"Buy > 15-min OR high & above VWAP; SL {stop}; T1 1.5R, trail rest{pdh}"
+    if r.bias == "SHORT":
+        return f"Sell < 15-min OR low & below VWAP; SL {stop}; T1 1.5R, trail rest{pdh}"
+    return f"Trade only a clean OR break (either side) with volume; SL {stop}{pdh}"
+
+
+def live_signal(symbol: str, bias: str, or_minutes: int = 15) -> dict:
+    """Opening-range + VWAP check on 5-min candles."""
+    d = fetch_intraday(symbol)
+    if d.empty:
+        return {"symbol": symbol, "status": "no intraday data yet"}
+    start = d.index[0]
+    orng = d[d.index < start + timedelta(minutes=or_minutes)]
+    if len(d) <= len(orng):
+        return {"symbol": symbol, "status": f"opening range forming ({len(orng)} bars)"}
+    orh, orl = orng.High.max(), orng.Low.min()
+    tp = (d.High + d.Low + d.Close) / 3
+    vwap = (tp * d.Volume).cumsum() / d.Volume.cumsum().replace(0, pd.NA)
+    px, vw = d.Close.iloc[-1], float(vwap.iloc[-1])
+    rvol = d.Volume.iloc[-3:].mean() / max(d.Volume.mean(), 1)
+    sig = "WAIT"
+    if px > orh and px > vw and bias in ("LONG", "TWO-WAY"):
+        sig = "LONG TRIGGERED"
+    elif px < orl and px < vw and bias in ("SHORT", "TWO-WAY"):
+        sig = "SHORT TRIGGERED"
+    elif (bias == "LONG" and px < orl) or (bias == "SHORT" and px > orh):
+        sig = "BIAS FAILED — skip"
+    return {"symbol": symbol, "last": round(float(px), 2), "OR_high": round(float(orh), 2),
+            "OR_low": round(float(orl), 2), "VWAP": round(vw, 2), "rel_vol": round(float(rvol), 2), "signal": sig,
+            "as_of": d.index[-1].strftime("%H:%M")}
+
+
+# --------------------------------------------------------------------------- #
+# 7. News radar — free sources (RSS + exchange filings)
+# --------------------------------------------------------------------------- #
+from urllib.parse import quote_plus
+
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept-Language": "en-IN,en;q=0.9"}
+
+
+def _gnews(q: str) -> str:
+    return f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en"
+
+
+# name: (url, credibility weight, kind)
+FEEDS: dict[str, tuple[str, float, str]] = {
+    "ET Markets": ("https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", 1.0, "news"),
+    "ET Stocks": ("https://economictimes.indiatimes.com/markets/stocks/news/rssfeeds/2146842.cms", 1.0, "news"),
+    "ET Economy": ("https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms", 0.9, "macro"),
+    "Moneycontrol Markets": ("https://www.moneycontrol.com/rss/marketreports.xml", 0.9, "news"),
+    "Moneycontrol Business": ("https://www.moneycontrol.com/rss/business.xml", 0.9, "news"),
+    "Moneycontrol Results": ("https://www.moneycontrol.com/rss/results.xml", 1.0, "news"),
+    "Mint Markets": ("https://www.livemint.com/rss/markets", 1.0, "news"),
+    "Mint Companies": ("https://www.livemint.com/rss/companies", 0.9, "news"),
+    "Business Standard Markets": ("https://www.business-standard.com/rss/markets-106.rss", 1.0, "news"),
+    "Business Standard Companies": ("https://www.business-standard.com/rss/companies-101.rss", 0.9, "news"),
+    "BusinessLine Markets": ("https://www.thehindubusinessline.com/markets/feeder/default.rss", 0.9, "news"),
+    "RBI Press Releases": ("https://www.rbi.org.in/pressreleases_rss.xml", 1.2, "macro"),
+    "Google News · Indian stocks": (_gnews("Sensex OR Nifty OR \"NSE\" stocks when:1d"), 0.8, "news"),
+    "Google News · Results/orders": (_gnews("India shares (Q2 OR Q3 OR results OR order OR stake) when:1d"), 0.8, "news"),
+    "Google News · Global cues": (_gnews("(crude OR Fed OR \"Wall Street\" OR dollar) markets when:1d"), 0.7, "macro"),
+}
+
+ROUTINE_FILINGS = re.compile(
+    r"trading window|newspaper|reg(ulation)?\.? ?74|loss of share|duplicate share|certificate|"
+    r"compliance|closure of|esop|esos|investor (meet|presentation)|analyst|earnings call|"
+    r"change in (address|registrar)|copy of|intimation of (book|record)|transcript|audio recording|"
+    r"spurious|postal ballot|scrutinizer|kyc|unclaimed", re.I)
+
+
+@dataclass
+class Article:
+    title: str
+    summary: str
+    source: str
+    url: str
+    published: datetime | None
+    weight: float = 1.0
+    kind: str = "news"                     # news | macro | filing
+    symbols: list[str] = field(default_factory=list)
+    score: float = 0.0
+    tags: list[str] = field(default_factory=list)
+    sectors: str = ""
+    two_way: bool = False
+    impact: float = 0.0
+    sources: list[str] = field(default_factory=list)
+
+
+def _http_get(url: str, headers: dict | None = None, session=None, timeout: int = 10):
+    import requests
+    h = dict(UA)
+    h.update(headers or {})
+    r = (session or requests).get(url, headers=h, timeout=timeout)
+    r.raise_for_status()
+    return r
+
+
+def _strip_html(s: str) -> str:
+    import html
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+def _parse_date(s: str | None) -> datetime | None:
+    if not s:
+        return None
+    from email.utils import parsedate_to_datetime
+    for fn in (parsedate_to_datetime,
+               lambda x: datetime.fromisoformat(x.replace("Z", "+00:00")),
+               lambda x: datetime.strptime(x, "%d-%b-%Y %H:%M:%S"),
+               lambda x: datetime.strptime(x[:19], "%Y-%m-%dT%H:%M:%S")):
+        try:
+            d = fn(s.strip())
+            return (d if d.tzinfo else d.replace(tzinfo=IST)).astimezone(IST)
+        except Exception:
+            continue
+    return None
+
+
+def parse_rss(xml_bytes: bytes, source: str, weight: float, kind: str) -> list[Article]:
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml_bytes)
+    out = []
+    atom = "{http://www.w3.org/2005/Atom}"
+    for it in list(root.iter("item")) + list(root.iter(atom + "entry")):
+        def g(tag):
+            el = it.find(tag)
+            if el is None:
+                el = it.find(atom + tag)
+            if el is None:
+                return ""
+            return el.get("href") if tag == "link" and el.get("href") else (el.text or "")
+        title = _strip_html(g("title"))
+        src = source
+        if "news.google" in source.lower() or source.startswith("Google News"):
+            m = re.match(r"(.*) - ([^-]{2,40})$", title)          # "Headline - Publisher"
+            if m:
+                title, src = m.group(1).strip(), f"{m.group(2).strip()} (via Google News)"
+        desc = _strip_html(g("description") or g("summary") or g("content"))
+        if "Google News" in src:
+            desc = ""                                              # GN descriptions just repeat the title
+        out.append(Article(title=title, summary=desc, source=src, url=g("link").strip(),
+                           published=_parse_date(g("pubDate") or g("published") or g("updated")),
+                           weight=weight, kind=kind))
+    return out
+
+
+def fetch_feed(name: str) -> tuple[list[Article], str]:
+    url, w, kind = FEEDS[name]
+    try:
+        return parse_rss(_http_get(url).content, name, w, kind), "ok"
+    except Exception as e:
+        return [], f"failed: {type(e).__name__}"
+
+
+def fetch_nse_filings() -> tuple[list[Article], str]:
+    """NSE corporate announcements (needs a cookie warm-up; often blocked on cloud IPs)."""
+    import requests
+    try:
+        s = requests.Session()
+        _http_get("https://www.nseindia.com/companies-listing/corporate-filings-announcements", session=s)
+        r = _http_get("https://www.nseindia.com/api/corporate-announcements?index=equities", session=s,
+                      headers={"Referer": "https://www.nseindia.com/", "Accept": "application/json"})
+        out = []
+        for d in r.json()[:400]:
+            desc, body = d.get("desc", ""), _strip_html(d.get("attchmntText", ""))
+            if ROUTINE_FILINGS.search(desc + " " + body[:120]):
+                continue
+            out.append(Article(title=f"{d.get('sm_name') or d.get('symbol')}: {desc}", summary=body[:400],
+                               source="NSE filing", url=d.get("attchmntFile", ""),
+                               published=_parse_date(d.get("an_dt") or d.get("sort_date")),
+                               weight=1.1, kind="filing", symbols=[d.get("symbol", "")]))
+        return out, "ok"
+    except Exception as e:
+        return [], f"failed: {type(e).__name__}"
+
+
+def fetch_bse_filings() -> tuple[list[Article], str]:
+    """BSE corporate announcements API (free, public JSON)."""
+    try:
+        today = datetime.now(IST)
+        prev = today - timedelta(days=1)
+        url = ("https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1"
+               f"&strPrevDate={prev:%Y%m%d}&strScrip=&strSearch=P&strToDate={today:%Y%m%d}&strType=C&subcategory=-1")
+        r = _http_get(url, headers={"Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com",
+                                    "Accept": "application/json"})
+        out = []
+        for d in (r.json().get("Table") or [])[:400]:
+            head = d.get("NEWSSUB") or d.get("HEADLINE") or ""
+            if ROUTINE_FILINGS.search(head + " " + (d.get("CATEGORYNAME") or "")):
+                continue
+            name = d.get("SLONGNAME") or ""
+            att = d.get("ATTACHMENTNAME")
+            out.append(Article(title=head if name.lower()[:10] in head.lower() else f"{name}: {head}",
+                               summary=_strip_html(d.get("HEADLINE") or "")[:400], source="BSE filing",
+                               url=f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{att}" if att else "",
+                               published=_parse_date(d.get("NEWS_DT") or d.get("DT_TM")),
+                               weight=1.1, kind="filing"))
+        return out, "ok"
+    except Exception as e:
+        return [], f"failed: {type(e).__name__}"
+
+
+def fetch_stock_headlines(company: str, n: int = 5) -> list[dict]:
+    """Latest headlines for one company (Google News RSS, last 2 days)."""
+    try:
+        arts = parse_rss(_http_get(_gnews(f'"{company}" share OR stock when:2d')).content,
+                         "Google News", 0.8, "news")
+        return [{"time": a.published.strftime("%d %b %H:%M") if a.published else "",
+                 "headline": a.title, "source": a.source, "url": a.url} for a in arts[:n]]
+    except Exception:
+        return []
+
+
+# ---- entity linking ------------------------------------------------------- #
+GENERIC_FIRST = {"india", "indian", "national", "state", "bharat", "new", "united", "global", "the",
+                 "first", "eastern", "western", "southern", "northern", "central", "general", "modern",
+                 "standard", "premier", "super", "best", "great", "royal", "star", "prime", "future",
+                 "city", "power", "gold", "capital", "finance", "home", "life", "steel", "sun"}
+COMMON_WORD_SYMBOLS = {"IT", "ALL", "ONE", "BEST", "GOOD", "HOME", "LIFE", "STAR", "GOLD", "SUN",
+                       "NEWS", "MARKET", "BANK", "GDP", "RBI", "SEBI", "IPO", "CEO", "FII", "DII",
+                       "USA", "UK", "NSE", "BSE", "FDA", "GST", "PMI", "EV", "AI", "MD", "CFO", "Q2", "Q3"}
+_ENTITY_IDX: dict | None = None
+
+
+def build_entity_index() -> dict:
+    """phrase(lowercase n-gram) -> symbol, plus 'SYM:<symbol>' for raw ticker hits."""
+    global _ENTITY_IDX
+    if _ENTITY_IDX is not None:
+        return _ENTITY_IDX
+    idx, clash = {}, set()
+
+    def add(k, v):
+        if not k or not v:
+            return
+        if k in idx and idx[k] != v:
+            clash.add(k)
+        idx[k] = v
+    nse = load_nse_list()
+    if nse is not None:
+        for sym, name in zip(nse.SYMBOL, nse.NAME):
+            n = _norm(name)
+            w = n.split()
+            if not w:
+                continue
+            add(n, sym)
+            if len(w) >= 2 and w[0] not in GENERIC_FIRST and len(w[0]) >= 3:
+                add(" ".join(w[:2]), sym)
+            if len(w[0]) >= 6 and w[0] not in GENERIC_FIRST:
+                add(w[0], sym)
+            if len(sym) >= 3 and sym not in COMMON_WORD_SYMBOLS and sym.isalpha():
+                idx["SYM:" + sym] = sym
+    for k in clash:
+        idx.pop(k, None)
+    for k, v in ALIASES.items():          # curated aliases always win
+        if v:
+            idx[_norm(k) if "&" not in k else k] = v
+            idx["SYM:" + v] = v
+    _ENTITY_IDX = idx
+    return idx
+
+
+def link_entities(text: str, idx: dict) -> list[str]:
+    found = []
+    low = re.sub(r"[^a-z0-9& ]", " ", text.lower().replace("’", "'"))
+    words = low.split()
+    for n in (4, 3, 2, 1):
+        for i in range(len(words) - n + 1):
+            g = " ".join(words[i:i + n])
+            if g in idx and idx[g] not in found:
+                if n == 1 and len(g) < 3:
+                    continue
+                found.append(idx[g])
+    for tok in re.findall(r"\b[A-Z][A-Z0-9&\-]{2,14}\b", text):   # raw tickers in caps
+        if "SYM:" + tok in idx and tok not in COMMON_WORD_SYMBOLS and idx["SYM:" + tok] not in found:
+            found.append(idx["SYM:" + tok])
+    return found[:4]
+
+
+# ---- scoring, clustering, summaries -------------------------------------- #
+def _tokens(t: str) -> set[str]:
+    stop = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "at", "as", "by", "with", "from",
+            "is", "its", "after", "over", "says", "share", "shares", "stock", "stocks", "price"}
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if w not in stop and len(w) > 2}
+
+
+def cluster(arts: list[Article], thresh: float = 0.5) -> list[Article]:
+    """Merge near-duplicate stories from different outlets; keep the richest one."""
+    reps: list[tuple[set, Article]] = []
+    for a in sorted(arts, key=lambda x: (len(x.summary), x.weight), reverse=True):
+        tk = _tokens(a.title)
+        if not tk:
+            continue
+        for rtk, r in reps:
+            j = len(tk & rtk) / max(1, len(tk | rtk))
+            same_stock = a.symbols and a.symbols == r.symbols and (a.score > 0) == (r.score > 0)
+            if j >= thresh or (same_stock and j >= 0.2):
+                if a.source not in r.sources:
+                    r.sources.append(a.source)
+                if a.published and (not r.published or a.published > r.published):
+                    r.published = a.published
+                break
+        else:
+            a.sources = [a.source]
+            reps.append((tk, a))
+    return [r for _, r in reps]
+
+
+def score_article(a: Article, watch: set[str], now: datetime) -> Article:
+    text = f"{a.title}. {a.summary[:300]}"
+    s, tags, two = score_news(text)
+    ms, mtags, secs = 0.0, [], []
+    for pat, w, tag, sec in MACRO_RULES:
+        if re.search(pat, text, re.I):
+            ms += w
+            mtags.append(tag)
+            secs.append(sec)
+    if a.symbols:
+        a.score = round(s + 0.3 * ms, 2)
+        a.tags = tags + [t for t in mtags if t not in tags][:2]
+    else:
+        a.score = round(ms + 0.5 * s, 2)
+        a.tags = mtags + tags
+        if mtags and a.kind == "news":
+            a.kind = "macro"
+    a.two_way = two
+    a.sectors = ", ".join(dict.fromkeys(x.strip() for sec in secs for x in sec.split(",")))
+    hrs = (now - a.published).total_seconds() / 3600 if a.published else 12
+    recency = max(0.15, math.exp(-max(hrs, 0) / 14))
+    mag = abs(a.score) + (0.8 if two else 0) or 0.15
+    entity_f = 1.0 if a.symbols else (0.9 if mtags else 0.3)
+    corro = min(2.0, 1 + 0.3 * (max(1, len(a.sources)) - 1))
+    watch_f = 1.3 if watch & set(a.symbols) else 1.0
+    a.impact = round(mag * a.weight * entity_f * (0.4 + 0.6 * recency) * corro * watch_f, 3)
+    return a
+
+
+def short_summary(a: Article, max_chars: int = 240) -> str:
+    body = a.summary if a.summary and _tokens(a.summary) - _tokens(a.title) else ""
+    if not body:
+        return a.title
+    sents = re.split(r"(?<=[.!?])\s+", body)
+    out = ""
+    for sn in sents:
+        if len(out) + len(sn) > max_chars:
+            break
+        out += sn + " "
+    return (out.strip() or body[:max_chars].rsplit(" ", 1)[0] + "…")
+
+
+def sentiment(a: Article) -> str:
+    if a.two_way and abs(a.score) < 1.5:
+        return "Two-way"
+    return "Bullish" if a.score > 0.2 else "Bearish" if a.score < -0.2 else "Neutral"
+
+
+def why_it_matters(a: Article) -> str:
+    d = sentiment(a).replace("Neutral", "Watch")
+    who = ", ".join(a.symbols) if a.symbols else (a.sectors or "broad market")
+    why = ", ".join(a.tags[:3]) or "newsflow"
+    c = f"; reported by {len(a.sources)} sources" if len(a.sources) > 1 else ""
+    return f"{d} for {who} ({why}){c}."
+
+
+def gather_news(hours: int = 18, watch: set[str] | None = None, include_filings: bool = True,
+                feeds: list[str] | None = None) -> tuple[list[Article], pd.DataFrame]:
+    """Fetch all free sources in parallel → link stocks → score → cluster. Returns (articles, source status)."""
+    from concurrent.futures import ThreadPoolExecutor
+    now = datetime.now(IST)
+    jobs = {n: (lambda n=n: fetch_feed(n)) for n in (feeds or FEEDS)}
+    if include_filings:
+        jobs["NSE filings"] = fetch_nse_filings
+        jobs["BSE filings"] = fetch_bse_filings
+    arts, status = [], []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futs = {n: ex.submit(f) for n, f in jobs.items()}
+        for n, fu in futs.items():
+            try:
+                a, st_ = fu.result(timeout=25)
+            except Exception as e:
+                a, st_ = [], f"failed: {type(e).__name__}"
+            status.append({"source": n, "status": st_, "items": len(a)})
+            arts += a
+    cutoff = now - timedelta(hours=hours)
+    arts = [a for a in arts if a.title and (a.published is None or a.published >= cutoff)]
+    idx = build_entity_index()
+    for a in arts:
+        if a.kind == "filing" and a.symbols and a.symbols[0]:
+            continue
+        a.symbols = link_entities(a.title, idx) or link_entities(a.summary[:200], idx)[:2]
+    watch = watch or set()
+    arts = [score_article(a, watch, now) for a in arts]
+    arts = cluster(arts)                                   # merge same story across outlets
+    arts = [score_article(a, watch, now) for a in arts]    # re-score with corroboration
+    arts.sort(key=lambda a: a.impact, reverse=True)
+    return arts, pd.DataFrame(status)
+
+
+def articles_df(arts: list[Article], n: int = 20) -> pd.DataFrame:
+    rows = []
+    for i, a in enumerate(arts[:n], 1):
+        rows.append({"#": i, "impact": a.impact,
+                     "sentiment": {"Bullish": "🟢 Bullish", "Bearish": "🔴 Bearish",
+                                   "Two-way": "🟡 Two-way"}.get(sentiment(a), "⚪ Neutral"),
+                     "stocks": ", ".join(a.symbols) or "—", "sectors": a.sectors or "—", "type": a.kind,
+                     "headline": a.title, "summary": short_summary(a), "why": why_it_matters(a),
+                     "sources": ", ".join(a.sources),
+                     "time": a.published.strftime("%d %b %H:%M") if a.published else "", "url": a.url})
+    return pd.DataFrame(rows)
+
+
+def market_brief(arts: list[Article], n: int = 60) -> dict:
+    top = arts[:n]
+    bull = sum(sentiment(a) == "Bullish" for a in top)
+    bear = sum(sentiment(a) == "Bearish" for a in top)
+    stock_net: dict[str, float] = {}
+    for a in top:
+        for s in a.symbols:
+            stock_net[s] = stock_net.get(s, 0) + a.score * a.impact
+    themes: dict[str, int] = {}
+    for a in top:
+        if a.kind == "macro":
+            for t in a.tags[:2]:
+                themes[t] = themes.get(t, 0) + 1
+    srt = sorted(stock_net.items(), key=lambda x: x[1])
+    return {"bullish": bull, "bearish": bear, "news_tone": round((bull - bear) / max(1, bull + bear), 2),
+            "top_positive": [s for s, v in srt[::-1][:6] if v > 0],
+            "top_negative": [s for s, v in srt[:6] if v < 0],
+            "macro_themes": sorted(themes, key=themes.get, reverse=True)[:6]}
+
+
+def radar_to_newsitems(arts: list[Article], n: int = 60) -> list[NewsItem]:
+    """Collapse top stock-linked articles into one NewsItem per symbol for the ranker."""
+    by: dict[str, list[str]] = {}
+    for a in arts[:n]:
+        if a.kind == "macro":
+            continue
+        for s in a.symbols[:2]:
+            by.setdefault(s, []).append(a.title + ". " + a.summary[:200])
+    return [NewsItem(s, " | ".join(t[:3]), derived=False) for s, t in by.items()]
+
+
+# --------------------------------------------------------------------------- #
+# 8. Pipeline
+# --------------------------------------------------------------------------- #
+def run_pipeline(text: str, fetch: bool = True, top_n: int = 5, min_value_cr: float = 15.0,
+                 symbol_overrides: dict | None = None, radar: list[Article] | None = None):
+    news = parse_news(text) if text else []
+    cues = parse_cues(text) if text else MarketCues()
+    symbols = {n.company: map_symbol(n.company) for n in news}
+    symbols.update(symbol_overrides or {})
+    if radar:
+        have = {symbols.get(n.company) for n in news}
+        for item in radar_to_newsitems(radar):
+            if item.company in have:                       # same stock: append radar text
+                for n in news:
+                    if symbols.get(n.company) == item.company:
+                        n.text += " | " + item.text
+            else:
+                news.append(item)
+                symbols[item.company] = item.company
+    data, ctx = {}, {}
+    if fetch:
+        ctx = fetch_index_context()
+        for s in set(symbols.values()):
+            data[s] = fetch_daily(s)
+    df = rank(news, cues, ctx, data, symbols, min_value_cr, top_n)
+    return df, news, cues, ctx, symbols
+
+
+# --------------------------------------------------------------------------- #
+# 9. Streamlit UI
+# --------------------------------------------------------------------------- #
+# --------------------------------------------------------------------------- #
+# 9a. Caution + login
+# --------------------------------------------------------------------------- #
+import hashlib
+import hmac
+import secrets as _secrets
+import time
+
+CAUTION_SHORT = ("⚠️ **CAUTION: Trading is injurious to financial and mental health.** "
+                 "As per SEBI studies, over 70% of individual intraday traders in the equity cash segment "
+                 "made losses (FY23), and about 9 in 10 individual F&O traders lose money. "
+                 "This app is NOT investment advice.")
+CAUTION_FULL = """
+### ⚠️ Statutory-style caution — please read
+
+**Trading is injurious to financial and mental health.**
+
+- **SEBI's intraday study:** more than **70% of individual intraday traders** in the equity cash
+  segment **incurred losses** in FY 2022-23. Among traders under 30, 76% lost money.
+- **SEBI's F&O studies:** about **9 out of 10 individual F&O traders lose money.**
+- This tool is an **automated research aid**. It is **not** a SEBI-registered investment adviser
+  or research analyst, and nothing it shows is a buy or sell recommendation.
+- News is pulled automatically from public sources and may be **wrong, late or misread**.
+  Market data from yfinance is **delayed about 15 minutes**.
+- Never trade money you cannot afford to lose. Always use a stop-loss, size positions small, and
+  consult a SEBI-registered adviser before investing.
+- You alone are responsible for your trading decisions and their outcomes.
+"""
+
+PBKDF2_ITER = 260_000
+
+
+def hash_password(password: str) -> str:
+    salt = _secrets.token_hex(16)
+    dk = hashlib.pbkdf2_hmac("sha256", password.encode(), bytes.fromhex(salt), PBKDF2_ITER)
+    return f"pbkdf2_sha256${PBKDF2_ITER}${salt}${dk.hex()}"
+
+
+def verify_password(password: str, stored: str) -> bool:
+    try:
+        algo, it, salt, h = stored.split("$")
+        if algo != "pbkdf2_sha256":
+            return False
+        dk = hashlib.pbkdf2_hmac("sha256", password.encode(), bytes.fromhex(salt), int(it))
+        return hmac.compare_digest(dk.hex(), h)
+    except Exception:
+        return False
+
+
+def _auth_config(st) -> dict | None:
+    """Reads [auth] from st.secrets. Returns None if not configured."""
+    try:
+        cfg = st.secrets.get("auth")
+        if cfg and cfg.get("users"):
+            return {"users": {k: dict(v) for k, v in cfg["users"].items()},
+                    "session_hours": float(cfg.get("session_hours", 12)),
+                    "max_attempts": int(cfg.get("max_attempts", 5)),
+                    "lockout_seconds": int(cfg.get("lockout_seconds", 300))}
+    except Exception:
+        pass
+    return None
+
+
+def login_gate(st) -> bool:
+    """Show the login page until a valid user signs in. Fails closed if auth isn't configured."""
+    ss = st.session_state
+    if os.environ.get("PREMARKET_AUTH_DISABLED") == "1":          # local dev only
+        ss.setdefault("user", {"username": "local", "name": "Local dev"})
+        return True
+    cfg = _auth_config(st)
+    if cfg is None:
+        st.error("🔒 Login is not configured, so the app is locked.")
+        st.markdown(
+            "Add users to **Streamlit secrets** (Cloud: *App → Settings → Secrets*; local: "
+            "`.streamlit/secrets.toml`). Generate a password hash with:\n\n"
+            "```\npython streamlit_app.py --hash-password\n```\n\n"
+            "```toml\n[auth]\nsession_hours = 12\n\n[auth.users.shiva]\nname = \"Shiva\"\n"
+            "password_hash = \"pbkdf2_sha256$260000$...\"\n```")
+        return False
+    user = ss.get("user")
+    if user and time.time() < ss.get("auth_expires", 0):
+        return True
+    if user:                                                       # session expired
+        ss.pop("user", None)
+        st.info("Session expired — please sign in again.")
+
+    st.title("📈 Premarket Intraday Agent")
+    st.warning(CAUTION_FULL)
+    locked_until = ss.get("locked_until", 0)
+    if time.time() < locked_until:
+        st.error(f"Too many failed attempts. Try again in {int(locked_until - time.time())} s.")
+        return False
+    with st.form("login", clear_on_submit=False):
+        st.subheader("🔐 Sign in")
+        u = st.text_input("Username").strip().lower()
+        p = st.text_input("Password", type="password")
+        ack = st.checkbox("I have read the caution above and understand that trading can cause "
+                          "financial loss. I will not treat this app's output as investment advice.")
+        ok = st.form_submit_button("Sign in", type="primary")
+    if ok:
+        if not ack:
+            st.error("Please acknowledge the caution to continue.")
+            return False
+        rec = {k.lower(): v for k, v in cfg["users"].items()}.get(u)
+        # always run a hash so timing doesn't reveal whether the user exists
+        good = verify_password(p, rec["password_hash"]) if rec else (verify_password(p, hash_password("x")) and False)
+        if good:
+            ss.user = {"username": u, "name": rec.get("name", u)}
+            ss.auth_expires = time.time() + cfg["session_hours"] * 3600
+            ss.failed = 0
+            st.rerun()
+        else:
+            ss.failed = ss.get("failed", 0) + 1
+            left = cfg["max_attempts"] - ss.failed
+            if left <= 0:
+                ss.locked_until = time.time() + cfg["lockout_seconds"]
+                ss.failed = 0
+                st.error("Too many failed attempts — locked temporarily.")
+            else:
+                st.error(f"Invalid username or password. {left} attempt(s) left.")
+    return False
+
+
+def logout_button(st):
+    u = st.session_state.get("user")
+    if not u:
+        return
+    st.caption(f"Signed in as **{u['name']}**")
+    if st.button("Log out"):
+        for k in ("user", "auth_expires", "radar", "result", "ocr"):
+            st.session_state.pop(k, None)
+        st.rerun()
+
+
+def _enable_cache(st):
+    """Wrap network/OCR calls in st.cache_data so reruns & multiple users don't refetch."""
+    g = globals()
+    if g.get("_CACHED"):
+        return
+    g["ocr_image"] = st.cache_data(show_spinner=False, max_entries=64)(ocr_image)
+    g["fetch_daily"] = st.cache_data(ttl=3 * 3600, show_spinner=False)(fetch_daily)
+    g["fetch_index_context"] = st.cache_data(ttl=1800, show_spinner=False)(fetch_index_context)
+    g["fetch_intraday"] = st.cache_data(ttl=120, show_spinner=False)(fetch_intraday)
+    g["fetch_feed"] = st.cache_data(ttl=600, show_spinner=False)(fetch_feed)
+    g["fetch_nse_filings"] = st.cache_data(ttl=600, show_spinner=False)(fetch_nse_filings)
+    g["fetch_bse_filings"] = st.cache_data(ttl=600, show_spinner=False)(fetch_bse_filings)
+    g["fetch_stock_headlines"] = st.cache_data(ttl=900, show_spinner=False)(fetch_stock_headlines)
+    g["load_nse_list"] = st.cache_resource(show_spinner=False)(load_nse_list)
+    g["_CACHED"] = True
+
+
+def _news_card(st, r):
+    with st.container(border=True):
+        st.markdown(f"**{r['#']}. {r['headline']}**")
+        st.caption(f"{r['sentiment']} · impact {r['impact']:.2f} · {r['stocks']} · {r['time']} · {r['sources']}")
+        if r["summary"] != r["headline"]:
+            st.write(r["summary"])
+        st.markdown(f"*{r['why']}*" + (f" — [source]({r['url']})" if r["url"] else ""))
+
+
+def streamlit_app():
+    import streamlit as st
+
+    st.set_page_config("Premarket Intraday Agent", "📈", layout="wide")
+    if not login_gate(st):
+        st.stop()
+    _enable_cache(st)
+    st.title("📈 Premarket Intraday Agent — NSE")
+    st.error(CAUTION_SHORT)
+    st.caption("Free news + filings + premarket screenshots → impact-scored news → ranked intraday "
+               "watchlist → live OR/VWAP triggers. Research aid only; not investment advice. No orders are placed.")
+
+    with st.sidebar:
+        logout_button(st)
+        st.divider()
+        top_n = st.slider("Watchlist picks", 3, 10, 5)
+        n_news = st.slider("Top news to summarise", 10, 40, 20)
+        hours = st.slider("News look-back (hours)", 6, 48, 18)
+        min_val = st.number_input("Min avg traded value (₹ cr/day)", 0.0, 500.0, 15.0, 5.0)
+        fetch = st.toggle("Fetch market data (yfinance)", True)
+        use_radar = st.toggle("Use news radar in ranking", True)
+        filings = st.toggle("Include NSE/BSE filings", True)
+        with st.expander("News sources"):
+            feeds = [f for f in FEEDS if st.checkbox(f, True, key="feed_" + f)]
+        st.divider()
+        st.markdown("**Manual overrides** (colour-coded signs are lost in OCR)")
+        gift_ovr = st.text_input("GIFT Nifty change % (e.g. -0.19)", "")
+        fii_ovr = st.text_input("FII net ₹ cr", "")
+
+    tab_news, tab_in, tab_watch = st.tabs(["📰 Top news", "🖼 Screenshots", "🏆 Watchlist & triggers"])
+
+    # ---------------- Screenshots ----------------
+    with tab_in:
+        files = st.file_uploader("Premarket screenshots", type=["jpg", "jpeg", "png"],
+                                 accept_multiple_files=True)
+        pasted = st.text_area("…or paste the report text", height=120)
+        if "ocr" not in st.session_state:
+            st.session_state.ocr = ""
+        if files and st.button("🔍 OCR screenshots", type="primary"):
+            with st.spinner("Reading screenshots…"):
+                try:
+                    st.session_state.ocr = f"\n{IMG_SEP}\n".join(ocr_image(f.getvalue()) for f in files)
+                except Exception as e:
+                    st.error(f"OCR unavailable ({type(e).__name__}). Install Tesseract "
+                             "(packages.txt on Streamlit Cloud) or paste the text instead.")
+        text = (st.session_state.ocr + "\n\n" + pasted).strip()
+        overrides = {}
+        if text:
+            with st.expander("Raw OCR text (edit to fix mistakes)"):
+                text = st.text_area("text", text, height=300, label_visibility="collapsed")
+            parsed = parse_news(text)
+            if parsed:
+                st.markdown(f"**Parsed {len(parsed)} news items — check symbols**")
+                sym_df = pd.DataFrame({"company": [n.company for n in parsed],
+                                       "symbol": [map_symbol(n.company) for n in parsed],
+                                       "headline": [n.text[:110] for n in parsed]})
+                sym_df = st.data_editor(sym_df, width="stretch", hide_index=True,
+                                        disabled=["company", "headline"], key="syms")
+                overrides = dict(zip(sym_df.company, sym_df.symbol))
+            else:
+                st.warning("No 'STOCKS IN NEWS' items found in the text.")
+        else:
+            st.info("Optional: upload the premarket carousel. The news radar works without it.")
+
+    # ---------------- News radar ----------------
+    with tab_news:
+        c1, c2 = st.columns([1, 3])
+        if c1.button("📡 Gather news", type="primary"):
+            with st.spinner(f"Fetching {len(feeds) + 2 * filings} free sources…"):
+                arts, status = gather_news(hours, set(overrides.values()), filings, feeds)
+                st.session_state.radar = (arts, status, datetime.now(IST))
+        if "radar" not in st.session_state:
+            c2.info("Pulls ET, Moneycontrol, Mint, Business Standard, BusinessLine, RBI, Google News "
+                    "and NSE/BSE filings, links stories to NSE stocks and ranks them by likely price impact.")
+        else:
+            arts, status, at = st.session_state.radar
+            ok = (status.status == "ok").sum()
+            c2.caption(f"{len(arts)} unique stories from {ok}/{len(status)} sources · fetched {at:%H:%M} IST")
+            if not arts:
+                st.warning("No stories fetched — check the source status below (network or blocked host).")
+            else:
+                b = market_brief(arts)
+                m1, m2, m3, m4 = st.columns(4)
+                m1.metric("News tone", b["news_tone"], help="(bullish − bearish) / total among top stories")
+                m2.metric("Bullish / Bearish", f"{b['bullish']} / {b['bearish']}")
+                m3.metric("Most positive", ", ".join(b["top_positive"][:3]) or "—")
+                m4.metric("Most negative", ", ".join(b["top_negative"][:3]) or "—")
+                if b["macro_themes"]:
+                    st.caption("Macro themes: " + " · ".join(b["macro_themes"]))
+                df_news = articles_df(arts, n_news)
+                st.subheader(f"Top {len(df_news)} market-moving stories")
+                view = st.radio("View", ["Cards", "Table"], horizontal=True, label_visibility="collapsed")
+                if view == "Cards":
+                    for _, r in df_news.iterrows():
+                        _news_card(st, r)
+                else:
+                    st.dataframe(df_news.drop(columns=["url"]), width="stretch", hide_index=True)
+                st.download_button("⬇ Top news CSV", df_news.to_csv(index=False).encode(),
+                                   f"top_news_{datetime.now(IST):%Y%m%d_%H%M}.csv", "text/csv")
+            with st.expander("Source status"):
+                st.dataframe(status, width="stretch", hide_index=True)
+
+    # ---------------- Watchlist ----------------
+    with tab_watch:
+        radar = st.session_state.get("radar", (None,))[0] if use_radar else None
+        if not text and not radar:
+            st.info("Gather news (📰 tab) and/or add screenshots (🖼 tab) first.")
+        elif st.button("⚡ Build watchlist", type="primary"):
+            with st.spinner("Scoring & fetching market data…"):
+                df, news, cues, ctx, symbols = run_pipeline(text, fetch, top_n, min_val, overrides, radar)
+                if gift_ovr or fii_ovr:
+                    if gift_ovr:
+                        cues.gift_chg_pct = float(gift_ovr)
+                    if fii_ovr:
+                        cues.fii_net = float(fii_ovr)
+                    data = {s: fetch_daily(s) for s in set(symbols.values())} if fetch else {}
+                    df = rank(news, cues, ctx, data, symbols, min_val, top_n)
+                st.session_state.result = (df, cues, ctx)
+
+        if "result" in st.session_state:
+            df, cues, ctx = st.session_state.result
+            tone, notes = market_tone(cues, ctx)
+            st.subheader("Market tone")
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("Tone (-1..+1)", tone)
+            c2.metric("GIFT Nifty", f"{cues.gift_nifty or '—'}",
+                      f"{cues.gift_chg_pct:+.2f}%" if cues.gift_chg_pct is not None else None)
+            c3.metric("FII net ₹cr", f"{cues.fii_net:+,.0f}" if cues.fii_net is not None else "—")
+            c4.metric("F&O ban", ", ".join(cues.fno_ban) or "—")
+            st.caption(" · ".join(notes))
+            if ctx.get("adr"):
+                st.caption("ADRs: " + ", ".join(f"{k} {v[1]:+.2f}%" for k, v in ctx["adr"].items()))
+
+            st.subheader(f"Top {len(df)} intraday watchlist")
+            if df.empty:
+                st.warning("Nothing passed the filters.")
+            else:
+                show = ["symbol", "bias", "conviction", "tags", "deal_cr", "deal_pct_mcap",
+                        "avg_value_cr", "atr_pct", "prev_close", "plan"]
+                st.dataframe(df[show], width="stretch", hide_index=True)
+                for _, r in df.iterrows():
+                    with st.expander(f"{r.symbol} — {r.bias} ({r.conviction})"):
+                        st.write(r.headline[:600])
+                        st.write("**Plan:**", r.plan)
+                        heads = fetch_stock_headlines(r.company if not r.company.isupper() else r.symbol)
+                        if heads:
+                            st.markdown("**Latest headlines**")
+                            for h in heads:
+                                st.markdown(f"- {h['time']} · [{h['headline']}]({h['url']}) — {h['source']}")
+                st.download_button("⬇ Watchlist CSV", df.to_csv(index=False).encode(),
+                                   f"watchlist_{datetime.now(IST):%Y%m%d}.csv", "text/csv")
+                if all_rows := df.attrs.get("all"):
+                    with st.expander("All scored items"):
+                        st.dataframe(pd.DataFrame(all_rows).sort_values("conviction", ascending=False),
+                                     width="stretch", hide_index=True)
+
+                st.subheader("Live triggers (after 09:30 IST)")
+                or_min = st.select_slider("Opening range (min)", [5, 15, 30], 15)
+                if st.button("🔄 Check live signals"):
+                    sigs = [live_signal(r.symbol, r.bias, or_min) for _, r in df.iterrows()]
+                    st.dataframe(pd.DataFrame(sigs), width="stretch", hide_index=True)
+                    st.caption("yfinance intraday is ~15 min delayed — confirm on your broker chart.")
+
+    st.divider()
+    with st.expander("⚠️ Caution & disclaimer", expanded=False):
+        st.markdown(CAUTION_FULL)
+    st.caption("Trading is injurious to financial health. Not investment advice. "
+               "Data: public RSS feeds, NSE/BSE announcements, yfinance (delayed).")
+
+
+# --------------------------------------------------------------------------- #
+def _cli(paths: list[str], fetch: bool = True, news: bool = False):
+    text = ""
+    for p in paths:
+        if p.lower().endswith((".jpg", ".jpeg", ".png")):
+            with open(p, "rb") as f:
+                text += ocr_image(f.read()) + f"\n{IMG_SEP}\n"
+        else:
+            with open(p, encoding="utf-8") as f:
+                text += f.read() + "\n\n"
+    radar = None
+    pd.set_option("display.width", 220, "display.max_colwidth", 90)
+    if news:
+        radar, status = gather_news()
+        print(status.to_string(index=False), "\n")
+        print(articles_df(radar, 20)[["#", "impact", "sentiment", "stocks", "headline", "why"]].to_string(index=False))
+        print("\nBrief:", market_brief(radar), "\n")
+    df, parsed, cues, ctx, _ = run_pipeline(text, fetch=fetch, radar=radar)
+    tone, notes = market_tone(cues, ctx)
+    print(f"Parsed {len(parsed)} items | tone {tone} | " + " · ".join(notes))
+    print(f"F&O ban: {cues.fno_ban}\n")
+    print("CAUTION: Trading is injurious to financial health. >70% of individual intraday traders "
+          "lost money in FY23 (SEBI). Not investment advice.\n")
+    if not df.empty:
+        print(df[["symbol", "bias", "conviction", "tags", "deal_pct_mcap", "plan"]].to_string(index=False))
+
+
+def _in_streamlit() -> bool:
+    try:
+        from streamlit.runtime.scriptrunner import get_script_run_ctx
+        return get_script_run_ctx() is not None
+    except Exception:
+        return False
+
+
+if _in_streamlit():
+    streamlit_app()
+elif __name__ == "__main__":
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--hash-password" in sys.argv:
+        import getpass
+        pw = getpass.getpass("New password: ")
+        if pw != getpass.getpass("Repeat: ") or len(pw) < 8:
+            sys.exit("Passwords don't match or are shorter than 8 characters.")
+        print("\nPaste into secrets.toml:\npassword_hash = \"" + hash_password(pw) + "\"")
+    elif not args and "--news" not in sys.argv:
+        print(__doc__)
+    else:
+        _cli(args, fetch="--offline" not in sys.argv, news="--news" in sys.argv)

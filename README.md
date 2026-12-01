@@ -1,0 +1,93 @@
+# 📈 Premarket Intraday Agent (NSE)
+
+**New: 📰 News Radar.** Gathers free news and exchange filings, links each story to NSE stocks,
+scores its likely price impact, and summarises the top 20 market-moving stories.
+
+Upload the morning premarket-report screenshots (Stocks in News, F&O ban, GIFT Nifty,
+FII/DII, ADRs). The app reads them with OCR, scores every stock on news sentiment ×
+deal materiality × liquidity × market tone, and ranks a top-N intraday watchlist with
+trade plans. After 09:30 IST it checks live opening-range and VWAP triggers.
+
+> ⚠️ **Caution: trading is injurious to financial and mental health.** As per SEBI, more than 70%
+> of individual intraday traders made losses in FY23, and about 9 in 10 individual F&O traders lose
+> money. This is a research aid only. It does not place orders and is not investment advice.
+
+## 🔐 Login setup (required, since the app stays locked until users are added)
+1. Generate a password hash on your machine:
+   ```bash
+   python streamlit_app.py --hash-password
+   ```
+2. Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` (for local runs) and paste
+   the hash in. On **Streamlit Cloud**, paste the same TOML into *App → Settings → Secrets*.
+3. Add more users with more `[auth.users.<name>]` blocks.
+
+Security details:
+- Passwords are stored only as salted PBKDF2-SHA256 hashes (260k iterations) and compared in constant time.
+- After 5 failed attempts the login locks for 5 minutes. Sessions expire after 12 hours.
+- Users must tick the caution acknowledgment before they can sign in.
+- `secrets.toml` is gitignored, so it is never pushed. For quick local testing only:
+  `PREMARKET_AUTH_DISABLED=1 streamlit run streamlit_app.py`.
+- Refreshing the browser tab starts a new session, so you'll need to sign in again.
+
+## Deploy on Streamlit Community Cloud
+1. Push this folder to a GitHub repo (public, or private with Streamlit access granted).
+2. Go to <https://share.streamlit.io> → **Create app** → pick the repo and branch.
+3. Main file: `streamlit_app.py`. Python version: 3.11 or 3.12 (Advanced settings).
+4. Before or after deploying, add your `[auth]` users under **Settings → Secrets**.
+5. Deploy. `packages.txt` installs Tesseract OCR and `requirements.txt` installs the Python deps.
+
+No API keys or secrets are needed. Market data comes from yfinance (free, intraday about 15 min
+delayed) and the NSE equity master list.
+
+## Run locally
+```bash
+pip install -r requirements.txt
+sudo apt install tesseract-ocr          # Windows: UB-Mannheim installer (auto-detected)
+streamlit run streamlit_app.py
+# or headless:
+python streamlit_app.py shot1.jpg shot2.jpg          # screenshots only
+python streamlit_app.py --news                       # top-20 news + watchlist from free sources
+python streamlit_app.py --news shot1.jpg shot2.jpg   # both
+```
+
+## News Radar: free sources
+| Source | What it adds |
+|---|---|
+| ET Markets / Stocks / Economy RSS | Market, stock and macro news |
+| Moneycontrol Markets / Business / Results RSS | Corporate news, quarterly results |
+| Mint Markets / Companies RSS | Market and company news |
+| Business Standard Markets / Companies RSS | Market and company news |
+| BusinessLine Markets RSS | Market news |
+| RBI press releases RSS | Policy, rates, regulation |
+| Google News RSS (3 queries) | Broad coverage, global cues, and per-stock headlines for each pick |
+| NSE corporate announcements API | Filings (orders, M&A, results, pledges). Routine filings are filtered out |
+| BSE corporate announcements API | Same, for BSE |
+
+**How a story is ranked:** impact = |rule-based sentiment| × source credibility × stock or
+macro relevance × recency decay (about 14 h) × corroboration (the same story across outlets is
+merged and counted) × a watchlist boost. Each of the top stories gets a short summary, a
+"why it matters" line (direction, affected stocks or sectors, reasons) and a source link.
+Stock-linked stories also feed the watchlist ranking. Turn this off with the sidebar toggle.
+
+On Streamlit Cloud, NSE and occasionally other sites may block shared IPs. The **Source status**
+panel shows which sources worked, and the radar still works with whatever loads.
+
+## Files
+| File | Purpose |
+|---|---|
+| `streamlit_app.py` | The whole app: OCR → parse → score → rank → live triggers |
+| `requirements.txt` | Python dependencies |
+| `packages.txt` | apt packages for Streamlit Cloud (Tesseract) |
+| `.streamlit/config.toml` | Theme and upload limit |
+| `.streamlit/secrets.toml.example` | Login config template (copy it, never commit the real one) |
+
+## Notes
+- **GIFT Nifty sign:** the report shows up/down by colour, which OCR loses. The app works out
+  the sign from Nifty's previous close. Override it in the sidebar if needed.
+- **Symbols:** fix any wrong match in the editable table. Add recurring ones to `ALIASES`.
+- **Rate limits:** Streamlit Cloud shares IPs, so Yahoo may throttle. Responses are cached
+  (daily data 3 h, intraday 2 min) and requests are retried. If data is missing, rerun after a minute.
+- **NSE list:** nseindia.com sometimes blocks cloud IPs. The app then falls back to the
+  built-in alias table and you can edit symbols in the UI.
+- **Tuning:** stock rules are `RULES` and macro or sector rules are `MACRO_RULES` (regex, weight,
+  tag), and sources are listed in `FEEDS`. Add or remove RSS URLs freely.
