@@ -1,0 +1,96 @@
+# Fetches market data on a schedule and publishes JSON to the `data` branch.
+# The Android app reads only these JSON files, so the phone never calls Yahoo/NSE.
+# Each run makes one small batched fetch, which keeps us well under every free API's limits.
+#
+# Optional repo secrets (Settings → Secrets and variables → Actions):
+#   NTFY_TOPIC         your private ntfy topic (push notifications), e.g. inday-siva-7f3k9q
+#   CALLMEBOT_PHONE    +91XXXXXXXXXX       (WhatsApp brief, optional)
+#   CALLMEBOT_APIKEY   key from CallMeBot
+name: Data pipeline
+
+on:
+  schedule:
+    - cron: "10 3 * * 1-5"         # 08:40 IST  brief (news + watchlist) + notifications
+    - cron: "*/15 4-9 * * 1-5"     # 09:30–15:15 IST every 15 min  live triggers
+    - cron: "40 1,5,7,11,13 * * 1-5"   # 07:10, 11:10, 13:10, 17:10, 19:10 IST  news refresh
+    - cron: "40 4 * * 0,6"         # weekends 10:10 IST  news refresh
+    - cron: "0 15 * * 1-5"         # 20:30 IST  long-term screen (Nifty 100)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "brief | news | signals | longterm"
+        default: "brief"
+
+permissions:
+  contents: write
+
+concurrency:                         # never two runs writing the data branch at once
+  group: data-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Kolkata
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+      CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+      CALLMEBOT_RECIPIENTS: ${{ secrets.CALLMEBOT_RECIPIENTS }}
+      LT_UNIVERSE: "Nifty 100"
+      LT_WORKERS: "3"                # gentle on Yahoo
+    steps:
+      - name: Pick mode
+        id: mode
+        run: |
+          S="${{ github.event.schedule }}"
+          case "$S" in
+            "10 3 * * 1-5")   M=brief ;;
+            "*/15 4-9 * * 1-5") M=signals ;;
+            "0 15 * * 1-5")   M=longterm ;;
+            "")               M="${{ inputs.mode }}" ;;
+            *)                M=news ;;
+          esac
+          # signals cron also fires 15:30–15:45; skip after market close
+          if [ "$M" = signals ] && [ "$(date +%H%M)" \> "1520" ]; then M=skip; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"; echo "Mode: $M"
+
+      - uses: actions/checkout@v4
+        if: steps.mode.outputs.mode != 'skip'
+
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.mode != 'skip'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        if: steps.mode.outputs.mode != 'skip'
+        run: pip install -r requirements.txt
+
+      - name: Check out data branch
+        if: steps.mode.outputs.mode != 'skip'
+        run: |
+          git config --global user.name  "inday-bot"
+          git config --global user.email "inday-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git clone --depth 1 --branch data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" databranch
+          else
+            mkdir databranch && cd databranch && git init -b data
+            git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            echo "# Data for the In-Day Android app (auto-generated)" > README.md
+          fi
+
+      - name: Run pipeline
+        if: steps.mode.outputs.mode != 'skip'
+        run: python streamlit_app.py --pipeline ${{ steps.mode.outputs.mode }} --out databranch
+
+      - name: Publish JSON
+        if: steps.mode.outputs.mode != 'skip'
+        run: |
+          cd databranch
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "data: ${{ steps.mode.outputs.mode }} $(date '+%Y-%m-%d %H:%M IST')"
+          for i in 1 2 3; do git push -q origin data && break; git pull -q --rebase origin data; done

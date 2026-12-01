@@ -11,6 +11,8 @@ Research / paper-trading aid only. It never places orders.
 Run:   streamlit run streamlit_app.py
 CLI:   python streamlit_app.py shot1.jpg shot2.jpg ... [--news] [--offline]
        python streamlit_app.py --news          (top-20 news + watchlist from free sources only)
+       python streamlit_app.py --whatsapp      (morning brief → WhatsApp; used by GitHub Actions)
+       python streamlit_app.py --signals --whatsapp   (live OR/VWAP triggers → WhatsApp)
 Cloud: push this folder to GitHub -> share.streamlit.io -> New app -> streamlit_app.py
 
 Deps:  pip install streamlit yfinance pandas pytesseract pillow
@@ -595,9 +597,9 @@ def trade_plan(r) -> str:
     return f"Trade only a clean OR break (either side) with volume; SL {stop}{pdh}"
 
 
-def live_signal(symbol: str, bias: str, or_minutes: int = 15) -> dict:
+def live_signal(symbol: str, bias: str, or_minutes: int = 15, data: pd.DataFrame | None = None) -> dict:
     """Opening-range + VWAP check on 5-min candles."""
-    d = fetch_intraday(symbol)
+    d = data if data is not None else fetch_intraday(symbol)
     if d.empty:
         return {"symbol": symbol, "status": "no intraday data yet"}
     start = d.index[0]
@@ -1219,7 +1221,8 @@ def run_longterm(symbols: list[str], weights: dict | None = None, progress=None)
     from concurrent.futures import ThreadPoolExecutor, as_completed
     symbols = list(dict.fromkeys(s.strip().upper() for s in symbols if s.strip()))
     rows = []
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    workers = int(os.environ.get("LT_WORKERS", "6"))
+    with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = [ex.submit(fetch_fundamentals, s) for s in symbols]
         for k, f in enumerate(as_completed(futs), 1):
             rows.append(f.result())
@@ -1233,6 +1236,307 @@ def run_longterm(symbols: list[str], weights: dict | None = None, progress=None)
         return pd.DataFrame()
     px = fetch_price_stats(tuple(fund.symbol))
     return longterm_screen(fund, px, weights)
+
+
+# --------------------------------------------------------------------------- #
+# 7c. WhatsApp delivery (CallMeBot free personal API, or Meta WhatsApp Cloud API)
+# --------------------------------------------------------------------------- #
+WA_CAUTION = "⚠️ _Trading is injurious to financial health. >70% of individual intraday traders lost money (SEBI, FY23). Not investment advice._"
+
+
+def _wa_emoji(sent: str) -> str:
+    return {"Bullish": "🟢", "Bearish": "🔴", "Two-way": "🟡"}.get(sent, "⚪")
+
+
+def build_whatsapp_report(arts: list[Article] | None, df: pd.DataFrame | None, cues: MarketCues | None,
+                          ctx: dict | None, n_news: int = 10) -> str:
+    now = datetime.now(IST)
+    L = [f"*📈 Premarket Brief: {now:%a %d %b %Y, %H:%M} IST*", WA_CAUTION, ""]
+    if cues is not None:
+        tone, notes = market_tone(cues, ctx or {})
+        L.append(f"*Market tone:* {tone:+.2f} · " + " · ".join(n for n in notes if "OI range" not in n))
+    if arts:
+        b = market_brief(arts)
+        L.append(f"*News tone:* {b['news_tone']:+.2f} ({b['bullish']}🟢 / {b['bearish']}🔴)")
+        if b["macro_themes"]:
+            L.append("*Macro:* " + " · ".join(b["macro_themes"][:4]))
+        L += ["", f"*📰 Top {min(n_news, len(arts))} market-moving news*"]
+        for i, a in enumerate(arts[:n_news], 1):
+            who = ", ".join(a.symbols) or (a.sectors.split(",")[0] if a.sectors else "Market")
+            src = f" _({len(a.sources)} sources)_" if len(a.sources) > 1 else ""
+            title = a.title if len(a.title) <= 110 else a.title[:107] + "…"
+            L.append(f"{i}. {_wa_emoji(sentiment(a))} *{who}*: {title}{src}")
+    if df is not None and not df.empty:
+        L += ["", f"*🏆 Intraday watchlist (top {len(df)})*"]
+        for i, r in enumerate(df.itertuples(), 1):
+            L.append(f"{i}. *{r.symbol}* {r.bias} ({r.conviction}) · {r.tags.split(',')[0] if r.tags else ''}")
+            L.append(f"    ↳ {r.plan.split(' | ')[0]}")
+        L += ["", "_Skip the first 15 min. Hard stop-loss on every trade. Exit all by 3:10 PM._"]
+    return "\n".join(L)
+
+
+def build_signals_message(df: pd.DataFrame, or_minutes: int = 15) -> str:
+    now = datetime.now(IST)
+    L = [f"*⏱ Live triggers: {now:%H:%M} IST* _(yfinance ~15 min delayed)_"]
+    icon = {"LONG TRIGGERED": "✅", "SHORT TRIGGERED": "🔻", "BIAS FAILED — skip": "❌"}
+    for r in df.itertuples():
+        s = live_signal(r.symbol, r.bias, or_minutes)
+        if "signal" not in s:
+            L.append(f"• *{r.symbol}* {r.bias}: {s.get('status', 'no data')}")
+            continue
+        L.append(f"• *{r.symbol}* {r.bias}: {icon.get(s['signal'], '⏳')} {s['signal']} @ {s['last']} "
+                 f"(OR {s['OR_low']}–{s['OR_high']}, VWAP {s['VWAP']}, rVol {s['rel_vol']})")
+    L += ["", WA_CAUTION]
+    return "\n".join(L)
+
+
+def wa_chunks(text: str, limit: int = 1500) -> list[str]:
+    """Split on line boundaries so each WhatsApp message stays readable."""
+    out, cur = [], ""
+    for line in text.split("\n"):
+        if len(cur) + len(line) + 1 > limit and cur:
+            out.append(cur.rstrip())
+            cur = ""
+        cur += line + "\n"
+    if cur.strip():
+        out.append(cur.rstrip())
+    if len(out) > 1:
+        out = [f"{m}\n_({i}/{len(out)})_" for i, m in enumerate(out, 1)]
+    return out
+
+
+def wa_config(st=None) -> dict:
+    """Read from st.secrets['whatsapp'] (app) or environment variables (GitHub Actions / CLI)."""
+    cfg = {}
+    if st is not None:
+        try:
+            cfg = dict(st.secrets.get("whatsapp", {}))
+        except Exception:
+            cfg = {}
+    env = os.environ
+    cfg.setdefault("provider", env.get("WA_PROVIDER", "callmebot"))
+    # CallMeBot: each phone has its own key → "+91XXXXXXXXXX:APIKEY,+91YYYYYYYYYY:APIKEY2"
+    cfg.setdefault("callmebot_recipients", env.get("CALLMEBOT_RECIPIENTS", ""))
+    if not cfg["callmebot_recipients"] and env.get("CALLMEBOT_PHONE"):
+        cfg["callmebot_recipients"] = f"{env['CALLMEBOT_PHONE']}:{env.get('CALLMEBOT_APIKEY', '')}"
+    cfg.setdefault("meta_token", env.get("META_WA_TOKEN", ""))
+    cfg.setdefault("meta_phone_id", env.get("META_WA_PHONE_ID", ""))
+    cfg.setdefault("meta_to", env.get("META_WA_TO", ""))           # comma-separated, e.g. 9198xxxxxxx
+    return cfg
+
+
+def send_callmebot(text: str, recipients: str) -> list[str]:
+    import requests
+    res = []
+    for pair in [p.strip() for p in recipients.split(",") if p.strip()]:
+        phone, _, key = pair.rpartition(":")
+        for i, chunk in enumerate(wa_chunks(text)):
+            if i:
+                time.sleep(4)                                       # CallMeBot asks for spacing
+            try:
+                r = requests.get("https://api.callmebot.com/whatsapp.php",
+                                 params={"phone": phone, "text": chunk, "apikey": key}, timeout=30)
+                ok = r.status_code == 200 and "error" not in r.text.lower()[:300]
+                res.append(f"{phone[-4:].rjust(len(phone), '•')} part {i + 1}: {'sent' if ok else 'FAILED ' + str(r.status_code)}")
+            except Exception as e:
+                res.append(f"{phone[-4:]} part {i + 1}: FAILED {type(e).__name__}")
+    return res
+
+
+def send_meta_cloud(text: str, token: str, phone_id: str, to: str) -> list[str]:
+    """Official Cloud API. Free-form text only delivers inside the 24-h window after the recipient
+    last messaged your business number; outside it you must send an approved template."""
+    import requests
+    res = []
+    for num in [n.strip().lstrip("+") for n in to.split(",") if n.strip()]:
+        for i, chunk in enumerate(wa_chunks(text, 4000)):
+            try:
+                r = requests.post(f"https://graph.facebook.com/v21.0/{phone_id}/messages",
+                                  headers={"Authorization": f"Bearer {token}"},
+                                  json={"messaging_product": "whatsapp", "to": num, "type": "text",
+                                        "text": {"preview_url": False, "body": chunk}}, timeout=30)
+                res.append(f"…{num[-4:]} part {i + 1}: {'sent' if r.ok else 'FAILED ' + r.text[:120]}")
+            except Exception as e:
+                res.append(f"…{num[-4:]} part {i + 1}: FAILED {type(e).__name__}")
+    return res
+
+
+def send_whatsapp(text: str, cfg: dict) -> list[str]:
+    if cfg.get("provider") == "meta":
+        if not (cfg.get("meta_token") and cfg.get("meta_phone_id") and cfg.get("meta_to")):
+            return ["Meta Cloud API not configured (META_WA_TOKEN / META_WA_PHONE_ID / META_WA_TO)"]
+        return send_meta_cloud(text, cfg["meta_token"], cfg["meta_phone_id"], cfg["meta_to"])
+    if not cfg.get("callmebot_recipients"):
+        return ["CallMeBot not configured (CALLMEBOT_PHONE + CALLMEBOT_APIKEY)"]
+    return send_callmebot(text, cfg["callmebot_recipients"])
+
+
+# --------------------------------------------------------------------------- #
+# 7d. Data pipeline for the Android app (GitHub Actions → JSON → APK)
+#     One batched fetch per scheduled run; the phone only reads static JSON,
+#     so the app itself never hits Yahoo/NSE rate limits.
+# --------------------------------------------------------------------------- #
+import json
+
+
+def _jsonable(v):
+    if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
+        return None
+    if hasattr(v, "item"):                     # numpy scalars
+        return _jsonable(v.item())
+    if isinstance(v, datetime):
+        return v.isoformat()
+    return v
+
+
+def df_records(df: pd.DataFrame, cols: list[str] | None = None) -> list[dict]:
+    if df is None or df.empty:
+        return []
+    d = df[[c for c in (cols or df.columns) if c in df.columns]]
+    return [{k: _jsonable(v) for k, v in r.items()} for r in d.to_dict("records")]
+
+
+def write_json(path: str, obj: dict):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1, default=_jsonable)
+    os.replace(tmp, path)
+
+
+def read_json(path: str) -> dict:
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def live_signals_batch(df: pd.DataFrame, or_minutes: int = 15) -> list[dict]:
+    """All watchlist symbols in ONE yfinance request (falls back per-symbol)."""
+    import yfinance as yf
+    syms = list(df.symbol)
+    out = []
+    try:
+        data = yf.download([s + ".NS" for s in syms], period="1d", interval="5m", group_by="ticker",
+                           auto_adjust=False, threads=False, progress=False)
+    except Exception:
+        data = None
+    for r in df.itertuples():
+        try:
+            d = (data[r.symbol + ".NS"] if len(syms) > 1 else data).dropna()
+            d = d.tz_convert(IST) if d.index.tz is not None else d.tz_localize("UTC").tz_convert(IST)
+            s = live_signal(r.symbol, r.bias, or_minutes, data=d)
+        except Exception:
+            s = live_signal(r.symbol, r.bias, or_minutes)
+        s["bias"] = r.bias
+        out.append({k: _jsonable(v) for k, v in s.items()})
+    return out
+
+
+def send_ntfy(title: str, message: str, topic: str, priority: int = 3, tags: str = "chart_with_upwards_trend",
+              click: str = "") -> str:
+    """Free push notifications via ntfy.sh (install the 'ntfy' app and subscribe to your topic)."""
+    import requests
+    if not topic:
+        return "ntfy: no topic set"
+    try:
+        r = requests.post("https://ntfy.sh/", timeout=20, json={
+            "topic": topic, "title": title[:250], "message": message[:3900], "priority": priority,
+            "tags": [t for t in tags.split(",") if t], **({"click": click} if click else {})})
+        return "ntfy: sent" if r.ok else f"ntfy: FAILED {r.status_code}"
+    except Exception as e:
+        return f"ntfy: FAILED {type(e).__name__}"
+
+
+def _status(arts_status: pd.DataFrame | None) -> list[dict]:
+    return df_records(arts_status) if arts_status is not None else []
+
+
+def pipeline(mode: str, out_dir: str, notify: bool = True, screenshots_text: str = "") -> list[str]:
+    """mode: brief | news | signals | longterm. Writes <out_dir>/<mode>.json and sends alerts."""
+    log, now = [], datetime.now(IST)
+    topic = os.environ.get("NTFY_TOPIC", "")
+    app_link = os.environ.get("APP_LINK", "")
+    meta = {"generated_at": now.isoformat(), "generated_ist": now.strftime("%a %d %b %Y, %H:%M IST")}
+
+    if mode in ("brief", "news"):
+        arts, status = gather_news()
+        news = df_records(articles_df(arts, 25))
+        brief_info = market_brief(arts) if arts else {}
+        if not arts:                                            # keep last good news if all sources failed
+            prev = read_json(os.path.join(out_dir, "news.json"))
+            if prev.get("news"):
+                log.append("news: all sources failed, keeping previous file")
+                return log
+        write_json(os.path.join(out_dir, "news.json"),
+                   {**meta, "brief": brief_info, "news": news, "sources": _status(status)})
+        log.append(f"news.json: {len(news)} stories from {(status.status == 'ok').sum()}/{len(status)} sources")
+
+    if mode == "brief":
+        df, parsed, cues, ctx, _ = run_pipeline(screenshots_text, fetch=True, radar=arts)
+        tone, notes = market_tone(cues, ctx)
+        wl = df_records(df, ["symbol", "company", "bias", "conviction", "tags", "plan", "prev_close",
+                             "prev_high", "prev_low", "atr", "avg_value_cr", "headline"])
+        write_json(os.path.join(out_dir, "brief.json"), {
+            **meta, "date": now.strftime("%Y-%m-%d"),
+            "market": {"tone": tone, "notes": notes, "gift_nifty": cues.gift_nifty, "gift_chg_pct": cues.gift_chg_pct,
+                       "fii_net": cues.fii_net, "fno_ban": cues.fno_ban,
+                       "adr": {k: v[1] for k, v in ctx.get("adr", {}).items()}},
+            "watchlist": wl})
+        log.append(f"brief.json: {len(wl)} watchlist picks")
+        if notify:
+            msg = build_whatsapp_report(arts, df, cues, ctx)
+            if topic:
+                short = "\n".join(f"{w['symbol']} {w['bias']} ({w['conviction']})" for w in wl) or "No picks today"
+                log.append(send_ntfy(f"📈 Premarket brief {now:%d %b}", short + "\n\n⚠ Trading is injurious to "
+                                     "financial health. Not advice.", topic, 4, "chart_with_upwards_trend", app_link))
+            cfg = wa_config()
+            if cfg.get("callmebot_recipients") or cfg.get("meta_token"):
+                log += send_whatsapp(msg, cfg)
+
+    elif mode == "signals":
+        brief = read_json(os.path.join(out_dir, "brief.json"))
+        if brief.get("date") != now.strftime("%Y-%m-%d") or not brief.get("watchlist"):
+            log.append("signals: no brief for today yet, skipping")
+            return log
+        wl = pd.DataFrame(brief["watchlist"])
+        sigs = live_signals_batch(wl)
+        prev = read_json(os.path.join(out_dir, "signals.json"))
+        prev_map = {s["symbol"]: s.get("signal") for s in prev.get("signals", [])} \
+            if prev.get("generated_at", "")[:10] == now.strftime("%Y-%m-%d") else {}
+        write_json(os.path.join(out_dir, "signals.json"), {**meta, "signals": sigs})
+        changed = [s for s in sigs if s.get("signal") and s.get("signal") != "WAIT"
+                   and prev_map.get(s["symbol"]) != s.get("signal")]
+        log.append(f"signals.json: {len(sigs)} symbols, {len(changed)} new trigger(s)")
+        if notify and changed and topic:
+            body = "\n".join(f"{s['symbol']} {s['bias']}: {s['signal']} @ {s.get('last')} "
+                             f"(OR {s.get('OR_low')}-{s.get('OR_high')}, VWAP {s.get('VWAP')})" for s in changed)
+            log.append(send_ntfy(f"⏱ {len(changed)} trigger(s) {now:%H:%M}", body + "\n(data ~15 min delayed)",
+                                 topic, 5, "rotating_light", app_link))
+        if notify and "09:40" <= now.strftime("%H:%M") <= "09:55":       # one WhatsApp summary per day
+            cfg = wa_config()
+            if cfg.get("callmebot_recipients"):
+                log += send_whatsapp(build_signals_message(wl), cfg)
+
+    elif mode == "longterm":
+        uni = os.environ.get("LT_UNIVERSE", "Nifty 100")
+        syms, src = load_index_symbols(uni)
+        res = run_longterm(syms)
+        prev = read_json(os.path.join(out_dir, "longterm.json"))
+        if res.empty or len(res) < 0.5 * len(syms):                # partial/blocked → merge with previous
+            old = pd.DataFrame(prev.get("rows", []))
+            if not old.empty:
+                res = pd.concat([res, old[~old.symbol.isin(res.symbol if not res.empty else [])]]) \
+                    .sort_values("score", ascending=False)
+                log.append(f"longterm: only partial fresh data, merged with previous ({len(res)} rows)")
+        if res.empty:
+            log.append("longterm: no data, keeping previous file")
+            return log
+        write_json(os.path.join(out_dir, "longterm.json"),
+                   {**meta, "universe": uni, "source": src, "rows": df_records(res, LT_COLS + ["price", "upside_pct"])})
+        log.append(f"longterm.json: {len(res)} stocks ({uni})")
+    return log
 
 
 # --------------------------------------------------------------------------- #
@@ -1589,6 +1893,13 @@ def streamlit_app():
                     st.dataframe(df_news.drop(columns=["url"]), width="stretch", hide_index=True)
                 st.download_button("⬇ Top news CSV", df_news.to_csv(index=False).encode(),
                                    f"top_news_{datetime.now(IST):%Y%m%d_%H%M}.csv", "text/csv")
+                if st.button("📲 Send top news to WhatsApp"):
+                    res = st.session_state.get("result")
+                    msg = build_whatsapp_report(arts, res[0] if res else None, res[1] if res else None,
+                                                res[2] if res else None)
+                    st.code(msg, language=None)
+                    for line in send_whatsapp(msg, wa_config(st)):
+                        (st.success if "sent" in line else st.error)(line)
             with st.expander("Source status"):
                 st.dataframe(status, width="stretch", hide_index=True)
 
@@ -1641,6 +1952,11 @@ def streamlit_app():
                                 st.markdown(f"- {h['time']} · [{h['headline']}]({h['url']}) — {h['source']}")
                 st.download_button("⬇ Watchlist CSV", df.to_csv(index=False).encode(),
                                    f"watchlist_{datetime.now(IST):%Y%m%d}.csv", "text/csv")
+                if st.button("📲 Send brief to WhatsApp"):
+                    radar_now = st.session_state.get("radar", (None,))[0]
+                    msg = build_whatsapp_report(radar_now, df, cues, ctx)
+                    for line in send_whatsapp(msg, wa_config(st)):
+                        (st.success if "sent" in line else st.error)(line)
                 if all_rows := df.attrs.get("all"):
                     with st.expander("All scored items"):
                         st.dataframe(pd.DataFrame(all_rows).sort_values("conviction", ascending=False),
@@ -1703,7 +2019,34 @@ if _in_streamlit():
     streamlit_app()
 elif __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    if "--longterm" in sys.argv:
+    if "--pipeline" in sys.argv:                   # used by .github/workflows/data-pipeline.yml
+        mode = sys.argv[sys.argv.index("--pipeline") + 1]
+        out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "data"
+        for line in pipeline(mode, out, notify="--no-notify" not in sys.argv):
+            print(line)
+    elif "--signals" in sys.argv:                    # live triggers for today's watchlist → WhatsApp
+        radar, _ = gather_news()
+        df, *_ = run_pipeline("", fetch=True, radar=radar)
+        msg = build_signals_message(df) if not df.empty else "No watchlist today."
+        print(msg)
+        if "--whatsapp" in sys.argv:
+            print("\n".join(send_whatsapp(msg, wa_config())))
+    elif "--whatsapp" in sys.argv:                 # morning brief → WhatsApp
+        text = ""
+        for p_ in args:
+            if p_.lower().endswith((".jpg", ".jpeg", ".png")):
+                with open(p_, "rb") as f:
+                    text += ocr_image(f.read()) + f"\n{IMG_SEP}\n"
+            elif os.path.exists(p_):
+                with open(p_, encoding="utf-8") as f:
+                    text += f.read()
+        radar, status = gather_news()
+        print(status.to_string(index=False))
+        df, parsed, cues, ctx, _ = run_pipeline(text, fetch=True, radar=radar)
+        msg = build_whatsapp_report(radar, df, cues, ctx)
+        print("\n" + msg + "\n")
+        print("\n".join(send_whatsapp(msg, wa_config())))
+    elif "--longterm" in sys.argv:
         syms, src = load_index_symbols("Nifty 100") if not args else (args, "custom")
         res = run_longterm(syms)
         pd.set_option("display.width", 220, "display.max_colwidth", 80)

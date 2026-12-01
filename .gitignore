@@ -3,3 +3,10 @@ __pycache__/
 .venv/
 .streamlit/secrets.toml
 *.csv
+keystore.p12
+*.p12
+*.jks
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties

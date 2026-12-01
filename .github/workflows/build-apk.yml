@@ -1,0 +1,80 @@
+# Builds the In-Day Android APK and publishes it as a GitHub Release you can download on your phone.
+# Runs whenever android/ changes, or manually from Actions → Build Android APK → Run workflow.
+#
+# Optional (recommended) secrets so updates install over the old app without uninstalling:
+#   ANDROID_KEYSTORE_B64       base64 of keystore.p12   (made by: python tools/make_keystore.py)
+#   ANDROID_KEYSTORE_PASSWORD  its password
+#   ANDROID_KEY_ALIAS          inday
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/build-apk.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Point the app at this repo's data branch
+        run: |
+          cat > android/app/src/main/assets/www/config.js <<JS
+          window.APP_CONFIG = {
+            dataBase: "https://raw.githubusercontent.com/${{ github.repository }}/data/",
+            version: "1.0.${{ github.run_number }}"
+          };
+          JS
+          cat android/app/src/main/assets/www/config.js
+
+      - name: Signing key (optional)
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/keystore.p12"
+            echo "KEYSTORE_PATH=$RUNNER_TEMP/keystore.p12" >> "$GITHUB_ENV"
+            echo "Using your release key"
+          else
+            echo "No ANDROID_KEYSTORE_B64 secret, signing with a temporary debug key"
+          fi
+
+      - name: Build
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: gradle -p android assembleRelease --no-daemon --stacktrace
+
+      - name: Rename
+        run: cp android/app/build/outputs/apk/release/app-release.apk "InDay-v1.0.${{ github.run_number }}.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: InDay-apk
+          path: InDay-*.apk
+
+      - name: Publish release (download link for your phone)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-v1.0.${{ github.run_number }}
+          name: In-Day v1.0.${{ github.run_number }}
+          body: |
+            Install: open this page on your phone → tap the .apk → allow "Install unknown apps" for your browser.
+            ⚠️ Trading is injurious to financial health. Research aid only, not investment advice.
+          files: InDay-*.apk
+          make_latest: true

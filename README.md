@@ -1,6 +1,8 @@
 # 📈 Premarket Intraday Agent (NSE)
 
-**New: 📰 News Radar.** Gathers free news and exchange filings, links each story to NSE stocks,
+**📱 Android app:** see [ANDROID_SETUP.md](ANDROID_SETUP.md). It's a PIN-locked APK built by GitHub Actions, gets push alerts, and makes no rate-limited calls from the phone.
+
+**📰 News Radar.** Gathers free news and exchange filings, links each story to NSE stocks,
 scores its likely price impact, and summarises the top 20 market-moving stories.
 
 Upload the morning premarket-report screenshots (Stocks in News, F&O ban, GIFT Nifty,
@@ -49,6 +51,34 @@ python streamlit_app.py shot1.jpg shot2.jpg          # screenshots only
 python streamlit_app.py --news                       # top-20 news + watchlist from free sources
 python streamlit_app.py --news shot1.jpg shot2.jpg   # both
 ```
+
+## 📲 WhatsApp automation
+Every weekday the free **GitHub Actions** `Data pipeline` workflow runs the agent and sends you:
+- **08:45 IST: premarket brief**, with market tone, macro themes, the top 10 news stories (sentiment and
+  linked stocks), the top-5 intraday watchlist with plans, and the caution.
+- **about 09:45 IST: live triggers**, showing for each pick whether it is LONG/SHORT TRIGGERED, BIAS FAILED, or still waiting. Phone alerts via ntfy go out whenever a pick changes state.
+
+### Setup (about 5 minutes)
+1. **Get a free CallMeBot key (personal use).** Save **+34 644 51 95 23** as a contact. On WhatsApp, send it
+   `I allow callmebot to send me messages`, then wait for the reply that contains your **APIKEY**.
+   (If nothing arrives within 2 minutes, try again after 24 hours. Check callmebot.com for the current number.)
+2. **Add the GitHub secrets.** In the repo, go to **Settings → Secrets and variables → Actions → New repository secret**:
+   - `CALLMEBOT_PHONE` = `+91XXXXXXXXXX` (your WhatsApp number, with country code)
+   - `CALLMEBOT_APIKEY` = the key from step 1
+3. **Test it.** Go to **Actions → Data pipeline → Run workflow** (mode `brief`).
+   The brief should reach your WhatsApp within about 2 minutes.
+4. After that it runs automatically Mon–Fri. GitHub's scheduled jobs can start 5–15 minutes late at busy times.
+
+Optional:
+- **More people:** each person activates CallMeBot themselves. Then set
+  `CALLMEBOT_RECIPIENTS` = `+91AAA:KEY1,+91BBB:KEY2`.
+- **Official route (business or groups):** set `WA_PROVIDER=meta` with `META_WA_TOKEN`, `META_WA_PHONE_ID` and
+  `META_WA_TO`. Meta charges per message, and messages your business sends first must use an approved template.
+- **Buttons in the app:** add the `[whatsapp]` block from `secrets.toml.example` to the Streamlit secrets.
+  This enables the 📲 *Send to WhatsApp* buttons on the News and Watchlist tabs.
+- **Holidays:** the schedule doesn't know NSE holidays. On those days you'll get a brief with older news.
+
+CLI: `python streamlit_app.py --whatsapp` (brief) · `python streamlit_app.py --signals --whatsapp` (triggers).
 
 ## 💎 Long-term screener
 Pick a universe (Nifty 50 / Next 50 / 100 / 200 / Midcap 150, loaded live from NSE with a built-in
@@ -100,6 +130,10 @@ panel shows which sources worked, and the radar still works with whatever loads.
 | `requirements.txt` | Python dependencies |
 | `packages.txt` | apt packages for Streamlit Cloud (Tesseract) |
 | `.streamlit/config.toml` | Theme and upload limit |
+| `.github/workflows/data-pipeline.yml` | Scheduled data → JSON on the `data` branch, plus ntfy and WhatsApp alerts |
+| `.github/workflows/build-apk.yml` | Builds the Android APK and publishes a Release |
+| `android/` | Android app (Java WebView shell + offline HTML UI) |
+| `tools/make_keystore.py` | One-time APK signing key |
 | `.streamlit/secrets.toml.example` | Login config template (copy it, never commit the real one) |
 
 ## Notes

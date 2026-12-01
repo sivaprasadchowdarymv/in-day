@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src https:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'">
+<title>In-Day</title>
+<script src="config.js"></script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--card2:#1e222b;--line:#2a2f3a;--tx:#e8eaf0;--mut:#9aa3b2;
+--g:#22c55e;--r:#ef4444;--y:#facc15;--b:#60a5fa;--rad:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,Roboto,sans-serif}
+button,input,select{font:inherit;color:inherit}
+.hidden{display:none!important}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:10px}
+.hrow h1{font-size:18px;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.upd{max-width:46%;text-align:right}
+.upd{font-size:12px;color:var(--mut)}
+.iconbtn{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.caution{margin-top:8px;background:#2a1215;border:1px solid #5b1d22;color:#fecaca;border-radius:10px;padding:6px 10px;font-size:12px}
+main{padding:12px 12px 90px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#12151b;border-top:1px solid var(--line);
+padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:none;border:0;padding:9px 0 8px;color:var(--mut);font-size:11px}
+nav button b{display:block;font-size:19px;font-weight:400}
+nav button.on{color:var(--tx)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:12px;margin-bottom:10px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
+.tile .k{font-size:11px;color:var(--mut)} .tile .v{font-size:17px;font-weight:600;margin-top:2px}
+.chip{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;margin:0 4px 4px 0;
+background:var(--card2);border:1px solid var(--line)}
+.bull{color:var(--g);border-color:#1f5134;background:#0f2418}.bear{color:var(--r);border-color:#5b1d22;background:#2a1215}
+.two{color:var(--y);border-color:#5a4a12;background:#272010}.neu{color:var(--mut)}
+.h{font-weight:600;margin:4px 0}.mut{color:var(--mut);font-size:13px}.sm{font-size:12px}
+.why{font-style:italic;color:#cbd5e1;font-size:13px;margin-top:6px}
+a.src{color:var(--b);font-size:13px;text-decoration:none}
+.sec{font-size:13px;color:var(--mut);margin:14px 2px 8px;text-transform:uppercase;letter-spacing:.06em}
+.bar{height:6px;background:var(--card2);border-radius:6px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#16a34a,#22c55e)}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}
+.grid div{background:var(--card2);border-radius:8px;padding:6px}.grid .k{font-size:10px;color:var(--mut)}
+.filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px}
+.filters .chip{white-space:nowrap;padding:5px 10px;font-size:12px}.filters .chip.on{background:#1d3b2a;color:#bbf7d0}
+select,input[type=text],input[type=url],input[type=password],input[type=number]{width:100%;background:var(--card2);
+border:1px solid var(--line);border-radius:10px;padding:10px;margin:6px 0}
+.btn{width:100%;background:#16a34a;border:0;border-radius:12px;padding:12px;font-weight:600;margin-top:8px}
+.btn.sec2{background:var(--card2);border:1px solid var(--line)}
+.empty{text-align:center;color:var(--mut);padding:30px 10px}
+.badge{font-size:11px;padding:1px 6px;border-radius:6px;background:#3b2f0b;color:#fde68a;margin-left:6px}
+/* lock */
+#lock{position:fixed;inset:0;background:var(--bg);z-index:20;display:flex;flex-direction:column;align-items:center;
+justify-content:center;padding:24px}
+#lock h2{margin:6px 0}.dots{display:flex;gap:12px;margin:18px 0}
+.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--mut)}.dots i.f{background:var(--tx);border-color:var(--tx)}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:14px}
+.pad button{height:64px;border-radius:50%;background:var(--card2);border:1px solid var(--line);font-size:22px}
+#lockmsg{min-height:20px;color:var(--r);font-size:13px;margin-top:10px;text-align:center}
+#setup{position:fixed;inset:0;background:var(--bg);z-index:21;overflow:auto;padding:18px}
+.cbox{display:flex;gap:10px;align-items:flex-start;margin:12px 0}.cbox input{margin-top:4px;transform:scale(1.3)}
+details summary{cursor:pointer;color:var(--b)}
+</style>
+</head>
+<body>
+
+<!-- first-run: caution + PIN -->
+<div id="setup" class="hidden">
+  <h2>⚠️ Before you start</h2>
+  <div class="card" style="border-color:#5b1d22">
+    <b>Trading is injurious to financial and mental health.</b>
+    <ul class="sm">
+      <li><b>SEBI:</b> more than <b>70% of individual intraday traders</b> in the equity cash segment made losses in FY 2022-23.</li>
+      <li><b>SEBI:</b> about <b>9 in 10 individual F&amp;O traders lose money</b>.</li>
+      <li>This app is an automated research aid. It is <b>not</b> a SEBI-registered adviser and gives <b>no buy/sell advice</b>.</li>
+      <li>News is gathered automatically and may be wrong or late. Prices are <b>about 15 minutes delayed</b>.</li>
+      <li>Use a stop-loss, keep positions small, and never trade money you can't afford to lose.</li>
+    </ul>
+  </div>
+  <label class="cbox"><input type="checkbox" id="ack"> <span>I have read this. I understand trading can cause losses and I am solely responsible for my decisions.</span></label>
+  <div class="sec">Create a PIN (4–6 digits)</div>
+  <input type="password" id="pin1" inputmode="numeric" maxlength="6" placeholder="New PIN">
+  <input type="password" id="pin2" inputmode="numeric" maxlength="6" placeholder="Repeat PIN">
+  <div id="setupmsg" class="mut" style="color:var(--r)"></div>
+  <button class="btn" id="setupgo">Continue</button>
+</div>
+
+<!-- lock screen -->
+<div id="lock" class="hidden">
+  <div style="font-size:40px">📈</div><h2>In-Day</h2><div class="mut">Enter PIN</div>
+  <div class="dots" id="dots"></div>
+  <div class="pad" id="pad"></div>
+  <div id="lockmsg"></div>
+</div>
+
+<header>
+  <div class="hrow"><h1 id="title">📰 News</h1><span class="upd" id="upd"></span>
+    <button class="iconbtn" id="refresh" aria-label="Refresh">⟳</button></div>
+  <div class="caution">⚠️ Trading is injurious to financial health. Not investment advice. Data about 15 min delayed.</div>
+</header>
+<main id="view"></main>
+<nav id="nav">
+  <button data-t="news" class="on"><b>📰</b>News</button>
+  <button data-t="watch"><b>🏆</b>Watchlist</button>
+  <button data-t="sig"><b>⏱</b>Triggers</button>
+  <button data-t="lt"><b>💎</b>Long-term</button>
+  <button data-t="more"><b>⚙️</b>More</button>
+</nav>
+
+<script>
+"use strict";
+const CFG = window.APP_CONFIG || {};
+const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+             set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+const num = (v, d = 1) => (v === null || v === undefined || isNaN(v)) ? "—" : Number(v).toFixed(d);
+const dataBase = () => (LS.get("dataBase", "") || CFG.dataBase || "").replace(/\/?$/, "/");
+const TITLES = { news: "📰 News", watch: "🏆 Watchlist", sig: "⏱ Triggers", lt: "💎 Long-term", more: "⚙️ More" };
+let tab = "news", detail = null, ltFilter = { bucket: "All", sector: "All", q: "" };
+const data = {};
+
+/* ---------------- PIN / lock ---------------- */
+async function sha(s) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+}
+let entry = "";
+function drawDots() { $("#dots").innerHTML = Array.from({ length: 6 }, (_, i) => `<i class="${i < entry.length ? "f" : ""}"></i>`).join(""); }
+function buildPad() {
+  const keys = ["1","2","3","4","5","6","7","8","9","⌫","0","✓"];
+  $("#pad").innerHTML = keys.map(k => `<button data-k="${k}">${k}</button>`).join("");
+  $("#pad").onclick = e => {
+    const k = e.target.dataset.k; if (!k) return;
+    if (k === "⌫") entry = entry.slice(0, -1);
+    else if (k === "✓") return tryUnlock();
+    else if (entry.length < 6) entry += k;
+    drawDots();
+    if (entry.length === 6) tryUnlock();
+  };
+}
+async function tryUnlock() {
+  const until = LS.get("lockUntil", 0);
+  if (Date.now() < until) { $("#lockmsg").textContent = `Locked. Try again in ${Math.ceil((until - Date.now()) / 1000)} s`; entry = ""; drawDots(); return; }
+  if (entry.length < 4) return;
+  const ok = (await sha(LS.get("pinSalt", "") + entry)) === LS.get("pinHash", "");
+  if (ok) { LS.set("fails", 0); entry = ""; drawDots(); $("#lock").classList.add("hidden"); $("#lockmsg").textContent = ""; LS.set("lastActive", Date.now()); loadAll(); return; }
+  const f = LS.get("fails", 0) + 1; LS.set("fails", f); entry = ""; drawDots();
+  if (f >= 5) { LS.set("lockUntil", Date.now() + 60000 * Math.min(30, 2 ** (f - 5))); LS.set("fails", 4); $("#lockmsg").textContent = "Too many wrong attempts. Locked for a while."; }
+  else $("#lockmsg").textContent = `Wrong PIN. ${5 - f} attempt(s) left.`;
+}
+function showLock() { entry = ""; drawDots(); $("#lock").classList.remove("hidden"); }
+window.appResume = () => {
+  const mins = LS.get("autoLockMin", 5);
+  if (LS.get("pinHash", "") && Date.now() - LS.get("lastActive", 0) > mins * 60000) showLock();
+  else if ($("#lock").classList.contains("hidden")) loadAll(true);
+};
+document.addEventListener("visibilitychange", () => { if (document.hidden) LS.set("lastActive", Date.now()); });
+
+async function savePin(p1, p2, msgEl) {
+  if (!/^\d{4,6}$/.test(p1)) { msgEl.textContent = "PIN must be 4–6 digits."; return false; }
+  if (p1 !== p2) { msgEl.textContent = "PINs don't match."; return false; }
+  const salt = [...crypto.getRandomValues(new Uint8Array(16))].map(x => x.toString(16).padStart(2, "0")).join("");
+  LS.set("pinSalt", salt); LS.set("pinHash", await sha(salt + p1)); return true;
+}
+$("#setupgo").onclick = async () => {
+  const m = $("#setupmsg");
+  if (!$("#ack").checked) { m.textContent = "Please tick the acknowledgment."; return; }
+  if (await savePin($("#pin1").value, $("#pin2").value, m)) {
+    LS.set("ackAt", new Date().toISOString()); LS.set("lastActive", Date.now());
+    $("#setup").classList.add("hidden"); loadAll();
+  }
+};
+
+/* ---------------- data ---------------- */
+async function fetchJSON(name, force) {
+  const url = dataBase() + name + "?t=" + (force ? Date.now() : Math.floor(Date.now() / 120000));
+  const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 12000);
+  try {
+    const r = await fetch(url, { signal: ctl.signal, cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const j = await r.json(); LS.set("cache_" + name, j); j._offline = false; return j;
+  } catch (e) {
+    const c = LS.get("cache_" + name, null); if (c) { c._offline = true; return c; }
+    return { _error: String(e.message || e) };
+  } finally { clearTimeout(to); }
+}
+async function loadAll(force) {
+  if (!dataBase()) { tab = "more"; render(); return; }
+  $("#refresh").textContent = "…";
+  const [n, b, s, l] = await Promise.all(["news.json", "brief.json", "signals.json", "longterm.json"].map(f => fetchJSON(f, force)));
+  Object.assign(data, { news: n, brief: b, sig: s, lt: l });
+  $("#refresh").textContent = "⟳"; render();
+}
+function ago(iso) {
+  if (!iso) return ""; const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`;
+}
+const todayIST = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
+function stamp(d) {
+  if (!d) return "";
+  if (d._error) return "⚠ " + d._error;
+  return (d.generated_ist ? d.generated_ist.replace(/^\w+ /, "") : "") + " · " + ago(d.generated_at) + (d._offline ? " · offline" : "");
+}
+
+/* ---------------- render ---------------- */
+const sentCls = s => /Bull/.test(s) ? "bull" : /Bear/.test(s) ? "bear" : /Two/.test(s) ? "two" : "neu";
+const biasCls = b => b === "LONG" ? "bull" : b === "SHORT" ? "bear" : "two";
+function render() {
+  $("#title").textContent = TITLES[tab];
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
+  const v = $("#view");
+  const map = { news: rNews, watch: rWatch, sig: rSig, lt: rLT, more: rMore };
+  $("#upd").textContent = stamp({ news: data.news, watch: data.brief, sig: data.sig, lt: data.lt }[tab]);
+  v.innerHTML = map[tab](); bind(); window.scrollTo(0, 0);
+}
+function noData(d, what) {
+  if (!d) return `<div class="empty">Loading…</div>`;
+  if (d._error) return `<div class="empty">Couldn't load ${what}.<br><span class="sm">${esc(d._error)}</span><br><br>
+    The data pipeline may not have run yet. In GitHub, go to <b>Actions → Data pipeline → Run workflow</b>.</div>`;
+  return "";
+}
+function rNews() {
+  const d = data.news; const e = noData(d, "news"); if (e) return e;
+  const b = d.brief || {};
+  let h = `<div class="tiles">
+    <div class="tile"><div class="k">News tone</div><div class="v">${num(b.news_tone, 2)}</div></div>
+    <div class="tile"><div class="k">Bullish / Bearish</div><div class="v"><span style="color:var(--g)">${b.bullish ?? "—"}</span> / <span style="color:var(--r)">${b.bearish ?? "—"}</span></div></div>
+    <div class="tile"><div class="k">Most positive</div><div class="v sm">${esc((b.top_positive || []).slice(0, 3).join(", ") || "—")}</div></div>
+    <div class="tile"><div class="k">Most negative</div><div class="v sm">${esc((b.top_negative || []).slice(0, 3).join(", ") || "—")}</div></div></div>`;
+  if ((b.macro_themes || []).length) h += `<div class="card sm"><b>Macro:</b> ${b.macro_themes.map(esc).join(" · ")}</div>`;
+  h += `<div class="sec">Top ${d.news.length} market-moving stories</div>`;
+  h += d.news.map(n => `<div class="card">
+    <span class="chip ${sentCls(n.sentiment)}">${esc(n.sentiment)}</span>${n.stocks && n.stocks !== "—" ? `<span class="chip">${esc(n.stocks)}</span>` : ""}
+    <span class="chip neu">impact ${num(n.impact, 2)}</span>
+    <div class="h">${esc(n.headline)}</div>
+    ${n.summary && n.summary !== n.headline ? `<div class="mut">${esc(n.summary)}</div>` : ""}
+    <div class="why">${esc(n.why)}</div>
+    <div class="mut sm" style="margin-top:6px">${esc(n.time)} · ${esc(n.sources)}
+    ${safeUrl(n.url) ? ` · <a class="src" href="${esc(safeUrl(n.url))}">Open ↗</a>` : ""}</div></div>`).join("");
+  return h;
+}
+function rWatch() {
+  const d = data.brief; const e = noData(d, "the brief"); if (e) return e;
+  const m = d.market || {};
+  const stale = d.date !== todayIST();
+  let h = stale ? `<div class="card sm" style="border-color:#5a4a12">⏳ This brief is from <b>${esc(d.generated_ist)}</b>. A new one is published around 08:40 IST on weekdays.</div>` : "";
+  h += `<div class="tiles">
+    <div class="tile"><div class="k">Market tone (-1..+1)</div><div class="v">${num(m.tone, 2)}</div></div>
+    <div class="tile"><div class="k">GIFT Nifty</div><div class="v">${m.gift_chg_pct != null ? (m.gift_chg_pct > 0 ? "+" : "") + num(m.gift_chg_pct, 2) + "%" : "—"}</div></div>
+    <div class="tile"><div class="k">FII net ₹cr</div><div class="v">${m.fii_net != null ? Math.round(m.fii_net).toLocaleString("en-IN") : "—"}</div></div>
+    <div class="tile"><div class="k">F&amp;O ban</div><div class="v sm">${esc((m.fno_ban || []).join(", ") || "—")}</div></div></div>`;
+  if ((m.notes || []).length) h += `<div class="card sm">${m.notes.map(esc).join("<br>")}</div>`;
+  const adr = m.adr || {}; if (Object.keys(adr).length) h += `<div class="card sm"><b>ADRs:</b> ${Object.entries(adr).map(([k, v]) => `${esc(k)} <span style="color:${v >= 0 ? "var(--g)" : "var(--r)"}">${v >= 0 ? "+" : ""}${num(v, 2)}%</span>`).join(" · ")}</div>`;
+  h += `<div class="sec">Intraday watchlist</div>`;
+  if (!(d.watchlist || []).length) return h + `<div class="empty">No picks passed the filters today.</div>`;
+  h += d.watchlist.map((w, i) => `<div class="card">
+    <div class="hrow"><div class="h" style="flex:1">${i + 1}. ${esc(w.symbol)}</div>
+    <span class="chip ${biasCls(w.bias)}">${esc(w.bias)}</span><span class="chip neu">${num(w.conviction, 2)}</span></div>
+    <div class="mut sm">${esc(w.tags)}</div>
+    <div style="margin-top:6px">📋 ${esc(w.plan)}</div>
+    ${w.prev_close ? `<div class="grid"><div><div class="k">Prev close</div>${num(w.prev_close, 2)}</div><div><div class="k">PDH / PDL</div>${num(w.prev_high, 1)} / ${num(w.prev_low, 1)}</div><div><div class="k">ATR</div>${num(w.atr, 2)}</div></div>` : ""}
+    <details style="margin-top:8px"><summary class="sm">Why it's on the list</summary><div class="mut sm">${esc((w.headline || "").slice(0, 500))}</div></details>
+  </div>`).join("");
+  return h + `<div class="mut sm" style="text-align:center">Skip the first 15 min · hard stop-loss on every trade · exit by 3:10 PM</div>`;
+}
+function rSig() {
+  const d = data.sig; const e = noData(d, "triggers"); if (e) return e;
+  const today = (d.generated_at || "").slice(0, 10) === todayIST();
+  let h = today ? "" : `<div class="card sm" style="border-color:#5a4a12">⏳ Last update ${esc(d.generated_ist)}. Live triggers update every 15 min, 09:30–15:15 IST on weekdays.</div>`;
+  const ic = { "LONG TRIGGERED": "✅", "SHORT TRIGGERED": "🔻", "BIAS FAILED — skip": "❌", "WAIT": "⏳" };
+  h += (d.signals || []).map(s => `<div class="card">
+    <div class="hrow"><div class="h" style="flex:1">${ic[s.signal] || "⏳"} ${esc(s.symbol)}</div><span class="chip ${biasCls(s.bias)}">${esc(s.bias)}</span></div>
+    <div><b>${esc(s.signal || s.status || "")}</b> ${s.as_of ? `<span class="mut sm">as of ${esc(s.as_of)}</span>` : ""}</div>
+    ${s.last ? `<div class="grid"><div><div class="k">Last</div>${num(s.last, 2)}</div><div><div class="k">OR low–high</div>${num(s.OR_low, 1)}–${num(s.OR_high, 1)}</div><div><div class="k">VWAP · rVol</div>${num(s.VWAP, 1)} · ${num(s.rel_vol, 2)}</div></div>` : ""}
+  </div>`).join("") || `<div class="empty">No signals yet.</div>`;
+  return h + `<div class="mut sm" style="text-align:center">Prices about 15 min delayed. Always confirm on your broker's chart.</div>`;
+}
+function rLT() {
+  const d = data.lt; const e = noData(d, "the long-term screen"); if (e) return e;
+  const rows = d.rows || [];
+  const buckets = ["All", "🛡 Core compounder", "🚀 High-upside", "👀 Watch", "⚠ Avoid / research more"];
+  const sectors = ["All", ...[...new Set(rows.map(r => r.sector).filter(Boolean))].sort()];
+  const q = ltFilter.q.toLowerCase();
+  const list = rows.filter(r => (ltFilter.bucket === "All" || r.bucket === ltFilter.bucket) &&
+    (ltFilter.sector === "All" || r.sector === ltFilter.sector) &&
+    (!q || (r.symbol + " " + (r.name || "")).toLowerCase().includes(q)));
+  let h = `<div class="mut sm">${esc(d.universe)} · ${rows.length} stocks · updated nightly. A screen is a starting point, not advice.</div>
+    <div class="filters">${buckets.map(b => `<span class="chip ${ltFilter.bucket === b ? "on" : ""}" data-b="${esc(b)}">${esc(b)}</span>`).join("")}</div>
+    <div class="hrow"><select id="ltsec">${sectors.map(s => `<option ${s === ltFilter.sector ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
+    <input type="text" id="ltq" placeholder="Search…" value="${esc(ltFilter.q)}"></div>`;
+  h += list.slice(0, 60).map(r => `<div class="card" data-sym="${esc(r.symbol)}">
+    <div class="hrow"><div class="h" style="flex:1">${esc(r.symbol)} <span class="mut sm">${esc(r.sector || "")}</span></div><b>${num(r.score, 0)}</b></div>
+    <div class="bar"><i style="width:${Math.max(0, Math.min(100, r.score || 0))}%"></i></div>
+    <span class="chip">${esc(r.bucket)}</span>
+    <div class="mut sm">${esc(r.thesis)}</div>
+    ${r.red_flags ? `<div class="sm" style="color:var(--y);margin-top:4px">⚠ ${esc(r.red_flags)}</div>` : ""}
+    ${detail === r.symbol ? `<div class="grid">
+      <div><div class="k">Quality</div>${num(r.q_score, 0)}</div><div><div class="k">Growth</div>${num(r.g_score, 0)}</div><div><div class="k">Value</div>${num(r.v_score, 0)}</div>
+      <div><div class="k">Momentum</div>${num(r.m_score, 0)}</div><div><div class="k">Upside</div>${num(r.u_score, 0)}</div><div><div class="k">ROE %</div>${num(r.roe)}</div>
+      <div><div class="k">Profit CAGR</div>${num(r.profit_cagr)}</div><div><div class="k">PE / sector</div>${num(r.pe_use, 0)} / ${num(r.sector_pe, 0)}</div><div><div class="k">PEG</div>${num(r.peg, 2)}</div>
+      <div><div class="k">Debt/Eq</div>${num(r.de, 0)}</div><div><div class="k">Analyst ↑ %</div>${num(r.upside_pct)}</div><div><div class="k">1y ret %</div>${num(r.ret_1y)}</div>
+      <div><div class="k">Vol 1y %</div>${num(r.vol_1y)}</div><div><div class="k">Off high %</div>${num(r.off_high)}</div><div><div class="k">Mcap ₹cr</div>${r.mcap_cr ? Math.round(r.mcap_cr).toLocaleString("en-IN") : "—"}</div>
+    </div>` : `<div class="mut sm" style="margin-top:4px">Tap for details</div>`}
+  </div>`).join("") || `<div class="empty">No stocks match.</div>`;
+  return h;
+}
+function rMore() {
+  return `<div class="card"><div class="h">Data source</div>
+    <div class="mut sm">The JSON published by your GitHub "Data pipeline" workflow.</div>
+    <input type="url" id="dsurl" value="${esc(dataBase())}" placeholder="https://raw.githubusercontent.com/USER/REPO/data/">
+    <button class="btn sec2" id="dssave">Save &amp; reload</button></div>
+  <div class="card"><div class="h">Security</div>
+    <label class="mut sm">Auto-lock after (minutes in background)</label>
+    <input type="number" id="alm" min="1" max="120" value="${LS.get("autoLockMin", 5)}">
+    <input type="password" id="np1" inputmode="numeric" maxlength="6" placeholder="New PIN (4–6 digits)">
+    <input type="password" id="np2" inputmode="numeric" maxlength="6" placeholder="Repeat new PIN">
+    <div id="pinmsg" class="sm"></div>
+    <button class="btn sec2" id="secsave">Save</button>
+    <button class="btn sec2" id="lockNow">🔒 Lock now</button></div>
+  <div class="card"><div class="h">🔔 Notifications</div><div class="mut sm">
+    1. Install <b>ntfy</b> from the Play Store.<br>2. Tap <b>+</b> and subscribe to the topic you saved as the <code>NTFY_TOPIC</code> secret in GitHub.<br>
+    You'll get the 08:40 brief and an alert whenever a watchlist pick triggers.</div></div>
+  <div class="card"><div class="h">Offline cache</div><div class="mut sm">The last downloaded data is kept on this phone so the app works without internet.</div>
+    <button class="btn sec2" id="clr">Clear cached data</button></div>
+  <div class="card" style="border-color:#5b1d22"><div class="h">⚠️ Caution &amp; disclaimer</div><div class="sm">
+    Trading is injurious to financial and mental health. According to SEBI, more than 70% of individual intraday traders
+    made losses in FY 2022-23, and about 9 in 10 individual F&amp;O traders lose money. This app is an automated research aid, not a SEBI-registered
+    adviser, and nothing in it is a buy or sell recommendation. Data may be delayed, incomplete or wrong.</div></div>
+  <div class="mut sm" style="text-align:center">In-Day v${esc(CFG.version || "1.0")} · acknowledged ${esc((LS.get("ackAt", "") || "").slice(0, 10))}</div>`;
+}
+function bind() {
+  document.querySelectorAll(".filters .chip").forEach(c => c.onclick = () => { ltFilter.bucket = c.dataset.b; render(); });
+  const sec = $("#ltsec"); if (sec) sec.onchange = () => { ltFilter.sector = sec.value; render(); };
+  const q = $("#ltq"); if (q) q.oninput = () => { ltFilter.q = q.value; clearTimeout(q._t); q._t = setTimeout(() => { render(); const n = $("#ltq"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 400); };
+  document.querySelectorAll("[data-sym]").forEach(c => c.onclick = () => { detail = detail === c.dataset.sym ? null : c.dataset.sym; const y = window.scrollY; render(); window.scrollTo(0, y); });
+  const ds = $("#dssave"); if (ds) ds.onclick = () => { LS.set("dataBase", $("#dsurl").value.trim()); tab = "news"; loadAll(true); };
+  const ss = $("#secsave"); if (ss) ss.onclick = async () => {
+    const m = $("#pinmsg"); LS.set("autoLockMin", Math.max(1, Math.min(120, +$("#alm").value || 5)));
+    if ($("#np1").value) { if (await savePin($("#np1").value, $("#np2").value, m)) { m.style.color = "var(--g)"; m.textContent = "PIN changed."; } else m.style.color = "var(--r)"; }
+    else { m.style.color = "var(--g)"; m.textContent = "Saved."; }
+  };
+  const ln = $("#lockNow"); if (ln) ln.onclick = showLock;
+  const cl = $("#clr"); if (cl) cl.onclick = () => { ["news.json", "brief.json", "signals.json", "longterm.json"].forEach(f => localStorage.removeItem("cache_" + f)); cl.textContent = "Cleared"; };
+}
+$("#nav").onclick = e => { const b = e.target.closest("button"); if (b) { tab = b.dataset.t; detail = null; render(); } };
+$("#refresh").onclick = () => loadAll(true);
+window.appBack = () => {
+  if (detail) { detail = null; render(); return true; }
+  if (tab !== "news") { tab = "news"; render(); return true; }
+  return false;
+};
+
+/* ---------------- start ---------------- */
+buildPad(); drawDots();
+if (!LS.get("pinHash", "") || !LS.get("ackAt", "")) $("#setup").classList.remove("hidden");
+else showLock();
+render();
+</script>
+</body>
+</html>
