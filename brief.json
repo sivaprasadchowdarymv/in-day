@@ -1,0 +1,92 @@
+{
+ "generated_at": "2026-12-01T14:35:31.151649+05:30",
+ "generated_ist": "Tue 01 Dec 2026, 14:35 IST",
+ "date": "2026-12-01",
+ "market": {
+  "tone": 0.0,
+  "notes": [],
+  "gift_nifty": null,
+  "gift_chg_pct": null,
+  "fii_net": null,
+  "fno_ban": [],
+  "adr": {
+   "INFY": -0.92,
+   "WIT": -0.45,
+   "IBN": 0.52,
+   "HDB": 0.77,
+   "RDY": -1.26
+  }
+ },
+ "watchlist": [
+  {
+   "symbol": "NCC",
+   "company": "NCC",
+   "bias": "LONG",
+   "conviction": 3.45,
+   "tags": "order win",
+   "plan": "Buy > 15-min OR high & above VWAP; SL 1.7 pts (0.4×ATR); T1 1.5R, trail rest | PDH 131.33 / PDL 127.45",
+   "prev_close": 128.45,
+   "prev_high": 131.33,
+   "prev_low": 127.45,
+   "atr": 4.14,
+   "avg_value_cr": 30.0,
+   "headline": "NCC bags Rs 448 crore building order in November, total orderbook tops Rs 3,000 cr. "
+  },
+  {
+   "symbol": "GRWRHITECH",
+   "company": "GRWRHITECH",
+   "bias": "SHORT",
+   "conviction": 2.46,
+   "tags": "red flag",
+   "plan": "Sell < 15-min OR low & below VWAP; SL 117.4 pts (0.4×ATR); T1 1.5R, trail rest | PDH 7824.0 / PDL 7502.5",
+   "prev_close": 7553.5,
+   "prev_high": 7824.0,
+   "prev_low": 7502.5,
+   "atr": 293.61,
+   "avg_value_cr": 41.7,
+   "headline": "Garware Hi-Tech Films Limited: Resignation of Director/KMP/SMP. Garware Hi-Tech Films Limited has informed the Exchange about Resignation of Director/KMP/SMP"
+  },
+  {
+   "symbol": "MEESHO",
+   "company": "MEESHO",
+   "bias": "SHORT",
+   "conviction": 2.25,
+   "tags": "red flag",
+   "plan": "Sell < 15-min OR low & below VWAP; SL 4.0 pts (0.4×ATR); T1 1.5R, trail rest | PDH 275.52 / PDL 255.51",
+   "prev_close": 261.81,
+   "prev_high": 275.52,
+   "prev_low": 255.51,
+   "atr": 10.11,
+   "avg_value_cr": 744.5,
+   "headline": "Meesho board members Rohit Bhagat and Mohit Bhatnagar resign: Who are they and why did they step down?. Meesho board members Rohit Bhagat and Mohit Bhatnagar resigned, effective November 30. Bhagat, who joined in 2023, cited a conflict of interest, while Bhatnagar, a Peak XV Partners nominee who joined "
+  },
+  {
+   "symbol": "ASHOKLEY",
+   "company": "ASHOKLEY",
+   "bias": "LONG",
+   "conviction": 2.24,
+   "tags": "order win",
+   "plan": "Buy > 15-min OR high & above VWAP; SL 2.3 pts (0.4×ATR); T1 1.5R, trail rest | PDH 154.4 / PDL 150.35",
+   "prev_close": 152.22,
+   "prev_high": 154.4,
+   "prev_low": 150.35,
+   "atr": 5.67,
+   "avg_value_cr": 435.7,
+   "headline": "Ashok Leyland bags order for 124 blast-protected armoured vehicles. Commercial Vehicle maker Ashok Leyland on Tuesday announced the flagging of the country's first 28-seater blast-protected armoured tactical vehicle (ATT), and said it has secured a supply order for 12"
+  },
+  {
+   "symbol": "GRSE",
+   "company": "GRSE",
+   "bias": "LONG",
+   "conviction": 1.93,
+   "tags": "order win",
+   "plan": "Buy > 15-min OR high & above VWAP; SL 28.1 pts (0.4×ATR); T1 1.5R, trail rest | PDH 2235.0 / PDL 2146.1",
+   "prev_close": 2192.1,
+   "prev_high": 2235.0,
+   "prev_low": 2146.1,
+   "atr": 70.34,
+   "avg_value_cr": 170.5,
+   "headline": "L&T wins order worth up to ₹15,000 crore from Garden Reach Shipbuilders for Indian Navy corvettes.  | L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen corvettes. The functional design of the corvettes has been undertaken by the Indian Navy's Warship Design Bureau, while GRSE will provide the detailed design"
+  }
+ ]
+}
