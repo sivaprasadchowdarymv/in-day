@@ -50,6 +50,27 @@ python streamlit_app.py --news                       # top-20 news + watchlist f
 python streamlit_app.py --news shot1.jpg shot2.jpg   # both
 ```
 
+## 💎 Long-term screener
+Pick a universe (Nifty 50 / Next 50 / 100 / 200 / Midcap 150, loaded live from NSE with a built-in
+fallback list, or your own symbols). For each stock it pulls free yfinance fundamentals and 3 years
+of prices, then scores 0–100 as percentiles within that universe:
+
+| Factor | Default weight | Inputs |
+|---|---|---|
+| Quality | 30 | ROE, operating margin, debt/equity (debt ignored for banks and NBFCs) |
+| Growth | 25 | 3–4 yr profit and revenue CAGR, latest YoY EPS and revenue growth |
+| Value | 20 | PE vs sector median, PEG |
+| Momentum | 10 | % above 200-day average, 1-yr return |
+| Analyst upside | 15 | mean target vs price (only when 3 or more analysts cover it) |
+
+Buckets: 🛡 **Core compounder** (high quality, large cap, low volatility), 🚀 **High-upside**
+(strong growth or ≥25% analyst upside), 👀 **Watch**, ⚠ **Avoid / research more** (2+ red flags:
+low ROE, high debt, PE > 80, losses, falling earnings, downtrend, volatility > 45%). Each stock gets a
+one-line summary. Weights are adjustable, and results can be filtered by sector and exported to CSV.
+Fundamentals are cached for 24 h. A first run on Nifty 100 takes about 1–2 minutes.
+
+CLI: `python streamlit_app.py --longterm` (Nifty 100) or `python streamlit_app.py --longterm BEL DIXON SBIN`.
+
 ## News Radar: free sources
 | Source | What it adds |
 |---|---|

@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import difflib
 import io
+import time
 import math
 import os
 import re
@@ -1033,6 +1034,208 @@ def radar_to_newsitems(arts: list[Article], n: int = 60) -> list[NewsItem]:
 
 
 # --------------------------------------------------------------------------- #
+# 7b. Long-term screener (free: NSE index lists + yfinance fundamentals)
+# --------------------------------------------------------------------------- #
+NSE_INDEX_LISTS = {
+    "Nifty 50": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
+    "Nifty Next 50": "https://nsearchives.nseindia.com/content/indices/ind_niftynext50list.csv",
+    "Nifty 100": "https://nsearchives.nseindia.com/content/indices/ind_nifty100list.csv",
+    "Nifty 200": "https://nsearchives.nseindia.com/content/indices/ind_nifty200list.csv",
+    "Nifty Midcap 150": "https://nsearchives.nseindia.com/content/indices/ind_niftymidcap150list.csv",
+}
+# fallback if NSE blocks the request (edit freely; constituents change twice a year)
+FALLBACK_LARGECAPS = (
+    "RELIANCE HDFCBANK ICICIBANK INFY TCS BHARTIARTL SBIN LT ITC HINDUNILVR KOTAKBANK AXISBANK "
+    "BAJFINANCE M&M MARUTI SUNPHARMA HCLTECH TITAN ULTRACEMCO NTPC POWERGRID ONGC TATASTEEL JSWSTEEL "
+    "ADANIENT ADANIPORTS ASIANPAINT NESTLEIND BAJAJFINSV WIPRO TECHM COALINDIA HINDALCO GRASIM CIPLA "
+    "DRREDDY EICHERMOT HEROMOTOCO BAJAJ-AUTO BEL TRENT ETERNAL SHRIRAMFIN APOLLOHOSP TATACONSUM INDIGO "
+    "SBILIFE HDFCLIFE JIOFIN MAXHEALTH HAL PFC RECLTD DMART PIDILITIND DIVISLAB TVSMOTOR LTIM "
+    "HINDCOPPER POLYCAB DIXON PERSISTENT CUMMINSIND").split()
+
+LT_WEIGHTS = {"quality": 30, "growth": 25, "value": 20, "momentum": 10, "upside": 15}
+
+
+def load_index_symbols(name: str) -> tuple[list[str], str]:
+    try:
+        df = pd.read_csv(io.BytesIO(_http_get(NSE_INDEX_LISTS[name]).content))
+        df.columns = [c.strip() for c in df.columns]
+        return [s.strip() for s in df["Symbol"].dropna()], "NSE"
+    except Exception:
+        return FALLBACK_LARGECAPS, "built-in fallback list"
+
+
+def fetch_fundamentals(symbol: str) -> dict:
+    """yfinance .info + 4-year income statement → quality/growth/value fields."""
+    import yfinance as yf
+    out = {"symbol": symbol}
+    for attempt in range(3):
+        try:
+            t = yf.Ticker(symbol + ".NS")
+            i = t.info or {}
+            if not i.get("currentPrice") and not i.get("regularMarketPrice"):
+                raise ValueError("empty info")
+            pct = lambda k: round(i[k] * 100, 1) if isinstance(i.get(k), (int, float)) else None
+            out.update(
+                name=i.get("shortName") or symbol, sector=i.get("sector") or "Unknown",
+                industry=i.get("industry") or "", price=i.get("currentPrice") or i.get("regularMarketPrice"),
+                mcap_cr=round(i["marketCap"] / 1e7) if i.get("marketCap") else None,
+                roe=pct("returnOnEquity"), op_margin=pct("operatingMargins"), net_margin=pct("profitMargins"),
+                de=i.get("debtToEquity"), eps_growth=pct("earningsGrowth"), rev_growth=pct("revenueGrowth"),
+                pe=i.get("trailingPE"), fwd_pe=i.get("forwardPE"), pb=i.get("priceToBook"),
+                div_yield=i.get("dividendYield"), target=i.get("targetMeanPrice"),
+                analysts=i.get("numberOfAnalystOpinions"), rec=i.get("recommendationMean"),
+                high_52w=i.get("fiftyTwoWeekHigh"), dma200=i.get("twoHundredDayAverage"),
+                promoter_pct=pct("heldPercentInsiders"),
+            )
+            try:                                             # multi-year CAGR from annual P&L
+                inc = t.income_stmt
+                def cagr(row):
+                    if row not in inc.index:
+                        return None
+                    s = inc.loc[row].dropna().sort_index()
+                    if len(s) < 3 or s.iloc[0] <= 0 or s.iloc[-1] <= 0:
+                        return None
+                    yrs = (s.index[-1] - s.index[0]).days / 365.25
+                    return round(((s.iloc[-1] / s.iloc[0]) ** (1 / yrs) - 1) * 100, 1) if yrs > 0 else None
+                out["rev_cagr"] = cagr("Total Revenue")
+                out["profit_cagr"] = cagr("Net Income")
+            except Exception:
+                pass
+            return out
+        except Exception as e:
+            out["error"] = str(e)[:60]
+            time.sleep(1.5 * (attempt + 1))
+    return out
+
+
+def fetch_price_stats(symbols: tuple[str, ...]) -> pd.DataFrame:
+    """One batched download: 1y/3y returns, volatility, drawdown, trend."""
+    import yfinance as yf
+    rows = []
+    try:
+        data = yf.download([s + ".NS" for s in symbols], period="3y", interval="1d",
+                           group_by="ticker", auto_adjust=True, threads=True, progress=False)
+    except Exception:
+        return pd.DataFrame(columns=["symbol"])
+    for s in symbols:
+        try:
+            c = (data[s + ".NS"]["Close"] if len(symbols) > 1 else data["Close"]).dropna()
+            if len(c) < 200:
+                continue
+            r = c.pct_change().dropna()
+            rows.append({"symbol": s,
+                         "ret_1y": round((c.iloc[-1] / c.iloc[-min(252, len(c) - 1)] - 1) * 100, 1),
+                         "cagr_3y": round(((c.iloc[-1] / c.iloc[0]) ** (252 / len(c)) - 1) * 100, 1),
+                         "vol_1y": round(r.tail(252).std() * (252 ** 0.5) * 100, 1),
+                         "off_high": round((c.iloc[-1] / c.tail(252).max() - 1) * 100, 1),
+                         "above_200dma": round((c.iloc[-1] / c.tail(200).mean() - 1) * 100, 1)})
+        except Exception:
+            continue
+    return pd.DataFrame(rows)
+
+
+def _pct_rank(s: pd.Series, higher_better: bool = True) -> pd.Series:
+    r = s.rank(pct=True, na_option="keep")
+    return (r if higher_better else 1 - r + 1 / max(1, s.notna().sum())).fillna(0.5)
+
+
+def longterm_screen(fund: pd.DataFrame, px: pd.DataFrame, weights: dict | None = None) -> pd.DataFrame:
+    """Percentile-rank each metric across the universe → composite 0-100 score + buckets + flags."""
+    w = weights or LT_WEIGHTS
+    df = fund.merge(px, on="symbol", how="left") if not px.empty else fund.copy()
+    for col in ["roe", "op_margin", "de", "eps_growth", "rev_growth", "rev_cagr", "profit_cagr", "pe",
+                "fwd_pe", "pb", "target", "price", "ret_1y", "above_200dma", "off_high", "vol_1y", "analysts"]:
+        if col not in df:
+            df[col] = None
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+    fin = df["sector"].fillna("").str.contains("Financial", case=False)
+    df["upside_pct"] = ((df.target / df.price - 1) * 100).round(1)
+    df.loc[df.analysts.fillna(0) < 3, "upside_pct"] = None          # too few analysts → ignore
+    # sector-relative PE (vs sector median when ≥3 peers)
+    df["pe_use"] = df.fwd_pe.where(df.fwd_pe > 0, df.pe)
+    df["sector_pe"] = df.groupby("sector").pe_use.transform(lambda s: s.median() if s.notna().sum() >= 3 else None)
+    df["pe_rel"] = (df.pe_use / df.sector_pe.fillna(df.pe_use.median())).round(2)
+    g = df[["profit_cagr", "eps_growth"]].mean(axis=1)
+    df["peg"] = (df.pe_use / g.where(g > 1)).round(2)
+
+    q_nonfin = (_pct_rank(df.roe) * 0.45 + _pct_rank(df.op_margin) * 0.25
+                + _pct_rank(df.de.where(~fin), higher_better=False) * 0.30)
+    q_fin = _pct_rank(df.roe) * 0.7 + _pct_rank(df.op_margin) * 0.3      # leverage is their business
+    q = q_fin.where(fin, q_nonfin)
+    gr = (_pct_rank(df.profit_cagr) * 0.35 + _pct_rank(df.rev_cagr) * 0.25
+          + _pct_rank(df.eps_growth) * 0.25 + _pct_rank(df.rev_growth) * 0.15)
+    v = _pct_rank(df.pe_rel, False) * 0.5 + _pct_rank(df.peg, False) * 0.5
+    m = _pct_rank(df.above_200dma) * 0.5 + _pct_rank(df.ret_1y) * 0.5
+    u = _pct_rank(df.upside_pct)
+    tot = sum(w.values()) or 1
+    df["q_score"], df["g_score"], df["v_score"] = (q * 100).round(), (gr * 100).round(), (v * 100).round()
+    df["m_score"], df["u_score"] = (m * 100).round(), (u * 100).round()
+    df["score"] = ((q * w["quality"] + gr * w["growth"] + v * w["value"] + m * w["momentum"]
+                    + u * w["upside"]) / tot * 100).round(1)
+
+    def flags(r):
+        f = []
+        if pd.notna(r.roe) and r.roe < 10: f.append("low ROE")
+        if pd.notna(r.de) and r.de > 150 and "Financial" not in str(r.sector): f.append("high debt")
+        if pd.notna(r.pe_use) and r.pe_use > 80: f.append("very expensive")
+        if pd.notna(r.pe) and r.pe < 0: f.append("loss-making")
+        if pd.notna(r.eps_growth) and r.eps_growth < -15: f.append("earnings falling")
+        if pd.notna(r.above_200dma) and r.above_200dma < -15: f.append("downtrend")
+        if pd.notna(r.vol_1y) and r.vol_1y > 45: f.append("high volatility")
+        return ", ".join(f)
+    df["red_flags"] = df.apply(flags, axis=1)
+
+    def bucket(r):
+        if len(r.red_flags.split(",")) >= 2 and r.red_flags:
+            return "⚠ Avoid / research more"
+        big = pd.notna(r.mcap_cr) and r.mcap_cr >= 50_000
+        if r.q_score >= 60 and big and (pd.isna(r.vol_1y) or r.vol_1y <= 35):
+            return "🛡 Core compounder"
+        if (pd.notna(r.upside_pct) and r.upside_pct >= 25) or r.g_score >= 75:
+            return "🚀 High-upside"
+        return "👀 Watch"
+    df["bucket"] = df.apply(bucket, axis=1)
+
+    def thesis(r):
+        bits = []
+        if pd.notna(r.roe): bits.append(f"ROE {r.roe:.0f}%")
+        if pd.notna(r.profit_cagr): bits.append(f"profit CAGR {r.profit_cagr:.0f}%")
+        elif pd.notna(r.eps_growth): bits.append(f"EPS {r.eps_growth:+.0f}% YoY")
+        if pd.notna(r.pe_use):
+            bits.append(f"PE {r.pe_use:.0f}" + (f" vs sector {r.sector_pe:.0f}" if pd.notna(r.sector_pe) else ""))
+        if pd.notna(r.off_high) and r.off_high < -10: bits.append(f"{-r.off_high:.0f}% below 52w high")
+        if pd.notna(r.upside_pct): bits.append(f"analysts {r.upside_pct:+.0f}% ({int(r.analysts)})")
+        return " · ".join(bits)
+    df["thesis"] = df.apply(thesis, axis=1)
+    return df.sort_values("score", ascending=False).reset_index(drop=True)
+
+
+LT_COLS = ["symbol", "name", "sector", "bucket", "score", "q_score", "g_score", "v_score", "m_score",
+           "u_score", "roe", "profit_cagr", "rev_cagr", "eps_growth", "pe_use", "sector_pe", "peg", "de",
+           "upside_pct", "ret_1y", "off_high", "vol_1y", "mcap_cr", "red_flags", "thesis"]
+
+
+def run_longterm(symbols: list[str], weights: dict | None = None, progress=None) -> pd.DataFrame:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    symbols = list(dict.fromkeys(s.strip().upper() for s in symbols if s.strip()))
+    rows = []
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = [ex.submit(fetch_fundamentals, s) for s in symbols]
+        for k, f in enumerate(as_completed(futs), 1):
+            rows.append(f.result())
+            if progress:
+                progress(k / len(symbols))
+    fund = pd.DataFrame(rows)
+    if "price" not in fund:
+        return pd.DataFrame()
+    fund = fund[fund.price.notna()]
+    if fund.empty:
+        return pd.DataFrame()
+    px = fetch_price_stats(tuple(fund.symbol))
+    return longterm_screen(fund, px, weights)
+
+
+# --------------------------------------------------------------------------- #
 # 8. Pipeline
 # --------------------------------------------------------------------------- #
 def run_pipeline(text: str, fetch: bool = True, top_n: int = 5, min_value_cr: float = 15.0,
@@ -1211,6 +1414,9 @@ def _enable_cache(st):
     g["fetch_bse_filings"] = st.cache_data(ttl=600, show_spinner=False)(fetch_bse_filings)
     g["fetch_stock_headlines"] = st.cache_data(ttl=900, show_spinner=False)(fetch_stock_headlines)
     g["load_nse_list"] = st.cache_resource(show_spinner=False)(load_nse_list)
+    g["fetch_fundamentals"] = st.cache_data(ttl=24 * 3600, show_spinner=False)(fetch_fundamentals)
+    g["fetch_price_stats"] = st.cache_data(ttl=6 * 3600, show_spinner=False)(fetch_price_stats)
+    g["load_index_symbols"] = st.cache_data(ttl=24 * 3600, show_spinner=False)(load_index_symbols)
     g["_CACHED"] = True
 
 
@@ -1221,6 +1427,66 @@ def _news_card(st, r):
         if r["summary"] != r["headline"]:
             st.write(r["summary"])
         st.markdown(f"*{r['why']}*" + (f" — [source]({r['url']})" if r["url"] else ""))
+
+
+def longterm_tab(st):
+    st.markdown("Ranks stocks on **quality** (ROE, margins, debt), **growth** (3–4 yr profit and revenue CAGR, "
+                "latest YoY), **value** (PE vs sector, PEG), **momentum** (trend, 1-yr return) and "
+                "**analyst upside**. Scores are percentiles within the chosen universe (0–100).")
+    st.info("A screen is only a starting point. Read the annual report, check management and governance, "
+            "and invest gradually. Past returns and analyst targets don't guarantee future results.")
+    c1, c2 = st.columns([1, 2])
+    uni = c1.selectbox("Universe", list(NSE_INDEX_LISTS) + ["Custom list"], index=2)
+    custom = c2.text_input("Custom symbols (comma-separated NSE symbols)", "",
+                           disabled=uni != "Custom list", placeholder="HDFCBANK, BEL, DIXON, POLYCAB")
+    with st.expander("Scoring weights"):
+        cols = st.columns(5)
+        w = {k: cols[i].slider(k.title(), 0, 50, v, 5, key="w_" + k) for i, (k, v) in enumerate(LT_WEIGHTS.items())}
+    if st.button("💎 Run long-term screen", type="primary"):
+        if uni == "Custom list":
+            syms, src = [x for x in re.split(r"[,\s]+", custom.upper()) if x], "custom"
+        else:
+            syms, src = load_index_symbols(uni)
+        if not syms:
+            st.warning("No symbols to screen.")
+        else:
+            bar = st.progress(0.0, text=f"Fetching fundamentals for {len(syms)} stocks ({src})…")
+            res = run_longterm(syms, w, progress=lambda f: bar.progress(f, text=f"Fundamentals… {f:.0%}"))
+            bar.empty()
+            st.session_state.lt = (res, src, uni, datetime.now(IST))
+    if "lt" not in st.session_state:
+        return
+    res, src, uni_name, at = st.session_state.lt
+    if res.empty:
+        st.warning("No data returned. Yahoo may be rate-limiting; wait a minute and retry.")
+        return
+    st.caption(f"{len(res)} stocks scored · universe: {uni_name} ({src}) · {at:%d %b %H:%M} IST · "
+               "fundamentals cached 24 h")
+    counts = res.bucket.value_counts()
+    m = st.columns(4)
+    for i, b in enumerate(["🛡 Core compounder", "🚀 High-upside", "👀 Watch", "⚠ Avoid / research more"]):
+        m[i].metric(b, int(counts.get(b, 0)))
+    sectors = ["All"] + sorted(res.sector.dropna().unique())
+    f1, f2, f3 = st.columns(3)
+    sec = f1.selectbox("Sector", sectors)
+    bk = f2.multiselect("Bucket", list(counts.index), default=[b for b in counts.index if "Avoid" not in b])
+    top = f3.slider("Show top", 5, 50, 15)
+    view = res[(res.sector == sec) | (sec == "All")]
+    view = view[view.bucket.isin(bk)] if bk else view
+    for b in ["🛡 Core compounder", "🚀 High-upside"]:
+        sub = view[view.bucket == b].head(5)
+        if not sub.empty:
+            st.markdown(f"**Top {b}s**")
+            for _, r in sub.iterrows():
+                st.markdown(f"- **{r.symbol}** ({r.sector}), score {r.score:.0f}: {r.thesis}"
+                            + (f"  ⚠ {r.red_flags}" if r.red_flags else ""))
+    st.dataframe(view[[c for c in LT_COLS if c in view]].head(top), width="stretch", hide_index=True,
+                 column_config={"score": st.column_config.ProgressColumn("score", min_value=0, max_value=100,
+                                                                          format="%.0f")})
+    st.download_button("⬇ Long-term screen CSV", res[[c for c in LT_COLS if c in res]].to_csv(index=False).encode(),
+                       f"longterm_{datetime.now(IST):%Y%m%d}.csv", "text/csv")
+    st.caption("Banks/NBFCs: debt-to-equity is ignored (borrowing is their business). Analyst upside is used only "
+               "when 3 or more analysts cover the stock. Data: yfinance (free); some fields can be missing or stale.")
 
 
 def streamlit_app():
@@ -1252,7 +1518,8 @@ def streamlit_app():
         gift_ovr = st.text_input("GIFT Nifty change % (e.g. -0.19)", "")
         fii_ovr = st.text_input("FII net ₹ cr", "")
 
-    tab_news, tab_in, tab_watch = st.tabs(["📰 Top news", "🖼 Screenshots", "🏆 Watchlist & triggers"])
+    tab_news, tab_in, tab_watch, tab_lt = st.tabs(
+        ["📰 Top news", "🖼 Screenshots", "🏆 Watchlist & triggers", "💎 Long-term"])
 
     # ---------------- Screenshots ----------------
     with tab_in:
@@ -1386,6 +1653,10 @@ def streamlit_app():
                     st.dataframe(pd.DataFrame(sigs), width="stretch", hide_index=True)
                     st.caption("yfinance intraday is ~15 min delayed — confirm on your broker chart.")
 
+    # ---------------- Long-term screener ----------------
+    with tab_lt:
+        longterm_tab(st)
+
     st.divider()
     with st.expander("⚠️ Caution & disclaimer", expanded=False):
         st.markdown(CAUTION_FULL)
@@ -1432,7 +1703,14 @@ if _in_streamlit():
     streamlit_app()
 elif __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    if "--hash-password" in sys.argv:
+    if "--longterm" in sys.argv:
+        syms, src = load_index_symbols("Nifty 100") if not args else (args, "custom")
+        res = run_longterm(syms)
+        pd.set_option("display.width", 220, "display.max_colwidth", 80)
+        print(f"Universe: {src}, {len(res)} scored\n")
+        if not res.empty:
+            print(res[["symbol", "bucket", "score", "red_flags", "thesis"]].head(25).to_string(index=False))
+    elif "--hash-password" in sys.argv:
         import getpass
         pw = getpass.getpass("New password: ")
         if pw != getpass.getpass("Repeat: ") or len(pw) < 8:
