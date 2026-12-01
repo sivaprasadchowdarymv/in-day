@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T14:35:31.151649+05:30",
- "generated_ist": "Tue 01 Dec 2026, 14:35 IST",
+ "generated_at": "2026-12-01T14:37:56.520417+05:30",
+ "generated_ist": "Tue 01 Dec 2026, 14:37 IST",
  "brief": {
-  "bullish": 22,
-  "bearish": 22,
-  "news_tone": 0.0,
+  "bullish": 27,
+  "bearish": 21,
+  "news_tone": 0.12,
   "top_positive": [
    "LT",
    "GRSE",
@@ -18,22 +18,22 @@
    "MEESHO",
    "SILVERTUC",
    "FORCEMOT",
-   "MCX",
-   "OIL"
+   "OIL",
+   "PCJEWELLER"
   ],
   "macro_themes": [
-   "GDP strong",
    "positive open cue",
-   "geopolitical risk",
-   "policy support",
+   "GDP strong",
    "RBI rate hike",
-   "momentum high"
+   "geopolitical risk",
+   "FII buying",
+   "negative open cue"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 2.19,
+   "impact": 2.186,
    "sentiment": "🔴 Bearish",
    "stocks": "GRWRHITECH",
    "sectors": "—",
@@ -47,7 +47,7 @@
   },
   {
    "#": 2,
-   "impact": 1.738,
+   "impact": 1.735,
    "sentiment": "🟢 Bullish",
    "stocks": "ASHOKLEY",
    "sectors": "—",
@@ -61,7 +61,7 @@
   },
   {
    "#": 3,
-   "impact": 1.527,
+   "impact": 1.524,
    "sentiment": "🟡 Two-way",
    "stocks": "TATAMOTORS, COMSYN",
    "sectors": "—",
@@ -75,7 +75,7 @@
   },
   {
    "#": 4,
-   "impact": 1.443,
+   "impact": 1.441,
    "sentiment": "🟢 Bullish",
    "stocks": "GRSE, LT",
    "sectors": "—",
@@ -89,7 +89,7 @@
   },
   {
    "#": 5,
-   "impact": 1.397,
+   "impact": 1.395,
    "sentiment": "🟢 Bullish",
    "stocks": "LT, GRSE",
    "sectors": "Broad market, OMCs",
@@ -103,7 +103,7 @@
   },
   {
    "#": 6,
-   "impact": 1.309,
+   "impact": 1.307,
    "sentiment": "🟢 Bullish",
    "stocks": "NCC",
    "sectors": "—",
@@ -117,7 +117,7 @@
   },
   {
    "#": 7,
-   "impact": 1.224,
+   "impact": 1.222,
    "sentiment": "🟢 Bullish",
    "stocks": "BOSCHLTD",
    "sectors": "Capital goods, Infra",
@@ -131,7 +131,7 @@
   },
   {
    "#": 8,
-   "impact": 1.195,
+   "impact": 1.194,
    "sentiment": "🔴 Bearish",
    "stocks": "MEESHO",
    "sectors": "Broad market, OMCs",
@@ -145,7 +145,7 @@
   },
   {
    "#": 9,
-   "impact": 1.054,
+   "impact": 1.052,
    "sentiment": "🔴 Bearish",
    "stocks": "SILVERTUC",
    "sectors": "Banks, NBFCs, Auto, Realty, IT, Metals, Broad market",
@@ -159,7 +159,7 @@
   },
   {
    "#": 10,
-   "impact": 1.02,
+   "impact": 1.019,
    "sentiment": "🟡 Two-way",
    "stocks": "RHIM, VESUVIUS",
    "sectors": "—",
@@ -173,7 +173,21 @@
   },
   {
    "#": 11,
-   "impact": 0.909,
+   "impact": 1.004,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE, MCX",
+   "sectors": "—",
+   "type": "news",
+   "headline": "NSE, Groww, BSE, MCX shares: Jefferies raises targets on four stocks; here's why",
+   "summary": "NSE, Groww, BSE, MCX shares: Jefferies raises targets on four stocks; here's why",
+   "why": "Bullish for BSE, MCX (broker upgrade); reported by 2 sources.",
+   "sources": "Business Today (via Google News), NDTV Profit (via Google News)",
+   "time": "01 Dec 13:48",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVzBEcWxReFg4M1hnNkpvbFN4clVIWVJFWEFqMWlzWWlHamN3TC1KLUgybU9IT0c2cTVrbWpzZGhQY1NhQy1pQUZyT01UcU9KaXNmYTlBdHd6RGhZOVRfUWZzdTBSUHVNb2F6bzBQRGhmcmZvV1Y4NmMyOEVOY3JQQ2VzOXpjWGExY1dnb0FIa1AyTzNiQkZJdkhGeXk3V2lFQ19wbVJ3QzJwVF96dUlyZUQwclJhUXgwelpTaTlhT2FreU5lMzQzMWJVMmxZMDJMclNXaEFNUVdfZWhE0gHiAUFVX3lxTFBTWUtXOTFvYlBmMzlMVl9kSE14c2FNaHk1LUs4N0wyS2JRMVd3N3FyYlduU0hfem82RXZjZlJNYzAxanJNT0x5dy12UVZtaVhlYWhSc3JSRG0wd2xiZ3BGRTRtaWQxQ3U1M3NZZmE1RXBUZk5EaWQ5OExOMzR1cmlUMDhNRkVxb3MzVC1na3pST2pBQnNrSEFpQTlaQThEa0F5VDBoeEhJMGxGYTNvQVZmekNQZEdOU3lKTWktV2RBX19zM3cxdzNFZjdZZUN0eVZzaS1OVUQ0QzEwV0w5UzlOb3c?oc=5"
+  },
+  {
+   "#": 12,
+   "impact": 0.907,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Broad market",
@@ -186,8 +200,8 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDVnSzZiOEZZQjBOaUxYd2k4LWpJMEdnX2tZQjVNU0s2SDVRYnJBbjR5MV9EZllSelNsTUw0Tm5TaW1sYTRTUG5NUmw2WVJ6WDA2T0dTVXVGdWRlczJ2Rl8yVUdRY05maTctUU9qUGwxWF9IcEdyRzYyak4tdzlXZXJISVRzcWNvNTFVcHdWME9pdzM0WTRmTmo1V2x0M3J0U29ReA?oc=5"
   },
   {
-   "#": 12,
-   "impact": 0.896,
+   "#": 13,
+   "impact": 0.894,
    "sentiment": "🟡 Two-way",
    "stocks": "MASTERTR",
    "sectors": "—",
@@ -200,8 +214,8 @@
    "url": "https://www.business-standard.com/markets/news/matangi-rubber-ipo-fully-subscribed-within-an-hour-should-you-bid-126120100342_1.html"
   },
   {
-   "#": 13,
-   "impact": 0.891,
+   "#": 14,
+   "impact": 0.89,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Capital goods, Infra",
@@ -214,22 +228,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/up-109-in-6-months-this-multibagger-small-cap-stock-announces-stock-split-do-you-own-check-record-date-ratio-11796109998030.html"
   },
   {
-   "#": 14,
-   "impact": 0.889,
+   "#": 15,
+   "impact": 0.877,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty, IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters",
-   "summary": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters",
+   "headline": "Bond traders look to jobs data for clues on Fed rate hikes",
+   "summary": "Bond traders look to jobs data for clues on Fed rate hikes",
    "why": "Bearish for Banks, NBFCs, Auto, Realty, IT, Metals, Broad market (RBI rate hike, Fed hawkish).",
-   "sources": "DD News (via Google News)",
-   "time": "01 Dec 00:08",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5"
+   "sources": "JournalArta (via Google News)",
+   "time": "30 Nov 23:36",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2lmN0NYa0RKeFlCanNzVUdNcHhFMzNkMWo0eEFUNDFheDdobHRyeVpOSFRmVkhOeDdzWkh1M0JoMGxZcVlxU0JSWE43cVllNm82WU1PLTY5SUx4MjFCNjFDTklWOW0tODczUVhfOXR6eU4yNkxlR3JhV0hraXVNUGEtSUNubm9DaTZwS1ZfcjJiNC1peHlXTHgtenliUG5PZ2tlOXhUbC1KekU?oc=5"
   },
   {
-   "#": 15,
-   "impact": 0.863,
+   "#": 16,
+   "impact": 0.862,
    "sentiment": "🟢 Bullish",
    "stocks": "INDIGOPNTS",
    "sectors": "—",
@@ -242,8 +256,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/indigo-paints-shares-jump-8-ahead-of-dec-4-board-meet-buyback-proposal-growth-outlook-and-technical-levels-to-watch-11796103883999.html"
   },
   {
-   "#": 16,
-   "impact": 0.822,
+   "#": 17,
+   "impact": 0.856,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty, IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Why stock-market jitters may not stop Fed rate hikes",
+   "summary": "Why stock-market jitters may not stop Fed rate hikes",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty, IT, Metals, Broad market (RBI rate hike, Fed hawkish).",
+   "sources": "Mezha.net (via Google News)",
+   "time": "30 Nov 22:34",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3RHVHl6RjlyenNmSHFWWUxDZE9fem53anlXUjVPam5PQzN0SUw4cjRBQmRQMEhQZ2RLSi1QQTYyNk5JTEZ3SDhvRWFGcTZpYV9HaFBGWXA4YlloN3FxSGk5aHRDZnRHUUVMWkVwZnlmTHpub29jMV9MdzhKcmJHdVVGNWZOX01zUjQw?oc=5"
+  },
+  {
+   "#": 18,
+   "impact": 0.821,
    "sentiment": "🟡 Two-way",
    "stocks": "PCJEWELLER",
    "sectors": "—",
@@ -256,8 +284,8 @@
    "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-tata-sons-ipo-plan-pc-jeweller-qip-zydus-acquisition-11-other-stocks-in-focus/article71763586.ece"
   },
   {
-   "#": 17,
-   "impact": 0.8,
+   "#": 19,
+   "impact": 0.798,
    "sentiment": "🔴 Bearish",
    "stocks": "FORCEMOT",
    "sectors": "—",
@@ -270,8 +298,8 @@
    "url": "https://www.business-standard.com/companies/news/force-motors-domestic-wholesales-rise-24-in-november-to-3-418-units-126120100261_1.html"
   },
   {
-   "#": 18,
-   "impact": 0.781,
+   "#": 20,
+   "impact": 0.78,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -284,8 +312,8 @@
    "url": "https://www.thehindubusinessline.com/economy/agri-business/early-start-of-mills-help-india-produce-41-higher-sugar-in-oct-nov-but-early-closure-risk-looms/article71764362.ece"
   },
   {
-   "#": 19,
-   "impact": 0.693,
+   "#": 21,
+   "impact": 0.692,
    "sentiment": "🟡 Two-way",
    "stocks": "INOXINDIA",
    "sectors": "—",
@@ -298,8 +326,36 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGdkX29BdmtVS1BZa3dGYVc1MS1QaExpc3VLOExwd0d4UnRrSWxFd2ZuLWtGTEtaaFFCN1ROa29uSlJKTWxRcEpyU1RBUUg0TFB3N3RtN1labFMxVTZEb1JYTTM1bE9rRXBpdmxNMWhVb2s4b2s2a2xwcGJpY2ZPWDlTMUhlSmpJQUpXeUkwWXhmSnhsbWxPOVBkX2VJT1VRM0gyVVB6X2lpdlZieWE0ZjhKV2hOMG8?oc=5"
   },
   {
-   "#": 20,
-   "impact": 0.675,
+   "#": 22,
+   "impact": 0.689,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Large caps, Banks, Broad market",
+   "type": "macro",
+   "headline": "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since April 2020",
+   "summary": "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since April 2020",
+   "why": "Bullish for Large caps, Banks, Broad market (FII buying, positive open cue).",
+   "sources": "The Economic Times (via Google News)",
+   "time": "01 Dec 06:31",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzhvTnNsM00wVGY4RnRNb3Q3TXZhX1ItNkp3VDdxdkZZVjRQaXlsY3lfc3BOZ1FiaERaSmlSTXVWYkpQRS04OEdxLXVfbkF5RnVPMlp6ekozQ1dNT1N6UkRneEhtZW8xc2EzTDV5enAxU194V0Y0Y2VrV29oTG9xeFJDUGVLaC1HRVlUdXhFU3BNVk9vdHREcUd3V2RDX1h4REhldk1WLUEyUk04YTQzYzFua0o1ZlZ3al80SUpVcW1jZHRvQVhDdVZUVDhVMUc5cWxocHdtNWrSAd4BQVVfeXFMT3FtWHBTS1dNYWRZbGZiVHZPM056UktuM0xNSUJ5TUJwNzZkMU5rYXpNVV96emlrXzNFSkNJbWplRWZ1WHpwRURDZUVpS1IzNzhaNS01a3ZMMTJrUkZGQlRkTVM4X0NEWHA3dXNEdm5HS1BqdmlCcldscDBqYWowUFplVUR2U1g5TU9qcTNnV1k3cl9SLUlzZE5zT1F6VjQ3MVVwd0tQeHA1NHRncV9CUzVKVnhVQ2lYV0hnYWFsLV9wUHo4d0VwdHVTZUFRQ3RMTkVJT0pERGw0cGhGMG9R?oc=5"
+  },
+  {
+   "#": 23,
+   "impact": 0.682,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Tanker Attacks, OPEC+ Delays Stall Crude’s Return to Normal",
+   "summary": "Tanker Attacks, OPEC+ Delays Stall Crude’s Return to Normal",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk, project delay).",
+   "sources": "Hart Energy (via Google News)",
+   "time": "01 Dec 00:28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1lJdW5xQ0V2bUtYSk5kOWRTWlRnQmo1YlVuM3l1dko2b00weFJFMzlUM3dVTHczOVpjTm1yUk5xRzVTakN5S2VxTWdpWmFLQUdjS21PRkRrcldsb3F0Mko0MDR6MGxHdnBwUmpPOF9YWVlvQWg4RjBYZHh5RVVPUTItU3BtUXduRXJVcHo1VQ?oc=5"
+  },
+  {
+   "#": 24,
+   "impact": 0.674,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Importers",
@@ -312,8 +368,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms"
   },
   {
-   "#": 21,
-   "impact": 0.665,
+   "#": 25,
+   "impact": 0.663,
    "sentiment": "🟡 Two-way",
    "stocks": "SHADOWFAX",
    "sectors": "—",
@@ -324,62 +380,6 @@
    "sources": "Business Standard Companies",
    "time": "01 Dec 12:40",
    "url": "https://www.business-standard.com/companies/news/blackrock-buys-0-67-stake-in-shadowfax-for-123-crore-via-nse-bulk-deal-126120100392_1.html"
-  },
-  {
-   "#": 22,
-   "impact": 0.643,
-   "sentiment": "🔴 Bearish",
-   "stocks": "MCX",
-   "sectors": "Broad market, OMCs",
-   "type": "news",
-   "headline": "MCX Gold prices crash 20% in 3 months: What should investors do amid rate fluctuations? Average, hold or book losses?",
-   "summary": "MCX gold has fallen sharply in recent months amid a stronger dollar, elevated bond yields and uncertainty over US interest rates.",
-   "why": "Bearish for MCX (momentum low, geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "01 Dec 09:03",
-   "url": "https://www.livemint.com/market/commodities/mcx-gold-prices-crash-20-in-3-months-what-should-investors-do-amid-rate-fluctuations-average-hold-or-book-losses-11796094177685.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.613,
-   "sentiment": "🟡 Two-way",
-   "stocks": "TARIL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "TMC Transformers' ₹550-cr IPO to open on Dec 4; price band fixed at ₹611-642",
-   "summary": "The ₹550-crore IPO, entirely a fresh issue of equity shares with no Offer For Sale (OFS) component, will open for public subscription on December 4 and close on December 8",
-   "why": "Two-way for TARIL (block/stake deal).",
-   "sources": "BusinessLine Markets",
-   "time": "01 Dec 10:35",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/tmc-transformers-550-cr-ipo-to-open-on-dec-4-price-band-fixed-at-611-642/article71763786.ece"
-  },
-  {
-   "#": 24,
-   "impact": 0.594,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty, IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Markets price Fed rate hike as Treasury bill yi...",
-   "summary": "Markets price Fed rate hike as Treasury bill yi...",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty, IT, Metals, Broad market (RBI rate hike, Fed dovish, Fed hawkish).",
-   "sources": "Pluang (via Google News)",
-   "time": "01 Dec 01:06",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ25uV3Q2SkcwTTV4VU9QVjFGYzdMWmpTa1JtTGxla1g5d011WWM2RWR3R182ZjNnQUllZkRISDI5b1NiY3VlcjVzTlRzZGpCZzNXcTVnSXF2azR2RFRYUWFpZE1ZQnl6bXI5YTRTSmp3Slp2QXVJY1ZMdVJib1Nrel9UVUFPcm40ZU9CZnRMbGFEUUhS?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.591,
-   "sentiment": "🟡 Two-way",
-   "stocks": "URBANCO",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
-   "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore.",
-   "why": "Two-way for URBANCO (block/stake deal); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "30 Nov 20:46",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms"
   }
  ],
  "sources": [
@@ -456,12 +456,12 @@
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 44
+   "items": 99
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 13
+   "items": 14
   },
   {
    "source": "BSE filings",
