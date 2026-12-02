@@ -242,7 +242,11 @@ RULES: list[tuple[str, float, str]] = [
     (r"pending approvals", -0.3, "approval risk"),
     (r"\bstrike\b", -0.5, "strike"),
     (r"\bterminat\w+", -0.5, "two_way:termination"),
-    (r"\b(penalty|raid|fraud|probe|downgrade|resign\w*|default|fire at)\b", -2.0, "red flag"),
+    (r"\b(penalty|raid|fraud|probe|default|fire at|insolvency|ED searches?)\b", -2.0, "red flag"),
+    (r"\b(CEO|MD|managing director|CFO|chairman|auditors?)\b.{0,50}\bresign|resign\w*.{0,50}\b(CEO|MD|managing director|CFO|chairman|auditors?)\b", -1.5, "top-level exit"),
+    (r"\bresign\w*", -0.4, "board change"),
+    (r"\b(sales|wholesales|volumes?|dispatches|deliveries|registrations)\b.{0,30}\b(rises?|grows?|jumps?|surges?|climbs?|up \d)", 1.0, "sales growth"),
+    (r"\b(sales|wholesales|volumes?|dispatches|deliveries|registrations)\b.{0,30}\b(falls?|declines?|drops?|slumps?|dips?|down \d)", -1.0, "sales decline"),
     (r"burglary|theft", -0.3, "incident"),
     (r"allot\w*.*\bNCDs?\b|\bNCDs?\b.*private placement", 0.0, "debt raise (neutral)"),
     (r"term loan|loan to its", -0.1, "debt raise"),
@@ -270,8 +274,8 @@ RULES: list[tuple[str, float, str]] = [
 
 # Macro / sector rules: (pattern, score, tag, affected sectors)
 MACRO_RULES: list[tuple[str, float, str, str]] = [
-    (r"repo rate.{0,30}(cut|reduc|lower)|rate cut", 1.5, "RBI rate cut", "Banks, NBFCs, Auto, Realty"),
-    (r"repo rate.{0,30}(hike|rais|increas)|rate hike", -1.5, "RBI rate hike", "Banks, NBFCs, Auto, Realty"),
+    (r"\b(repo rate|RBI|MPC)\b.{0,40}\b(cuts?|reduc\w*|lowers?)\b|\b(cuts?|reduc\w*)\b.{0,20}\brepo", 1.5, "RBI rate cut", "Banks, NBFCs, Auto, Realty"),
+    (r"\b(repo rate|RBI|MPC)\b.{0,40}\b(hikes?|rais\w*|increas\w*)\b", -1.5, "RBI rate hike", "Banks, NBFCs, Auto, Realty"),
     (r"repo rate.{0,30}(unchanged|status quo|holds?|pause)", 0.2, "RBI on hold", "Banks, NBFCs"),
     (r"(crude|brent|oil prices?).{0,30}(jumps?|surges?|spikes?|rises?|climbs?|soars?)", -1.0, "crude up", "OMCs, Paints, Aviation, Tyres"),
     (r"(crude|brent|oil prices?).{0,30}(falls?|slips?|drops?|slumps?|eases?|tumbles?)", 1.0, "crude down", "OMCs, Paints, Aviation, Tyres"),
@@ -294,7 +298,7 @@ MACRO_RULES: list[tuple[str, float, str, str]] = [
     (r"\b(SEBI|RBI)\b.{0,40}(bans?|penal|restrict|curbs?|tightens?)", -1.0, "regulatory curb", "Affected financials"),
     (r"\b(war|missile|attack|conflict|geopolitic)", -1.0, "geopolitical risk", "Broad market, OMCs"),
     (r"\bstrike\b", -0.3, "strike", "Affected sector"),
-    (r"PLI|capex push|infrastructure spending|budget allocation", 0.8, "policy support", "Capital goods, Infra"),
+    (r"\bPLI\b|capex push|infrastructure spending|budget allocation", 0.8, "policy support", "Capital goods, Infra"),
     (r"gift nifty.{0,30}(up|higher|positive|gains?)|nifty.{0,20}(rall|gains?|jumps?|record)", 0.5, "positive open cue", "Broad market"),
     (r"gift nifty.{0,30}(down|lower|negative|falls?)|nifty.{0,20}(falls?|slumps?|tumbles?|crash)", -0.5, "negative open cue", "Broad market"),
 ]
@@ -340,7 +344,7 @@ ALIASES = {
     "kansai nerolac paints": "KANSAINER", "puravankara": "PURVA", "cantabil retail": "CANTABIL",
     "delta corp": "DELTACORP", "crescentis capital": "", "bank of baroda": "BANKBARODA",
     "motilal oswal financial services": "MOTILALOFS", "ugro capital": "UGROCAP",
-    "reliance industries": "RELIANCE", "tata motors": "TATAMOTORS", "infosys": "INFY",
+    "reliance industries": "RELIANCE", "infosys": "INFY",
     "hdfc bank": "HDFCBANK", "icici bank": "ICICIBANK", "state bank of india": "SBIN",
     "sbi": "SBIN", "larsen & toubro": "LT", "l&t": "LT", "wipro": "WIPRO", "tcs": "TCS",
     "bharti airtel": "BHARTIARTL", "adani enterprises": "ADANIENT", "dr reddy's lab": "DRREDDY",
@@ -482,7 +486,37 @@ def fetch_index_context() -> dict:
         except Exception:
             pass
     ctx["adr"] = moves
+    for sym, key in (("^IXIC", "nasdaq_pct"), ("^GSPC", "sp500_pct")):
+        try:
+            h = _history(sym, period="5d")
+            ctx[key] = round((h.Close.iloc[-1] / h.Close.iloc[-2] - 1) * 100, 2)
+        except Exception:
+            pass
+    ctx.update(fetch_fii_dii())
     return ctx
+
+
+def fetch_fii_dii() -> dict:
+    """Previous session's FII/DII cash-market net (₹ cr) from NSE's public API."""
+    try:
+        import requests
+        s = requests.Session()
+        _http_get("https://www.nseindia.com/reports/fii-dii", session=s)
+        rows = _http_get("https://www.nseindia.com/api/fiidiiTradeReact", session=s,
+                         headers={"Referer": "https://www.nseindia.com/", "Accept": "application/json"}).json()
+        out = {}
+        for r in rows:
+            cat = str(r.get("category", "")).upper()
+            val = _num(str(r.get("netValue", "")))
+            if val is None:
+                continue
+            if "FII" in cat or "FPI" in cat:
+                out["fii_net"], out["fii_date"] = val, r.get("date")
+            elif "DII" in cat:
+                out["dii_net"] = val
+        return out
+    except Exception:
+        return {}
 
 
 def fetch_intraday(symbol: str) -> pd.DataFrame:
@@ -823,11 +857,13 @@ def build_entity_index() -> dict:
     global _ENTITY_IDX
     if _ENTITY_IDX is not None:
         return _ENTITY_IDX
-    idx, clash = {}, set()
+    idx, clash, full = {}, set(), {}
 
-    def add(k, v):
+    def add(k, v, is_full=False):
         if not k or not v:
             return
+        if is_full:
+            full[k] = v
         if k in idx and idx[k] != v:
             clash.add(k)
         idx[k] = v
@@ -838,7 +874,7 @@ def build_entity_index() -> dict:
             w = n.split()
             if not w:
                 continue
-            add(n, sym)
+            add(n, sym, is_full=True)
             if len(w) >= 2 and w[0] not in GENERIC_FIRST and len(w[0]) >= 3:
                 add(" ".join(w[:2]), sym)
             if len(w[0]) >= 6 and w[0] not in GENERIC_FIRST:
@@ -846,7 +882,10 @@ def build_entity_index() -> dict:
             if len(sym) >= 3 and sym not in COMMON_WORD_SYMBOLS and sym.isalpha():
                 idx["SYM:" + sym] = sym
     for k in clash:
-        idx.pop(k, None)
+        if k in full:
+            idx[k] = full[k]          # exact company name wins over a shared short form
+        else:
+            idx.pop(k, None)
     for k, v in ALIASES.items():          # curated aliases always win
         if v:
             idx[_norm(k) if "&" not in k else k] = v
@@ -855,21 +894,44 @@ def build_entity_index() -> dict:
     return idx
 
 
+ENGLISH_WORDS = set("""commercial silver golden master global royal capital premier united standard
+national supreme modern central general precision quality century balance diamond crystal pioneer
+digital network systems solutions energy power steel cement chemicals pharma finance investment
+textiles foods agro infra industries enterprises ventures holdings trading exports imports retail
+housing motors auto electric electricals cables polymers plastics paper sugar tea coffee hotels
+resorts marine shipping logistics aviation airlines media entertainment broadcast studios games
+security services technologies software tech data cloud mobile wireless telecom satellite vision
+health hospital hospitals medical healthcare lifesciences labs research bio green solar wind water
+gas oil petroleum mining metals minerals gold jewellery fashion apparel home homes estates realty
+property properties builders construction engineering projects equipment machines tools castings
+forgings bearings pumps valves pipes tubes glass ceramics tiles paints colours dyes fertilisers
+seeds farm rural urban smart future first best great star prime super mega micro nano alpha beta
+delta omega fortune wealth money credit bank banking insurance assurance life""".split())
+
+
 def link_entities(text: str, idx: dict) -> list[str]:
-    found = []
-    low = re.sub(r"[^a-z0-9& ]", " ", text.lower().replace("’", "'"))
-    words = low.split()
+    """Match company names/tickers; returns symbols in order of first appearance."""
+    hits: dict[str, int] = {}
+    covered: set[int] = set()                  # words already used by a longer name
+    clean = re.sub(r"[^A-Za-z0-9& ]", " ", text.replace("’", "'"))
+    orig = clean.split()
+    words = [w.lower() for w in orig]
     for n in (4, 3, 2, 1):
         for i in range(len(words) - n + 1):
             g = " ".join(words[i:i + n])
-            if g in idx and idx[g] not in found:
-                if n == 1 and len(g) < 3:
+            if g not in idx or covered & set(range(i, i + n)):
+                continue
+            if n == 1:                         # single word: must look like a name, not English
+                w0 = orig[i]
+                if len(g) < 3 or not w0[:1].isupper() or (g in ENGLISH_WORDS and not w0.isupper()):
                     continue
-                found.append(idx[g])
-    for tok in re.findall(r"\b[A-Z][A-Z0-9&\-]{2,14}\b", text):   # raw tickers in caps
-        if "SYM:" + tok in idx and tok not in COMMON_WORD_SYMBOLS and idx["SYM:" + tok] not in found:
-            found.append(idx["SYM:" + tok])
-    return found[:4]
+            hits.setdefault(idx[g], i)
+            covered |= set(range(i, i + n))
+    for m in re.finditer(r"\b[A-Z][A-Z0-9&\-]{2,14}\b", text):   # raw tickers in caps
+        tok = m.group(0)
+        if "SYM:" + tok in idx and tok not in COMMON_WORD_SYMBOLS:
+            hits.setdefault(idx["SYM:" + tok], len(text[:m.start()].split()))
+    return [s for s, _ in sorted(hits.items(), key=lambda kv: kv[1])][:4]
 
 
 # ---- scoring, clustering, summaries -------------------------------------- #
@@ -888,8 +950,8 @@ def cluster(arts: list[Article], thresh: float = 0.5) -> list[Article]:
             continue
         for rtk, r in reps:
             j = len(tk & rtk) / max(1, len(tk | rtk))
-            same_stock = a.symbols and a.symbols == r.symbols and (a.score > 0) == (r.score > 0)
-            if j >= thresh or (same_stock and j >= 0.2):
+            same_stock = a.symbols and set(a.symbols) == set(r.symbols) and (a.score > 0) == (r.score > 0)
+            if j >= thresh or (same_stock and j >= 0.15):
                 if a.source not in r.sources:
                     r.sources.append(a.source)
                 if a.published and (not r.published or a.published > r.published):
@@ -903,13 +965,20 @@ def cluster(arts: list[Article], thresh: float = 0.5) -> list[Article]:
 
 def score_article(a: Article, watch: set[str], now: datetime) -> Article:
     text = f"{a.title}. {a.summary[:300]}"
-    s, tags, two = score_news(text)
+    s_t, tags, two = score_news(a.title)                 # headline counts fully
+    s_s, tags_s, two_s = score_news(a.summary[:300])     # summary only half
+    s = s_t + 0.5 * s_s
+    tags += [t for t in tags_s if t not in tags]
+    two = two or (two_s and s_t == 0)
     ms, mtags, secs = 0.0, [], []
     for pat, w, tag, sec in MACRO_RULES:
-        if re.search(pat, text, re.I):
-            ms += w
+        in_title = re.search(pat, a.title, re.I)
+        if in_title or re.search(pat, a.summary[:300], re.I):
+            ms += w if in_title else 0.5 * w
             mtags.append(tag)
             secs.append(sec)
+    if len(a.symbols) > 1 and {"order win", "contract win"} & set(tags):
+        a.symbols = a.symbols[:1]                       # "X bags order from Y" → X benefits
     if a.symbols:
         a.score = round(s + 0.3 * ms, 2)
         a.tags = tags + [t for t in mtags if t not in tags][:2]
@@ -1481,7 +1550,8 @@ def pipeline(mode: str, out_dir: str, notify: bool = True, screenshots_text: str
         write_json(os.path.join(out_dir, "brief.json"), {
             **meta, "date": now.strftime("%Y-%m-%d"),
             "market": {"tone": tone, "notes": notes, "gift_nifty": cues.gift_nifty, "gift_chg_pct": cues.gift_chg_pct,
-                       "fii_net": cues.fii_net, "fno_ban": cues.fno_ban,
+                       "fii_net": cues.fii_net, "dii_net": cues.dii_net, "fii_date": ctx.get("fii_date"),
+                       "nasdaq_pct": cues.nasdaq_pct, "sp500_pct": cues.sp500_pct, "fno_ban": cues.fno_ban,
                        "adr": {k: v[1] for k, v in ctx.get("adr", {}).items()}},
             "watchlist": wl})
         log.append(f"brief.json: {len(wl)} watchlist picks")
@@ -1563,6 +1633,13 @@ def run_pipeline(text: str, fetch: bool = True, top_n: int = 5, min_value_cr: fl
         ctx = fetch_index_context()
         for s in set(symbols.values()):
             data[s] = fetch_daily(s)
+    # no screenshot → fill market cues from free APIs
+    if cues.fii_net is None and ctx.get("fii_net") is not None:
+        cues.fii_net, cues.dii_net = ctx["fii_net"], ctx.get("dii_net")
+    if cues.nasdaq_pct is None:
+        cues.nasdaq_pct = ctx.get("nasdaq_pct")
+    if cues.sp500_pct is None:
+        cues.sp500_pct = ctx.get("sp500_pct")
     df = rank(news, cues, ctx, data, symbols, min_value_cr, top_n)
     return df, news, cues, ctx, symbols
 

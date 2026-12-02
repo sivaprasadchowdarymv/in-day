@@ -202,7 +202,7 @@ function ago(iso) {
 const todayIST = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 function stamp(d) {
   if (!d) return "";
-  if (d._error) return "⚠ " + d._error;
+  if (d._error) return /404/.test(d._error) ? "not yet" : "⚠ " + d._error;
   return (d.generated_ist ? d.generated_ist.replace(/^\w+ /, "") : "") + " · " + ago(d.generated_at) + (d._offline ? " · offline" : "");
 }
 
@@ -217,10 +217,17 @@ function render() {
   $("#upd").textContent = stamp({ news: data.news, watch: data.brief, sig: data.sig, lt: data.lt }[tab]);
   v.innerHTML = map[tab](); bind(); window.scrollTo(0, 0);
 }
+const NOT_YET = {
+  "triggers": "Live triggers start at <b>09:30 IST</b> on the next trading day and update every 15 minutes.",
+  "the long-term screen": "The long-term screen is built every weekday at <b>20:30 IST</b>. Owner: run <b>Actions → Data pipeline → mode: longterm</b> to build it now.",
+  "the brief": "The brief is published at <b>08:40 IST</b> on weekdays.",
+  "news": "News is refreshed several times a day."
+};
 function noData(d, what) {
   if (!d) return `<div class="empty">Loading…</div>`;
+  if (d._error && /404/.test(d._error)) return `<div class="empty">⏳ Not available yet.<br><br>${NOT_YET[what] || ""}</div>`;
   if (d._error) return `<div class="empty">Couldn't load ${what}.<br><span class="sm">${esc(d._error)}</span><br><br>
-    The data pipeline may not have run yet. In GitHub, go to <b>Actions → Data pipeline → Run workflow</b>.</div>`;
+    Check your internet connection and tap ⟳. If it keeps failing, check <b>⚙️ More → Data source</b>.</div>`;
   return "";
 }
 function rNews() {
