@@ -1,0 +1,61 @@
+{
+ "generated_at": "2026-12-02T11:55:16.860425+05:30",
+ "generated_ist": "Wed 02 Dec 2026, 11:55 IST",
+ "signals": [
+  {
+   "symbol": "PAYTM",
+   "last": 1729.5,
+   "OR_high": 1785.4,
+   "OR_low": 1738.1,
+   "VWAP": 1745.85,
+   "rel_vol": 0.39,
+   "signal": "SHORT TRIGGERED",
+   "as_of": "11:55",
+   "bias": "TWO-WAY"
+  },
+  {
+   "symbol": "STEAMHOUSE",
+   "last": 179.51,
+   "OR_high": 185.71,
+   "OR_low": 173.77,
+   "VWAP": 179.98,
+   "rel_vol": 0.26,
+   "signal": "WAIT",
+   "as_of": "11:50",
+   "bias": "LONG"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "last": 1610.2,
+   "OR_high": 1664.9,
+   "OR_low": 1587.4,
+   "VWAP": 1615.52,
+   "rel_vol": 0.27,
+   "signal": "WAIT",
+   "as_of": "11:55",
+   "bias": "TWO-WAY"
+  },
+  {
+   "symbol": "LENSKART",
+   "last": 720.9,
+   "OR_high": 735.6,
+   "OR_low": 724.55,
+   "VWAP": 725.79,
+   "rel_vol": 0.22,
+   "signal": "SHORT TRIGGERED",
+   "as_of": "11:55",
+   "bias": "TWO-WAY"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "last": 161.26,
+   "OR_high": 163.67,
+   "OR_low": 161.22,
+   "VWAP": 161.19,
+   "rel_vol": 0.09,
+   "signal": "WAIT",
+   "as_of": "11:55",
+   "bias": "TWO-WAY"
+  }
+ ]
+}
