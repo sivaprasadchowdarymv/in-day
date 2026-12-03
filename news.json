@@ -1,67 +1,95 @@
 {
- "generated_at": "2026-12-03T07:33:32.899559+05:30",
- "generated_ist": "Thu 03 Dec 2026, 07:33 IST",
+ "generated_at": "2026-12-03T10:16:45.683419+05:30",
+ "generated_ist": "Thu 03 Dec 2026, 10:16 IST",
  "brief": {
   "bullish": 11,
-  "bearish": 41,
-  "news_tone": -0.58,
+  "bearish": 35,
+  "news_tone": -0.52,
   "top_positive": [
-   "LT",
+   "SURAKSHA",
    "SHAKTIPUMP",
-   "SAILIFE",
-   "LAURUSLABS",
-   "DIVISLAB",
-   "IDEA"
+   "STANLEY",
+   "ETERNAL",
+   "KPIGREEN",
+   "HAPPSTMNDS"
   ],
   "top_negative": [
    "VBL",
    "KAYNES",
-   "TATASTEEL",
-   "CROMPTON",
-   "BSE",
-   "RAYMOND"
+   "RAYMOND",
+   "PTCIL",
+   "PTC",
+   "PAYTM"
   ],
   "macro_themes": [
    "geopolitical risk",
    "Fed hawkish",
-   "RBI rate hike",
    "positive open cue",
    "crude up",
+   "RBI rate hike",
    "rupee weak"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.6,
+   "impact": 2.279,
    "sentiment": "🟢 Bullish",
-   "stocks": "LT",
+   "stocks": "SURAKSHA",
    "sectors": "—",
    "type": "news",
-   "headline": "L&T bags ₹5k cr-10k cr order for Bengaluru airport's Terminal 2 expansion",
-   "summary": "Engineering giant Larsen & Toubro (L&T) on Wednesday said it has bagged a 'major' order -- valued between Rs 5,000 crore and Rs 10,000 crore -- for Phase-II of Terminal 2 at the Kempegowda International Airport in Bengaluru.",
-   "why": "Bullish for LT (order win).",
-   "sources": "Business Standard Companies",
-   "time": "02 Dec 15:39",
-   "url": "https://www.business-standard.com/companies/news/l-t-bags-5k-cr-10k-cr-order-for-bengaluru-airport-s-terminal-2-expansion-126120200592_1.html"
+   "headline": "Small-cap healthcare stock tumbles 11% on reports of block deal worth ₹191 crore | Should you buy, sell or hold?",
+   "summary": "Suraksha Diagnostic shares opened at ₹294.95 apiece on BSE today, as compared to previous close of ₹324.90 on Wednesday and touched an intraday low of ₹287.40 on December 3.",
+   "why": "Bullish for SURAKSHA (block/stake deal, contract win).",
+   "sources": "Mint Markets",
+   "time": "03 Dec 10:04",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-healthcare-stock-suraksha-diagnostic-tumbles-11-on-reports-of-block-deal-should-you-buy-sell-or-hold-11796270255632.html"
   },
   {
    "#": 2,
-   "impact": 1.424,
+   "impact": 1.268,
    "sentiment": "🟡 Two-way",
-   "stocks": "APLAPOLLO, TATASTEEL",
+   "stocks": "BSE, HAPPSTMNDS, KPIGREEN, SHAKTIPUMP",
    "sectors": "—",
    "type": "news",
-   "headline": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal",
-   "summary": "Analysts see the revised structure as cleaner for APL Apollo and its minority shareholders, while Tata Steel still faces questions over acquisition cost and near-term leverage",
-   "why": "Two-way for APLAPOLLO, TATASTEEL (M&A); reported by 4 sources.",
-   "sources": "Business Standard Markets, Business Standard Companies, Mint Companies, BusinessLine Markets",
-   "time": "03 Dec 06:00",
-   "url": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html"
+   "headline": "Stocks to Watch, Dec 3: BSE, Happiest Minds, SpiceJet, KPI Green, Shakti Pumps",
+   "summary": "From BSE’s new derivatives offering and ITC Infotech’s proposed Happiest Minds acquisition to major investments, buybacks, fresh orders and corporate restructuring, companies across sectors announced significant business developments,…",
+   "why": "Two-way for BSE, HAPPSTMNDS, KPIGREEN, SHAKTIPUMP (buyback, M&A); reported by 2 sources.",
+   "sources": "BusinessLine Markets, TradingView (via Google News)",
+   "time": "03 Dec 09:56",
+   "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-bse-happiest-minds-spicejet-kpi-green-shakti-pumps-among-12-stocks-in-focus/article71771709.ece"
   },
   {
    "#": 3,
-   "impact": 1.134,
+   "impact": 1.085,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market, OMCs",
+   "type": "macro",
+   "headline": "Gold stalls below $3,700 as Fed hike bets and geopolitics keep volatility elevated",
+   "summary": "Gold stalls below $3,700 as Fed hike bets and geopolitics keep volatility elevated",
+   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
+   "sources": "VT Markets (via Google News)",
+   "time": "03 Dec 09:14",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclBucDVBUWM3RVdMck45QkRNdFJRM1pIN21ZX2FHZ05fVWF5OHZUMWpRdW04ZVlMaFB6QThUYW55UEw0UU1JOHd3RTYwQmUzclNtdTVPdnhCQ09JaEwtTXJudVU1RnR0VzJnLXJFWXQxS3BCSjNreDE4eDZ0WGdfMm41NmlQQ19MMFNTcWllcEJQVlo5UV82dGV3MHhlb0p2Ri1ZS0EzMzQ2UE9NYjdDckJ4ZzkzelpoQXktQmk0enNQc1h6ZGtz?oc=5"
+  },
+  {
+   "#": 4,
+   "impact": 1.052,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Warren Buffett: The investing genius who built a $1 trillion empire",
+   "summary": "Warren Buffett, a legendary investor and CEO of Berkshire Hathaway, has died at the age of 96. He led Berkshire Hathaway for over six decades, transforming it into a trillion-dollar conglomerate.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "03 Dec 07:42",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffett-legendary-investor-and-oracle-of-omaha-goes-quiet/articleshow/136397375.cms"
+  },
+  {
+   "#": 5,
+   "impact": 1.047,
    "sentiment": "🟢 Bullish",
    "stocks": "SHAKTIPUMP",
    "sectors": "—",
@@ -74,8 +102,8 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGdpMWJsVDh4dTYtTmZGQ3JXRTQ5MXdrZnc4U1h3dzRwaFVKOFMyalFSNkNNeGVhY3QzSUFkSnEtMmw4ek1SYzFWMnlJWWVOMXBzRlo1RktxNTBITkNVQ0UwMmY3WlRxcnJEWE15WFo1R2xwek02R2pkZWVIMlRGSU5YbG5BTVNKNlZMc0k1TTR6RGxRZ2pkUkFDUDAtM3VLdE1MWmNvbGk3a3VzVUltUVl4ekdRMEZFUTJDVTRDbkR6MkxPTVd5SURVNFAySDZiMGZYS3pySm5lQQ?oc=5"
   },
   {
-   "#": 4,
-   "impact": 1.064,
+   "#": 6,
+   "impact": 0.991,
    "sentiment": "🟡 Two-way",
    "stocks": "VBL",
    "sectors": "—",
@@ -88,36 +116,36 @@
    "url": "https://www.livemint.com/companies/news/varun-beverages-settles-sebi-case-for-21-94-lakh-over-disclosure-violations-what-were-the-lapses-11796216019165.html"
   },
   {
-   "#": 5,
-   "impact": 0.98,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty, IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Nifty’s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally",
-   "summary": "Nifty’s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty, IT, Metals, Broad market (RBI rate hike, Fed hawkish).",
-   "sources": "NiftyTrader (via Google News)",
-   "time": "02 Dec 15:34",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmpMNS1pM1hHdnpvM1BoZ3FXOUFZOGp4YmkxYnZ0NWlHdXJ2dHl1MDY4OVFlTm9DY0tsQXBPV2lxUnV4VkhMY0wzRF85VFRDb1VnX05rOWR5ZkJpZFd6N2hlMlBweU9Ydk13UmxKUi1rMGkwQWVNZEJMcHNENlhfdjZ1dw?oc=5"
-  },
-  {
-   "#": 6,
-   "impact": 0.865,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
-   "summary": "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike); reported by 2 sources.",
-   "sources": "The New Indian Express (via Google News), Rediff.com (via Google News)",
-   "time": "02 Dec 17:16",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR1JOVDN2RUJUdXNVaEZpN2lKQkNpMlp6ZHVDZE1KZ0JQZ3RSU2RNekthQkF3a1pPdFZnb3RKcUtvNFNhVUR4SWRoWVNQWlVtTTBkNExDS25ndEZ2X3hjUTNxODhKNlVHalRsOU5Cd3VTSmVsNm9pa2VzeGhtMXVjMGI4WDhBTFZ4V2NyclFGQXdHYlE0bFpVU21LNFJ1NjBiUGxOd2pUOXZUUkw0djFOSU9fN0FJeXhnaEx3dVNrU1M2ay1pS05qU2doUGJadl9KWDZ6TGxJUWhLUXBnUC1iVUJ5dVcxV1Ri0gH2AUFVX3lxTE9iZThzVmpiVlI2MEVfN0U1U1A4ZE5jVlN5Und3R2M0OEcyM2VtLU1TTklCWFUweEl1U2V5bWMxd1RBT2x6MWRzeUx0VGdScEstdFdGLWZ5Z1pRTEYyQmNsOVg2Wl9wYkZjX2otZWJYNExlTy1tbG9RbC03SHlwUjdveW05NWNId0hVeGJzNDEyMjVrZGFMSFp5X2hWeFk4Mmo2VUhDQVRNME1PMy1QMjVhV0hVNElYVVhMZ3FZbTJoc3ZWeUVNOWNaTk9MYzh1X1F1Qk1OdGRzSk1BdW9XUXZsTXpYcGh3andLczgxVEZyaVFZTVR3Zw?oc=5"
-  },
-  {
    "#": 7,
-   "impact": 0.853,
+   "impact": 0.819,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Oil extends rally as fresh attacks on Hormuz shipments raise supply fears",
+   "summary": "Brent crude settled 0.6% higher at $95.43 a barrel, while US WTI gained 0.7% to $86.99, extending gains from the previous session amid renewed concerns over supply disruptions",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Business Standard Markets",
+   "time": "03 Dec 08:00",
+   "url": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
+  },
+  {
+   "#": 8,
+   "impact": 0.817,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SAIPARENT",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Sai Parenterals Limited: Press Release",
+   "summary": "Sai Parenterals Limited has informed the Exchange regarding a press release dated December 03, 2026, titled \"Sai Parenterals Subsidiary SP Analytics Completes Acquisition of 82.35% Stake in Bion Therapeutics Branded Prescription Business\".",
+   "why": "Two-way for SAIPARENT (M&A).",
+   "sources": "NSE filing",
+   "time": "03 Dec 08:29",
+   "url": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_03122026082849_InvestorRelease.pdf"
+  },
+  {
+   "#": 9,
+   "impact": 0.798,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -130,22 +158,50 @@
    "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html"
   },
   {
-   "#": 8,
-   "impact": 0.758,
+   "#": 10,
+   "impact": 0.793,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Warren Buffett Invested Little in India, But Inspired Many",
-   "summary": "Warren Buffett had little investment exposure to India, either personally or through his holding company, Berkshire Hathaway. But his philosophy had an outsized influence on a generation of Indian investors. Buffett died Dec. 1 at age 96.",
+   "headline": "Crude oil futures trade flat amid continued attacks in West Asia",
+   "summary": "At 9.33 am on Thursday, February Brent oil futures were at $95.34, up by 0.01%, and January crude oil futures on WTI were at $87.02, up by 0.03%",
    "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "03 Dec 03:16",
-   "url": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html"
+   "sources": "BusinessLine Markets",
+   "time": "03 Dec 09:46",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-trade-flat-amid-continued-attacks-in-west-asia/article71771827.ece"
   },
   {
-   "#": 9,
-   "impact": 0.757,
+   "#": 11,
+   "impact": 0.78,
+   "sentiment": "🟢 Bullish",
+   "stocks": "ETERNAL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Eternal shares close to record high after receipt of ‘buy’ rating from Jefferies India despite 51% returns in 6 months",
+   "summary": "Eternal shares: Jefferies India report has given a ‘buy’ rating to the stock with a target price of ₹430",
+   "why": "Bullish for ETERNAL (ESG/cert, momentum high).",
+   "sources": "Mint Markets",
+   "time": "03 Dec 09:41",
+   "url": "https://www.livemint.com/market/stock-market-news/eternal-shares-close-to-record-high-after-receipt-of-buy-rating-from-jefferies-india-despite-51-returns-in-6-months-11796269422397.html"
+  },
+  {
+   "#": 12,
+   "impact": 0.762,
+   "sentiment": "🟢 Bullish",
+   "stocks": "STANLEY",
+   "sectors": "—",
+   "type": "news",
+   "headline": "NSE shares in focus after Morgan Stanley raises target price by 20%. Here’s why the brokerage is bullish",
+   "summary": "NSE shares in focus after Morgan Stanley raises target price by 20%. Here’s why the brokerage is bullish",
+   "why": "Bullish for STANLEY (broker upgrade).",
+   "sources": "The Economic Times (via Google News)",
+   "time": "03 Dec 09:07",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZXFFZVMyNmE0WGdZN0U3c1RUQlltVGFJdFp0bXZDdkxVU3lvVTZaVXRYMnlZaWF3NlIxdlpNZDFyM0NsaEE2T2pVaEVDSkt2NF9Db2EwNlF4ZUhsS1hJOGJ0NWJDMkR4TUxYYzVrcFg1V2F4c1RWUkE2R3I4MmtHTmVvdjgwV2EzWUp1Y1RfQzBPZW5IQmJwTlQyTWo0MVBqMVo3VjlfOWZCQjRWQXF6c0NnMDVDX3d4c0puYnhUY19nUEFZYk5xck9xcm1hbF9Gc044V0tEMUdSOS1zVWdlYWMtWlZkem5HWFNNbll5TXFHLUVzSXU0ZFFzQWVELVpyR1B3eUhn0gGLAkFVX3lxTE54NU9FSjFlQi1zS2lMZjY5clNPeDhMbWtaZTZQZ2w5MUpHRWlTZnYxYjRtREpMWXNWRVd6VGpSTG04V0tSdmlRV0c4OHlJZ1g1aHJfNnBOam5JMHl0Z0ZVWDFLVUZYRk1mWTFEeFI1cC04c09iMGhFNGp4Z1drOThKWm9sSERGNDRaZ3ROQ2Z4blFwSlJ0djl1TFhSd1JyZTFFYnIyWHJBb3BoUFhXS2taVkg2emJBMmlOMkRrVlhfbTJSbDg3V1VBRk9uMWZGMXRXTEl5bklia0Q0a24zMFYtd0hZY1VUcEpLRnhOZWtWUXFQV1N5dFhiOFBEX1hZT0pFRGM4WmNVai14NA?oc=5"
+  },
+  {
+   "#": 13,
+   "impact": 0.706,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -158,8 +214,22 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms"
   },
   {
-   "#": 10,
-   "impact": 0.727,
+   "#": 14,
+   "impact": 0.687,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Warren Buffett Invested Little in India, But Inspired Many",
+   "summary": "Warren Buffett had little investment exposure to India, either personally or through his holding company, Berkshire Hathaway. But his philosophy had an outsized influence on a generation of Indian investors. Buffett died Dec. 1 at age 96.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Mint Markets",
+   "time": "03 Dec 03:16",
+   "url": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html"
+  },
+  {
+   "#": 15,
+   "impact": 0.682,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -172,8 +242,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-biggest-investing-mistakes-and-a-winning-contrarian-bet/slideshow/136374243.cms"
   },
   {
-   "#": 11,
-   "impact": 0.7,
+   "#": 16,
+   "impact": 0.643,
    "sentiment": "🟡 Two-way",
    "stocks": "ITC, HAPPSTMNDS",
    "sectors": "—",
@@ -186,8 +256,8 @@
    "url": "https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html"
   },
   {
-   "#": 12,
-   "impact": 0.688,
+   "#": 17,
+   "impact": 0.64,
    "sentiment": "🟡 Two-way",
    "stocks": "PAYTM",
    "sectors": "—",
@@ -200,8 +270,22 @@
    "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html"
   },
   {
-   "#": 13,
-   "impact": 0.657,
+   "#": 18,
+   "impact": 0.624,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
+   "summary": "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "Rediff.com (via Google News)",
+   "time": "02 Dec 17:16",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVTdQUGNkN1FSM1BUOEFqaUxQaW5ma2hCb3JkUEUzb0taWDZiZVJ2ODd2U0tTd0hwU2N1dzdvOG5rLWRaSFNteFdsUGsxWHdqTFVDOWk2T09OSVBrM0Z0UU5HTFNaSTZuVF83NEJZR1FCV3YtTW1MMFItbkc0bElfYWotcjNsSExaMFljb0JCLU9VMzY4amo1RXNFNGM4ZmRmTFdadkVNOEUxT2RaSk9nTHZVR0czTXpWV19ud1BXQXdDMTZqd0s5MlpneEdyMHJuQlhxQkpxQ3dtZ2t3aGFTN2hsWjlYTXEwejFhWUVxbkdMSmprbkp0SFlJV1J6UHo2Q1NSSHh6SUEyMkw3a2c?oc=5"
+  },
+  {
+   "#": 19,
+   "impact": 0.603,
    "sentiment": "🟡 Two-way",
    "stocks": "KIMS",
    "sectors": "—",
@@ -214,22 +298,8 @@
    "url": "https://nsearchives.nseindia.in/corporate/KIMS_02122026235245_dis_new.pdf"
   },
   {
-   "#": 14,
-   "impact": 0.644,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday",
-   "summary": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "MLQ.ai (via Google News)",
-   "time": "02 Dec 15:55",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnoyUGQ2VFpLN3d3bkZMelBVak5rd2hRLWJGb1JtNnZDb1lFeVZlR1FOMFVoYTRLMUxyR3V6NHZMd2hIdFNQeXBYQTRicjZYN2ZuamZpSm5WNzlRU3gxR1VYZzN0Z215enR6aHh1THBUb0F6OEhJd2VyQk9iWXJ2WkZNdWNQR3BPOXBhVnptRDBJRTI5S1I5M2g2a21OQQ?oc=5"
-  },
-  {
-   "#": 15,
-   "impact": 0.613,
+   "#": 20,
+   "impact": 0.562,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -242,8 +312,8 @@
    "url": "https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html"
   },
   {
-   "#": 16,
-   "impact": 0.598,
+   "#": 21,
+   "impact": 0.561,
    "sentiment": "🔴 Bearish",
    "stocks": "KAYNES",
    "sectors": "—",
@@ -256,22 +326,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms"
   },
   {
-   "#": 17,
-   "impact": 0.592,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Warren Buffett's 90/10 rule: Can ordinary investors withstand a market crash?",
-   "summary": "Warren Buffett recommended a 90/10 portfolio for ordinary investors who prefer low-cost index funds over picking stocks. Financial advisers, however, warn that steep market losses could make the strategy difficult for many to sustain.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk, momentum low).",
-   "sources": "Mint Companies",
-   "time": "02 Dec 15:01",
-   "url": "https://www.livemint.com/companies/news/warren-buffetts-90-10-rule-can-ordinary-investors-withstand-a-market-crash-11796202701078.html"
-  },
-  {
-   "#": 18,
-   "impact": 0.575,
+   "#": 22,
+   "impact": 0.54,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Large caps, Banks, Broad market",
@@ -284,8 +340,8 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzlERkNLdnJuQnE2aUFMWVg0YWFVQVVxaEtSeGpXNnBjM2RaaEI1VUZpcnNMMDNHd0E0M0dfaGw4UVFfS2Q0c2p1bmROREROVHdsT0I4b3FpMUhEUWZBTkxXTTJqd0REeVZJMTREZWRtYi1xNHltRzVRUmFFNDEzT1NMV0ZCVzFIVmtTVnpqUW9ZWkdJcVZZYXBZblV2SkhiRElsZFNNRVdSNjY3TXZPZGpCZnpsWURSeVBfZm9maGVjSm9GRldSVDVMU3g2QkRVYXNwVmZQMzRZMlR0ZGxsbdIB7gFBVV95cUxOUUUydEZZN3E3ZDNWZk5hM0xUdU9WWmZSTmNfcGQwTXlQUFhtdFV5ZUVfaWVrbDRnOVhRNm1ldG55cm1qNm1OWXhtRWRESFVyMmRVeTgwcVZoUzJOYVhGZHIxcHZmQmNPbmN0MEprT2tZbVRtY2pQZFMxR1d3Y01tejJ2cXZYMW9vQ3J6bERpMzgwTUJjRG0xVEN1cE1nVHYyYVdhZ3JOWGlUcnJpWjA3bTZ0MlliaWJJcDJMeC1JTkhtakI1dlZiQU1TcDlqS3Zoby1vb2o1ckNoVG9VbUZiaGFvT29jWnJ2ckI4RGp3?oc=5"
   },
   {
-   "#": 19,
-   "impact": 0.562,
+   "#": 23,
+   "impact": 0.526,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -298,8 +354,8 @@
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms"
   },
   {
-   "#": 20,
-   "impact": 0.56,
+   "#": 24,
+   "impact": 0.525,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -312,74 +368,18 @@
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-biggest-wins-boldest-calls-and-costliest-mistakes/videoshow/136374205.cms"
   },
   {
-   "#": 21,
-   "impact": 0.529,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Warren Buffett’s top 10 quotes about life, investing and everything under the sun",
-   "summary": "Warren Buffett’s top 10 quotes about life, investing and everything under the sun",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "02 Dec 15:15",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms"
-  },
-  {
-   "#": 22,
-   "impact": 0.522,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "RIP Warren Buffett! From Raamdeo Agrawal to Ramesh Damani, Indian market veterans share lessons from investment magnate",
-   "summary": "Indian stock market experts have paid tribute to Warren Buffett, remembering him as a teacher whose investment principles influenced generations.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "02 Dec 14:43",
-   "url": "https://www.livemint.com/market/stock-market-news/rip-warren-buffett-from-raamdeo-agrawal-to-ramesh-damani-indian-market-veterans-share-lessons-from-investment-magnate-11796201113608.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.47,
-   "sentiment": "🔴 Bearish",
-   "stocks": "TATASTEEL",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Tata Steel Limited: Resignation of Director/KMP/SMP",
-   "summary": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "why": "Bearish for TATASTEEL (board change).",
-   "sources": "NSE filing",
-   "time": "02 Dec 22:24",
-   "url": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip"
-  },
-  {
-   "#": 24,
-   "impact": 0.469,
-   "sentiment": "🔴 Bearish",
-   "stocks": "CROMPTON",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Crompton Greaves Consumer Electricals Limited: Resignation of Director/KMP/SMP",
-   "summary": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "why": "Bearish for CROMPTON (board change).",
-   "sources": "NSE filing",
-   "time": "02 Dec 22:19",
-   "url": "https://nsearchives.nseindia.in/corporate/CROMPTON_ROID_105525_KMP_Doc.zip"
-  },
-  {
    "#": 25,
-   "impact": 0.456,
+   "impact": 0.428,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres, Importers (+IT, Pharma exporters), Importers",
+   "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Rupee falls 55 paise to 92.97 against US dollar as crude oil prices surge",
-   "summary": "Rupee falls 55 paise to 92.97 against US dollar as crude oil prices surge",
-   "why": "Bearish for OMCs, Paints, Aviation, Tyres, Importers (+IT, Pharma exporters), Importers (crude up, rupee weak, rupee strong).",
-   "sources": "CNBC TV18 (via Google News)",
-   "time": "02 Dec 16:21",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3hKQ1dRQm1MTnNudS1xYkwyRkcyU3gwMGJnSW92NmFMMktIOTZtNVR6T0U0M2QwQXlNYkdBQnUteTctYkVsZWVxZTlHSTQ5eDJzZmk4am5YWk90STJGdWxDRVdDS0swWDA3RFRMcnhqZEZTci15QkZPY1d2cnk0ZW91ZWpaWkZvLTJrRU1zN2dPLVI3ZFZmUHd6U2RzZFAwcDBqa2wxOExBUWJ4TDVRVUhTNHB3V0lXcWfSAb8BQVVfeXFMUGNSZFVTMkhQTlhCMXVNNl9WNkJueUlHbFc3MHUwZzM3dDlNc2hiRlFCMG5sMG1KazB0RkVYdVNrYWlRNW1EcUtidkhBdVpfUWZFYTF2bkUtdVpJSGVtUDd0YXg1d0xYa252Y2xQN19maXpkM2xoREU1blBETThpSGI1ZndOcWVUcUI5MVB4R0hFSnlibTRoTEt2MzFPNEhHMTQwc1ZVcU1wakhyVGk2Y01zdnczN3hJNHl4dWY3MmM?oc=5"
+   "headline": "Warren Buffett left Wall Street one final investing tip",
+   "summary": "Warren Buffett left Wall Street one final investing tip",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Yahoo Finance (via Google News)",
+   "time": "02 Dec 23:36",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3ZtX0s4MG5nT0FzeVRfODJQczFqd2ZqZmg4X1R6N3A1RVVrVXhKaEl2dk9lZ3dPanE5Z0J4ZHJFcllLbzI0VnFXaGVmVGl5MlFQbHZEb3F6R3J2SVFKQVRreGNkZFVmeFVCZVVoam42dmpJeG9zYXRCTVFZM2w1M3RUczM2dFdoczlkR2wta3l2Zk0yR0liTHhtazBQdVJ4OHJWTjV1OFNROXN3UTNWMGtR?oc=5"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 4
   },
   {
    "source": "Moneycontrol Business",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Moneycontrol Results",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Mint Markets",
@@ -446,12 +446,12 @@
   {
    "source": "Google News · Indian stocks",
    "status": "ok",
-   "items": 81
+   "items": 88
   },
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 59
+   "items": 61
   },
   {
    "source": "Google News · Global cues",
@@ -461,7 +461,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 17
+   "items": 18
   },
   {
    "source": "BSE filings",
