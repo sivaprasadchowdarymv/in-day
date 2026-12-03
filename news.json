@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T10:16:45.683419+05:30",
- "generated_ist": "Thu 03 Dec 2026, 10:16 IST",
+ "generated_at": "2026-12-03T10:17:25.919852+05:30",
+ "generated_ist": "Thu 03 Dec 2026, 10:17 IST",
  "brief": {
   "bullish": 11,
-  "bearish": 35,
-  "news_tone": -0.52,
+  "bearish": 33,
+  "news_tone": -0.5,
   "top_positive": [
    "SURAKSHA",
    "SHAKTIPUMP",
@@ -26,14 +26,14 @@
    "Fed hawkish",
    "positive open cue",
    "crude up",
-   "RBI rate hike",
-   "rupee weak"
+   "tariff / sanctions risk",
+   "RBI rate hike"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 2.279,
+   "impact": 2.278,
    "sentiment": "🟢 Bullish",
    "stocks": "SURAKSHA",
    "sectors": "—",
@@ -103,7 +103,7 @@
   },
   {
    "#": 6,
-   "impact": 0.991,
+   "impact": 0.99,
    "sentiment": "🟡 Two-way",
    "stocks": "VBL",
    "sectors": "—",
@@ -131,7 +131,7 @@
   },
   {
    "#": 8,
-   "impact": 0.817,
+   "impact": 0.816,
    "sentiment": "🟡 Two-way",
    "stocks": "SAIPARENT",
    "sectors": "—",
@@ -229,7 +229,7 @@
   },
   {
    "#": 15,
-   "impact": 0.682,
+   "impact": 0.681,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -243,20 +243,6 @@
   },
   {
    "#": 16,
-   "impact": 0.643,
-   "sentiment": "🟡 Two-way",
-   "stocks": "ITC, HAPPSTMNDS",
-   "sectors": "—",
-   "type": "news",
-   "headline": "CCI clears ITC Infotech's acquisition of Happiest Minds, merger plan",
-   "summary": "The competition watchdog also approved KKR-backed Broadway Asia's investment in BookMyShow operator Big Tree Entertainment and Koch group's acquisition of a stake in Jorf Fertilizers",
-   "why": "Two-way for ITC, HAPPSTMNDS (M&A); reported by 2 sources.",
-   "sources": "Business Standard Companies, Kalkine India (via Google News)",
-   "time": "02 Dec 23:56",
-   "url": "https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html"
-  },
-  {
-   "#": 17,
    "impact": 0.64,
    "sentiment": "🟡 Two-way",
    "stocks": "PAYTM",
@@ -270,7 +256,7 @@
    "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html"
   },
   {
-   "#": 18,
+   "#": 17,
    "impact": 0.624,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
@@ -284,7 +270,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVTdQUGNkN1FSM1BUOEFqaUxQaW5ma2hCb3JkUEUzb0taWDZiZVJ2ODd2U0tTd0hwU2N1dzdvOG5rLWRaSFNteFdsUGsxWHdqTFVDOWk2T09OSVBrM0Z0UU5HTFNaSTZuVF83NEJZR1FCV3YtTW1MMFItbkc0bElfYWotcjNsSExaMFljb0JCLU9VMzY4amo1RXNFNGM4ZmRmTFdadkVNOEUxT2RaSk9nTHZVR0czTXpWV19ud1BXQXdDMTZqd0s5MlpneEdyMHJuQlhxQkpxQ3dtZ2t3aGFTN2hsWjlYTXEwejFhWUVxbkdMSmprbkp0SFlJV1J6UHo2Q1NSSHh6SUEyMkw3a2c?oc=5"
   },
   {
-   "#": 19,
+   "#": 18,
    "impact": 0.603,
    "sentiment": "🟡 Two-way",
    "stocks": "KIMS",
@@ -298,8 +284,22 @@
    "url": "https://nsearchives.nseindia.in/corporate/KIMS_02122026235245_dis_new.pdf"
   },
   {
+   "#": 19,
+   "impact": 0.573,
+   "sentiment": "🟡 Two-way",
+   "stocks": "ITC, HAPPSTMNDS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "CCI clears ITC Infotech's acquisition of Happiest Minds, merger plan",
+   "summary": "The competition watchdog also approved KKR-backed Broadway Asia's investment in BookMyShow operator Big Tree Entertainment and Koch group's acquisition of a stake in Jorf Fertilizers",
+   "why": "Two-way for ITC, HAPPSTMNDS (M&A); reported by 2 sources.",
+   "sources": "Business Standard Companies, NewsBytes (via Google News)",
+   "time": "02 Dec 19:42",
+   "url": "https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html"
+  },
+  {
    "#": 20,
-   "impact": 0.562,
+   "impact": 0.561,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -446,17 +446,17 @@
   {
    "source": "Google News · Indian stocks",
    "status": "ok",
-   "items": 88
+   "items": 87
   },
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 61
+   "items": 27
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 100
+   "items": 60
   },
   {
    "source": "NSE filings",
