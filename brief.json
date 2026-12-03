@@ -1,99 +1,99 @@
 {
- "generated_at": "2026-12-02T09:10:54.947728+05:30",
- "generated_ist": "Wed 02 Dec 2026, 09:10 IST",
- "date": "2026-12-02",
+ "generated_at": "2026-12-03T07:33:32.899559+05:30",
+ "generated_ist": "Thu 03 Dec 2026, 07:33 IST",
+ "date": "2026-12-03",
  "market": {
-  "tone": 0.26,
+  "tone": 0.04,
   "notes": [
-   "FII net ₹+604 cr",
-   "Nasdaq +1.31%"
+   "FII net ₹+1,288 cr",
+   "Nasdaq -0.45%"
   ],
   "gift_nifty": null,
   "gift_chg_pct": null,
-  "fii_net": 604.06,
-  "dii_net": -119.36,
-  "fii_date": "01-Dec-2026",
-  "nasdaq_pct": 1.31,
-  "sp500_pct": 0.81,
+  "fii_net": 1288.4,
+  "dii_net": 2268.03,
+  "fii_date": "02-Dec-2026",
+  "nasdaq_pct": -0.45,
+  "sp500_pct": -0.04,
   "fno_ban": [],
   "adr": {
-   "INFY": -0.46,
-   "WIT": -0.45,
-   "IBN": -0.36,
-   "HDB": -1.74,
-   "RDY": -0.54
+   "INFY": NaN,
+   "WIT": NaN,
+   "IBN": NaN,
+   "HDB": NaN,
+   "RDY": NaN
   }
  },
  "watchlist": [
   {
+   "symbol": "SHAKTIPUMP",
+   "company": "SHAKTIPUMP",
+   "bias": "LONG",
+   "conviction": 4.35,
+   "tags": "order win",
+   "plan": "Buy > 15-min OR high & above VWAP; SL 6.3 pts (0.4×ATR); T1 1.5R, trail rest | PDH 372.45 / PDL 345.6",
+   "prev_close": 362.6,
+   "prev_high": 372.45,
+   "prev_low": 345.6,
+   "atr": 15.77,
+   "avg_value_cr": 49.3,
+   "headline": "Shakti Pumps (India) secures Rs. 471.85 crores order from Maharashtra State Electricity Distribution Company. "
+  },
+  {
+   "symbol": "VBL",
+   "company": "VBL",
+   "bias": "SHORT",
+   "conviction": 2.16,
+   "tags": "project delay, termination",
+   "plan": "Sell < 15-min OR low & below VWAP; SL 4.2 pts (0.4×ATR); T1 1.5R, trail rest | PDH 435.0 / PDL 429.0",
+   "prev_close": 432.1,
+   "prev_high": 435.0,
+   "prev_low": 429.0,
+   "atr": 10.42,
+   "avg_value_cr": 198.3,
+   "headline": "Varun Beverages settles SEBI case for ₹21.94 lakh over disclosure violations: What were the lapses?. Varun Beverages has settled a case with SEBI by paying ₹21.94 lakh over alleged disclosure violations under listing regulations. The case involved delayed disclosures about the termination of share pu"
+  },
+  {
    "symbol": "PAYTM",
    "company": "PAYTM",
    "bias": "TWO-WAY",
-   "conviction": 2.09,
-   "tags": "block/stake deal, M&A",
+   "conviction": 1.46,
+   "tags": "block/stake deal",
    "plan": "Trade only a clean OR break (either side) with volume; SL 30.9 pts (0.4×ATR) | PDH 1849.6 / PDL 1793.3",
    "prev_close": 1816.0,
    "prev_high": 1849.6,
    "prev_low": 1793.3,
    "atr": 77.34,
    "avg_value_cr": 793.1,
-   "headline": "Paytm founder Vijay Shekhar Sharma’s Resilient plans to sell up to 1.98% stake. The proposed transaction marks another reduction in Resilient’s holding following its 2023 acquisition of shares from Antfin | Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in. SoftBank affiliates are selling stakes worth $352 million in Meesho and Lenskart, while a Vijay Shekhar Sharma-linked entity is planning a $241 million stake sale in Paytm parent One 97 Communications"
-  },
-  {
-   "symbol": "STEAMHOUSE",
-   "company": "STEAMHOUSE",
-   "bias": "LONG",
-   "conviction": 2.07,
-   "tags": "order win",
-   "plan": "Buy > 15-min OR high & above VWAP; SL 3.5 pts (0.4×ATR); T1 1.5R, trail rest | PDH 175.99 / PDL 170.5",
-   "prev_close": 172.12,
-   "prev_high": 175.99,
-   "prev_low": 170.5,
-   "atr": 8.65,
-   "avg_value_cr": 28.5,
-   "headline": "Steamhouse India bags EPC order worth ₹409 crore from GIDC; everything investors should know. "
-  },
-  {
-   "symbol": "APLAPOLLO",
-   "company": "APLAPOLLO",
-   "bias": "TWO-WAY",
-   "conviction": 1.69,
-   "tags": "asset sale, termination, M&A",
-   "plan": "Trade only a clean OR break (either side) with volume; SL 44.6 pts (0.4×ATR) | PDH 1607.0 / PDL 1552.9",
-   "prev_close": 1587.4,
-   "prev_high": 1607.0,
-   "prev_low": 1552.9,
-   "atr": 111.39,
-   "avg_value_cr": 982.9,
-   "headline": "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December. Indian equities are set for a weak Wednesday open as crude oil nears $95 a barrel and Gift Nifty signals a gap down. The Sensex and Nifty fell in the previous session. Corporate updates include energy | Big development on Tata Steel-APL Apollo Tubes ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec. Tata Steel and APL Apollo Tubes shares will remain in focus on Wednesday, December 2, after Tata Group company announced the termination of its proposed deal to sell its entire equity stake in Tata St | Tata Steel reworks APL Apollo deal after investor pushback. Following investor and proxy adviser concerns, Tata Steel scrapped agreements to sell its tubes business and Tata Steel Colors to APL Apollo. It also reduced its planned stake acquisition in APL Apoll"
-  },
-  {
-   "symbol": "LENSKART",
-   "company": "LENSKART",
-   "bias": "TWO-WAY",
-   "conviction": 1.54,
-   "tags": "block/stake deal",
-   "plan": "Trade only a clean OR break (either side) with volume; SL 8.5 pts (0.4×ATR) | PDH 746.55 / PDL 719.05",
-   "prev_close": 728.5,
-   "prev_high": 746.55,
-   "prev_low": 719.05,
-   "atr": 21.22,
-   "avg_value_cr": 538.0,
-   "headline": "Block Deal: Why Lenskart shares will remain in focus on Wednesday, December 2? Check details, stock returns. Block deal: Lenskart shares declined 5.65% during Tuesday's trading session, closing at ₹728.50 apiece on the NSE. | Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in. SoftBank affiliates are selling stakes worth $352 million in Meesho and Lenskart, while a Vijay Shekhar Sharma-linked entity is planning a $241 million stake sale in Paytm parent One 97 Communications"
+   "headline": "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure. Resilient Asset Management plans to offload a 1.98% stake in Paytm, with proceeds going to Antfin. Sharma's direct holding will remain unchanged. | Why Warren Buffett largely stayed away from India's booming economy. Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually i"
   },
   {
    "symbol": "TATASTEEL",
    "company": "TATASTEEL",
    "bias": "TWO-WAY",
-   "conviction": 1.44,
-   "tags": "asset sale, termination, M&A",
+   "conviction": 1.34,
+   "tags": "board change, M&A",
    "plan": "Trade only a clean OR break (either side) with volume; SL 2.1 pts (0.4×ATR) | PDH 166.5 / PDL 163.02",
    "prev_close": 163.02,
    "prev_high": 166.5,
    "prev_low": 163.02,
    "atr": 5.2,
    "avg_value_cr": 716.0,
-   "headline": "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December. Indian equities are set for a weak Wednesday open as crude oil nears $95 a barrel and Gift Nifty signals a gap down. The Sensex and Nifty fell in the previous session. Corporate updates include energy | Big development on Tata Steel-APL Apollo Tubes ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec. Tata Steel and APL Apollo Tubes shares will remain in focus on Wednesday, December 2, after Tata Group company announced the termination of its proposed deal to sell its entire equity stake in Tata St | Tata Steel reworks APL Apollo deal after investor pushback. Following investor and proxy adviser concerns, Tata Steel scrapped agreements to sell its tubes business and Tata Steel Colors to APL Apollo. It also reduced its planned stake acquisition in APL Apoll"
+   "headline": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal. Analysts see the revised structure as cleaner for APL Apollo and its minority shareholders, while Tata Steel still faces questions over acquisition cost and near-term leverage | Tata Steel Limited: Resignation of Director/KMP/SMP. Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP"
+  },
+  {
+   "symbol": "LT",
+   "company": "LT",
+   "bias": "LONG",
+   "conviction": 1.25,
+   "tags": "order win",
+   "plan": "Buy > 15-min OR high & above VWAP; SL 30.1 pts (0.4×ATR); T1 1.5R, trail rest | PDH 4190.0 / PDL 4132.2",
+   "prev_close": 4132.4,
+   "prev_high": 4190.0,
+   "prev_low": 4132.2,
+   "atr": 75.21,
+   "avg_value_cr": 856.9,
+   "headline": "L&T bags ₹5k cr-10k cr order for Bengaluru airport's Terminal 2 expansion. Engineering giant Larsen & Toubro (L&T) on Wednesday said it has bagged a 'major' order -- valued between Rs 5,000 crore and Rs 10,000 crore -- for Phase-II of Terminal 2 at the Kempegowda Internation"
   }
  ]
 }
