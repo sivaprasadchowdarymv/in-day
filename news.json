@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T09:12:44.485818+05:30",
- "generated_ist": "Fri 04 Dec 2026, 09:12 IST",
+ "generated_at": "2026-12-04T09:38:49.696903+05:30",
+ "generated_ist": "Fri 04 Dec 2026, 09:38 IST",
  "brief": {
-  "bullish": 10,
-  "bearish": 29,
-  "news_tone": -0.49,
+  "bullish": 12,
+  "bearish": 28,
+  "news_tone": -0.4,
   "top_positive": [
    "BEML",
    "DEEDEV",
@@ -16,22 +16,23 @@
    "NAVNETEDUL",
    "BANKINDIA",
    "VIPIND",
-   "DOLLAR",
-   "UNIVCABLES"
+   "HDFCBANK",
+   "ULTRACEMCO",
+   "DOLLAR"
   ],
   "macro_themes": [
    "Fed hawkish",
-   "RBI rate hike",
    "geopolitical risk",
-   "negative open cue",
+   "RBI rate hike",
    "regulatory curb",
-   "GDP strong"
+   "GDP strong",
+   "broker upgrade"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 3.589,
+   "impact": 3.549,
    "sentiment": "🟢 Bullish",
    "stocks": "BEML",
    "sectors": "—",
@@ -45,7 +46,7 @@
   },
   {
    "#": 2,
-   "impact": 1.22,
+   "impact": 1.199,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -59,7 +60,7 @@
   },
   {
    "#": 3,
-   "impact": 1.188,
+   "impact": 1.166,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -73,7 +74,7 @@
   },
   {
    "#": 4,
-   "impact": 0.925,
+   "impact": 0.916,
    "sentiment": "🟢 Bullish",
    "stocks": "DEEDEV",
    "sectors": "—",
@@ -87,7 +88,7 @@
   },
   {
    "#": 5,
-   "impact": 0.77,
+   "impact": 0.757,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Broad market",
@@ -101,7 +102,7 @@
   },
   {
    "#": 6,
-   "impact": 0.716,
+   "impact": 0.705,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -115,7 +116,7 @@
   },
   {
    "#": 7,
-   "impact": 0.703,
+   "impact": 0.691,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -129,7 +130,7 @@
   },
   {
    "#": 8,
-   "impact": 0.666,
+   "impact": 0.654,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -143,7 +144,7 @@
   },
   {
    "#": 9,
-   "impact": 0.658,
+   "impact": 0.649,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -157,21 +158,7 @@
   },
   {
    "#": 10,
-   "impact": 0.658,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "RBI Rate Hike: How Will Equities React If MPC Surprises With A Bigger 50 Bps Hike",
-   "summary": "RBI Rate Hike: How Will Equities React If MPC Surprises With A Bigger 50 Bps Hike",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "Outlook Money (via Google News)",
-   "time": "03 Dec 18:27",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNE9YbWhZa3FjLUxiZUtwSHlzWHBYemdmdlRRT0w0Uy1EVWJ1T0NYMERGMXNsS0doOW9DZXd3NzhFeEJTc0ptVVJhYzJvci1wNHRfcS1xX0I4d0p0Nmk5VnBxTmt3S1VPMU5GUE1fd2ZVVGY2aDNGT3BwOXNzQ3JLa3FzX19lcXNqWldsVWYyaDBadjM2QXBUX2JR0gGnAUFVX3lxTE9kWnBDZ3FzSGZEOE9hdE90RTdhSXRtdU45RERaa2FSY3RYX3l1bUZ6TjN1WTlueC1PcTVSOHlNSkpTSU1WVThkM2x6TWlUZld6RHVmVU1Db2pvSGk4LXotMDBhaXRkZnExLXRGaWdudDNmQXA4Q0ZYeTVxcnVKUnhxOGRSZjRITFFKWkRpcVo5YUZEVkNYb0FuYmllODZKM2t3QVJNSzU4?oc=5"
-  },
-  {
-   "#": 11,
-   "impact": 0.642,
+   "impact": 0.636,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -184,8 +171,8 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVNPU0hWU0Z3QXllUTlYZkFYV1hQUkg5MXQ3SkpyYzlFTmhrNkNFQjZGSElGdnRVM0daUGZKX1p4VGlEeDdfV0R0M3pRTlIyR3FHYlFudHV0aE5VNXFvRHFXTGdtZUs1UXdZNWlhRS1ZQ2NrNTJYWjdxN2lldnQ1QlpfbExPc0xaUmk2R3BpbHBHM0hTQVpJSk1VemNUNG5iWndEcDRQNVNZMXFXWlp3LXQxb3had9IBuwFBVV95cUxQay1nYTRYSXZ6RV9NcDAtTERVMnZaVUhORFZiWmtQcDhIWWpGeEIyWkpPUUhGUkpkN1JZZHlFRnk2V0ZENFpmYll0MFQ1dE5iNW9UcFZGT3lOQzJxZEUybzlxelFCRXk4TWt3Nkdxb2hsdHEzR2V3WkNSeWhfeWhxVzNaVWxJaDd2QUMxbURpWlM4SUcwSWtYa2o0dEQ2T2ZKVzl5aDNoWVRBRkY5LUs1c0hmMi1SYVl2U0xN?oc=5"
   },
   {
-   "#": 12,
-   "impact": 0.59,
+   "#": 11,
+   "impact": 0.582,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -198,8 +185,8 @@
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms"
   },
   {
-   "#": 13,
-   "impact": 0.581,
+   "#": 12,
+   "impact": 0.575,
    "sentiment": "🔴 Bearish",
    "stocks": "NAVNETEDUL",
    "sectors": "—",
@@ -212,8 +199,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms"
   },
   {
-   "#": 14,
-   "impact": 0.564,
+   "#": 13,
+   "impact": 0.554,
    "sentiment": "🔴 Bearish",
    "stocks": "BANKINDIA",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -226,8 +213,8 @@
    "url": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
   },
   {
-   "#": 15,
-   "impact": 0.49,
+   "#": 14,
+   "impact": 0.485,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -240,8 +227,8 @@
    "url": "https://www.livemint.com/companies/anthropics-ai-research-rattles-encryption-debate-why-amazon-google-and-openai-are-backing-us-warning-11796299619072.html"
   },
   {
-   "#": 16,
-   "impact": 0.489,
+   "#": 15,
+   "impact": 0.484,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters)",
@@ -254,8 +241,8 @@
    "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-2-paise-to-close-at-9297-against-us-dollar/article71772713.ece"
   },
   {
-   "#": 17,
-   "impact": 0.444,
+   "#": 16,
+   "impact": 0.438,
    "sentiment": "🟡 Two-way",
    "stocks": "SHALPAINTS",
    "sectors": "—",
@@ -268,8 +255,8 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkZ6UlIxRk11WVZ2amdVTGRtYm9rak5yd1IxMndHWVNYazZGd0kxRlhBTXRCTUVQWTlLeU45b2ptN21BQkhCMEJwX0JjaHlPM3pURkxlOVMyOTA5MjJrZTlGd0RvdmRTMjRaTldiRng4OXhxeFZ3ZXphZUJLZUN5ZGJ3WmFrU1lBVTBaLVcyRUdPTjU1OEkwMjRLNjhRenZfOVIxYVNRcS10Q0hLQ0Jn?oc=5"
   },
   {
-   "#": 18,
-   "impact": 0.427,
+   "#": 17,
+   "impact": 0.423,
    "sentiment": "🟡 Two-way",
    "stocks": "PWL, TEAMLEASE",
    "sectors": "—",
@@ -282,8 +269,8 @@
    "url": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html"
   },
   {
-   "#": 19,
-   "impact": 0.415,
+   "#": 18,
+   "impact": 0.41,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -296,8 +283,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N2ppLUxPNWF2RGs5dmR5VWx1ZXVHZVp3a00wVWtaZGZNU21vQnJ1YmstOW1aNlY2cHFTTzNXTWh3OXk2QUMwLWZURTVIdUx0M0JlaG5jTWloNHV4X0tkN3ByVXFSQjBsbHdzekE1bDVxSnNrT0E?oc=5"
   },
   {
-   "#": 20,
-   "impact": 0.405,
+   "#": 19,
+   "impact": 0.399,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -310,8 +297,8 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlpiSGVISGdSQXhyZEYyTHdTbEw1MUVnazQyRFgxeU1ZTzloaFBZaGFPVDVrNlJ4X21zVzFVdHp2R2ZaWU5SN29QSThMaENTTHc0WnllREIzSzh3VUtVS0p6YWkzZTJmTzZ4S0ltckNweWg5SXNWN0RMc1RQZjlHTzI5bUY3NHFaVEtjTVQ5WWw3MFNUUFNtbnR3bkNVQQ?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.397,
+   "#": 20,
+   "impact": 0.391,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -324,22 +311,8 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb3BuckxNOWR4bmJ2V3E0RHlBc19wOGZKekJsZ1plUzNBM2xKcVl4T1RLb3dfLWpzbF80V3NWX2xDUE96Wk40RFpUYXlKdHE0OEZfTkZNSEZlOXFnVlgzWTBxWlBMN2NOWnZUQlhubTRPenhkcldSUUt6OWpOcTg5Ul9FdzVHRjVPZ1E?oc=5"
   },
   {
-   "#": 22,
-   "impact": 0.384,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BSE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
-   "summary": "NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday",
-   "why": "Bullish for BSE (shareholder payout); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "03 Dec 17:08",
-   "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.373,
+   "#": 21,
+   "impact": 0.37,
    "sentiment": "🟡 Two-way",
    "stocks": "RELIABLE",
    "sectors": "—",
@@ -352,8 +325,8 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5iVXlvSmtmWkY4czNGQ0dTbTZlWjdTOEQyOHlNbWc0N1p4SUJHMjFDZDNVUlNsb1ZyalpFU0YwWkowdFo5Q25QdXg3S0pvMXpHSkFoWkRYcWJTRWhNOHE5dUYzRF9XVnZFOFl5NlVQb2o1QzM2d19GSGJJVk51M3dNTWFwaFF0X2VJQU9oQ29TMFF2SWtwY29QS2hBLVEtUjhzd1pIS3VjOTRlcEg1VGxHRFFsTGJsVFlFN2F2bDY?oc=5"
   },
   {
-   "#": 24,
-   "impact": 0.37,
+   "#": 22,
+   "impact": 0.366,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -366,8 +339,22 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcno3eWJLOG1Vakdra2Y2NnBxNUwxQ1dzTnpKMnlqMmtfdV9Rai11UmlpRm1uV00wblZyNW1rTW9sQ3dPSmU2dnlxYkNLZ2ZLOXd0TFFTQk5vSmlvTGxQQ19XVVVZRXk3N3F1OVJ4NzJvSWNRanFabXdkQXJPb3dWTEV2R3lSVlExRXpzU05tTzdieVJ2MEdtM1JPUHRPRGtX?oc=5"
   },
   {
-   "#": 25,
-   "impact": 0.354,
+   "#": 23,
+   "impact": 0.351,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Broad market",
+   "type": "macro",
+   "headline": "Stock Market Today: Gift Nifty Signals Positive Start",
+   "summary": "Stock Market Today: Gift Nifty Signals Positive Start",
+   "why": "Bullish for Broad market (positive open cue).",
+   "sources": "HDFC Sky (via Google News)",
+   "time": "04 Dec 09:04",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWtNTkJ5RGd1SXRxemx1RkxhZTliUEhqZkJlLXA0WVBLck0weDlkV0VXN1Vfc0l4dkd4V0pKaHkzOHZsS2ZHTVpTWTN6Sk9PUjBZRzVxU2tIS2VYbFhsTGI4bXNibTQ3cEt2SkFaYzUxTHhsejdLNWotTnY0QVhXX2JvNXY4am1tcEhRZmhoS2RXY2pFbVVZYWVOTUc1dXVOVUNfQ05GanJMNzA0QWRReU9IZzhXU2N6MHBHOG5iUQ?oc=5"
+  },
+  {
+   "#": 24,
+   "impact": 0.349,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -378,6 +365,20 @@
    "sources": "Yahoo Finance (via Google News)",
    "time": "03 Dec 23:37",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5"
+  },
+  {
+   "#": 25,
+   "impact": 0.344,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Markets See Another Fed Hike - The Debate Is Whether It's Needed",
+   "summary": "Markets See Another Fed Hike - The Debate Is Whether It's Needed",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "Seeking Alpha (via Google News)",
+   "time": "03 Dec 23:05",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVYyZjZYcTdXVDVYZHRfcWxoTEh2VExna0l5cENxSXRfNWxoUWlpTHBFNXZNY1FmUk9vZVZWdkwxcU93dE4tT0t4MHVDb3BUcm92YmEwREJrUTFFYXJQYmNnWE03anpmZExhTmJHNFllbTJSYUUwemEyLVF4NFBtU1RtMHdCSzNOM2x3ak5Gc3F6YU8zWW1pUUZjVXRpdzQ?oc=5"
   }
  ],
  "sources": [
@@ -444,7 +445,7 @@
   {
    "source": "Google News · Indian stocks",
    "status": "ok",
-   "items": 69
+   "items": 100
   },
   {
    "source": "Google News · Results/orders",
@@ -454,7 +455,7 @@
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 62
+   "items": 61
   },
   {
    "source": "NSE filings",
