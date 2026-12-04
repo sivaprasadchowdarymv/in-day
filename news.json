@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T09:11:57.131128+05:30",
- "generated_ist": "Fri 04 Dec 2026, 09:11 IST",
+ "generated_at": "2026-12-04T09:12:44.485818+05:30",
+ "generated_ist": "Fri 04 Dec 2026, 09:12 IST",
  "brief": {
   "bullish": 10,
-  "bearish": 30,
-  "news_tone": -0.5,
+  "bearish": 29,
+  "news_tone": -0.49,
   "top_positive": [
    "BEML",
    "DEEDEV",
@@ -17,8 +17,7 @@
    "BANKINDIA",
    "VIPIND",
    "DOLLAR",
-   "UNIVCABLES",
-   "IDFCFIRSTB"
+   "UNIVCABLES"
   ],
   "macro_themes": [
    "Fed hawkish",
@@ -32,15 +31,15 @@
  "news": [
   {
    "#": 1,
-   "impact": 3.023,
+   "impact": 3.589,
    "sentiment": "🟢 Bullish",
    "stocks": "BEML",
    "sectors": "—",
    "type": "news",
    "headline": "BEML bags ₹767 crore order for indigenous mine burier; stock up 75% from March lows — can the rally sustain?",
    "summary": "BEML secured a ₹767.54 crore Ministry of Defence order to produce India’s first indigenous Self-Propelled Mine Burier, designed by DRDO.",
-   "why": "Bullish for BEML (order win); reported by 3 sources.",
-   "sources": "Mint Markets, CNBC TV18 (via Google News), Livemint (via Google News)",
+   "why": "Bullish for BEML (order win); reported by 4 sources.",
+   "sources": "Mint Markets, HDFC Sky (via Google News), CNBC TV18 (via Google News), Livemint (via Google News)",
    "time": "03 Dec 19:45",
    "url": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html"
   },
@@ -88,7 +87,7 @@
   },
   {
    "#": 5,
-   "impact": 0.771,
+   "impact": 0.77,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Broad market",
@@ -172,7 +171,7 @@
   },
   {
    "#": 11,
-   "impact": 0.643,
+   "impact": 0.642,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -256,6 +255,20 @@
   },
   {
    "#": 17,
+   "impact": 0.444,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SHALPAINTS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Gamco acquires 33% stake in Shalimar Gamco Glasses for ₹33,000",
+   "summary": "Gamco acquires 33% stake in Shalimar Gamco Glasses for ₹33,000",
+   "why": "Two-way for SHALPAINTS (M&A).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "03 Dec 23:13",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkZ6UlIxRk11WVZ2amdVTGRtYm9rak5yd1IxMndHWVNYazZGd0kxRlhBTXRCTUVQWTlLeU45b2ptN21BQkhCMEJwX0JjaHlPM3pURkxlOVMyOTA5MjJrZTlGd0RvdmRTMjRaTldiRng4OXhxeFZ3ZXphZUJLZUN5ZGJ3WmFrU1lBVTBaLVcyRUdPTjU1OEkwMjRLNjhRenZfOVIxYVNRcS10Q0hLQ0Jn?oc=5"
+  },
+  {
+   "#": 18,
    "impact": 0.427,
    "sentiment": "🟡 Two-way",
    "stocks": "PWL, TEAMLEASE",
@@ -269,7 +282,7 @@
    "url": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html"
   },
   {
-   "#": 18,
+   "#": 19,
    "impact": 0.415,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
@@ -283,7 +296,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N2ppLUxPNWF2RGs5dmR5VWx1ZXVHZVp3a00wVWtaZGZNU21vQnJ1YmstOW1aNlY2cHFTTzNXTWh3OXk2QUMwLWZURTVIdUx0M0JlaG5jTWloNHV4X0tkN3ByVXFSQjBsbHdzekE1bDVxSnNrT0E?oc=5"
   },
   {
-   "#": 19,
+   "#": 20,
    "impact": 0.405,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
@@ -297,7 +310,7 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlpiSGVISGdSQXhyZEYyTHdTbEw1MUVnazQyRFgxeU1ZTzloaFBZaGFPVDVrNlJ4X21zVzFVdHp2R2ZaWU5SN29QSThMaENTTHc0WnllREIzSzh3VUtVS0p6YWkzZTJmTzZ4S0ltckNweWg5SXNWN0RMc1RQZjlHTzI5bUY3NHFaVEtjTVQ5WWw3MFNUUFNtbnR3bkNVQQ?oc=5"
   },
   {
-   "#": 20,
+   "#": 21,
    "impact": 0.397,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
@@ -311,7 +324,35 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb3BuckxNOWR4bmJ2V3E0RHlBc19wOGZKekJsZ1plUzNBM2xKcVl4T1RLb3dfLWpzbF80V3NWX2xDUE96Wk40RFpUYXlKdHE0OEZfTkZNSEZlOXFnVlgzWTBxWlBMN2NOWnZUQlhubTRPenhkcldSUUt6OWpOcTg5Ul9FdzVHRjVPZ1E?oc=5"
   },
   {
-   "#": 21,
+   "#": 22,
+   "impact": 0.384,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE",
+   "sectors": "—",
+   "type": "news",
+   "headline": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
+   "summary": "NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday",
+   "why": "Bullish for BSE (shareholder payout); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "03 Dec 17:08",
+   "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html"
+  },
+  {
+   "#": 23,
+   "impact": 0.373,
+   "sentiment": "🟡 Two-way",
+   "stocks": "RELIABLE",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Reliable Ventures promoter files SEBI Reg 10(7) for 19.58% stake acquisition",
+   "summary": "Reliable Ventures promoter files SEBI Reg 10(7) for 19.58% stake acquisition",
+   "why": "Two-way for RELIABLE (M&A).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "03 Dec 16:36",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5iVXlvSmtmWkY4czNGQ0dTbTZlWjdTOEQyOHlNbWc0N1p4SUJHMjFDZDNVUlNsb1ZyalpFU0YwWkowdFo5Q25QdXg3S0pvMXpHSkFoWkRYcWJTRWhNOHE5dUYzRF9XVnZFOFl5NlVQb2o1QzM2d19GSGJJVk51M3dNTWFwaFF0X2VJQU9oQ29TMFF2SWtwY29QS2hBLVEtUjhzd1pIS3VjOTRlcEg1VGxHRFFsTGJsVFlFN2F2bDY?oc=5"
+  },
+  {
+   "#": 24,
    "impact": 0.37,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
@@ -325,7 +366,7 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcno3eWJLOG1Vakdra2Y2NnBxNUwxQ1dzTnpKMnlqMmtfdV9Rai11UmlpRm1uV00wblZyNW1rTW9sQ3dPSmU2dnlxYkNLZ2ZLOXd0TFFTQk5vSmlvTGxQQ19XVVVZRXk3N3F1OVJ4NzJvSWNRanFabXdkQXJPb3dWTEV2R3lSVlExRXpzU05tTzdieVJ2MEdtM1JPUHRPRGtX?oc=5"
   },
   {
-   "#": 22,
+   "#": 25,
    "impact": 0.354,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
@@ -337,48 +378,6 @@
    "sources": "Yahoo Finance (via Google News)",
    "time": "03 Dec 23:37",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5"
-  },
-  {
-   "#": 23,
-   "impact": 0.348,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Markets See Another Fed Hike - The Debate Is Whether It's Needed",
-   "summary": "Markets See Another Fed Hike - The Debate Is Whether It's Needed",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "Seeking Alpha (via Google News)",
-   "time": "03 Dec 23:05",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVYyZjZYcTdXVDVYZHRfcWxoTEh2VExna0l5cENxSXRfNWxoUWlpTHBFNXZNY1FmUk9vZVZWdkwxcU93dE4tT0t4MHVDb3BUcm92YmEwREJrUTFFYXJQYmNnWE03anpmZExhTmJHNFllbTJSYUUwemEyLVF4NFBtU1RtMHdCSzNOM2x3ak5Gc3F6YU8zWW1pUUZjVXRpdzQ?oc=5"
-  },
-  {
-   "#": 24,
-   "impact": 0.344,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market",
-   "type": "macro",
-   "headline": "Stock Market LIVE: GIFT Nifty signals negative open ahead of RBI MPC rate decision; Asia mkts rise",
-   "summary": "Stock Market LIVE: GIFT Nifty signals negative open ahead of RBI MPC rate decision; Asia mkts rise",
-   "why": "Bearish for Broad market (negative open cue).",
-   "sources": "Business Standard (via Google News)",
-   "time": "04 Dec 08:07",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNandKeUo2UkRkQ0VuS1ZJYmtuaTU5am5tRVYtNl82bnlmdXdjWUFFdU1uaDZzbkoyeHdlSkdHSnREeEhjM1lNQUtLY2dvR19VcmNnWGlzRGZDenBxQzdfX3U3SUpBaGFKUnVzQ1hyYVNZa1hHTno0Y1N0ZXhjMk5GTS1GdzFUdFZnMEYwcENkY1V3dGFnNVhPNUlxaVRsSXk2cW9SenlkSnhkWkJaRWIxbE5NTkZvRnRONXZQNHVZbmZTZmZMeTRfOEpvWW5OWjc2RUlQYTA5R3p3c2x3a0wyWkx0Y2EyaVZmLUVBQlQ2ZDBuMnN0c1BEVWJqN3ZSVzJ0b0trUzA1UGxzT2Fa0gGSAkFVX3lxTE1JbDFpaDk4YXdxd0l2RFBFSV85RlBiSnFoeDZudFA3TEVqUmxnN2lMYUxtNVQ4Tm8ydHRvYmJrNjAtWTVldl9Ra0NDYnFLazZkQzU3UDZOTU8yQ2dqaThsR1R1em5VcjYwR2NRbXBrUXljaFdhb0ZXQ2xjQ3BjRzNuRFFEVGU3WnVNWGJKUjZ0ajNUNUNrenFJbERndm9oYkRMQWJZUVNUQlRibmxXbzZUQk1FeWxhSkhTSzViWDdlQ095QTdYUkhlY3BBSWlIS3p1MVBGNEYyUmxZSHQ3XzhRLTJPZE5JVE9pYktEaXNjU2xjLWR6UHE0emF1VzFGN2tPZ0VUQ1ZEaWJ1UzRUcDRqR3c?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.334,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market",
-   "type": "macro",
-   "headline": "GIFT NIFTY futures signal gap-down open for Indian stocks ahead of RBI MPC outcome; key things to track today",
-   "summary": "GIFT NIFTY futures signal gap-down open for Indian stocks ahead of RBI MPC outcome; key things to track today",
-   "why": "Bearish for Broad market (negative open cue).",
-   "sources": "Upstox (via Google News)",
-   "time": "04 Dec 07:22",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX1NHMEJ5RzZjRmxpaE5kYm9TUklvb3l5T2s2dnhJcmREbjJtbmh2N3pIeDU4MjVmN0FaQWw0bjg0dlVNMlNDUGRfSDllN2FrbDEzNXhMTU1IT2RpOW5QTlFqRHZRbDlPcWNXUWNvam1UeHhMRGROanMxd3VaSVNscmhUV0d1X2Y2bG1NV2J0Y3l1aV9EZHlSQUdwaXc4b0taWk13MVRnaEpQMWRhR3o5b3o2UEJvaDJ4MENQNFFKdDkyZVRTa2drVmRKOV80SWxpMWJERVNKdjd2OGZLR2hfbDdDZ2xLNzY0QXpQMzRSeEpIeDZOdVdXOW5Gdw?oc=5"
   }
  ],
  "sources": [
@@ -445,17 +444,17 @@
   {
    "source": "Google News · Indian stocks",
    "status": "ok",
-   "items": 100
+   "items": 69
   },
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 26
+   "items": 55
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 61
+   "items": 62
   },
   {
    "source": "NSE filings",

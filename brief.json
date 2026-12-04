@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T09:11:57.131128+05:30",
- "generated_ist": "Fri 04 Dec 2026, 09:11 IST",
+ "generated_at": "2026-12-04T09:12:44.485818+05:30",
+ "generated_ist": "Fri 04 Dec 2026, 09:12 IST",
  "date": "2026-12-04",
  "market": {
   "tone": 0.07,
@@ -81,18 +81,18 @@
    "headline": "Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over ₹134 crore. The acquisitions are part of Physicswallah’s broader strategy to expand its presence in the higher education and online skilling segments"
   },
   {
-   "symbol": "BSE",
-   "company": "BSE",
-   "bias": "LONG",
-   "conviction": 0.49,
-   "tags": "shareholder payout",
-   "plan": "Buy > 15-min OR high & above VWAP; SL 51.5 pts (0.4×ATR); T1 1.5R, trail rest | PDH 4086.7 / PDL 3982.6",
-   "prev_close": 4078.6,
-   "prev_high": 4086.7,
-   "prev_low": 3982.6,
-   "atr": 128.66,
-   "avg_value_cr": 1583.9,
-   "headline": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing. NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday | FOODLINK F&B HOLDINGS (INDIA) LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes. "
+   "symbol": "SHALPAINTS",
+   "company": "SHALPAINTS",
+   "bias": "TWO-WAY",
+   "conviction": 1.06,
+   "tags": "M&A",
+   "plan": "Trade only a clean OR break (either side) with volume; SL 3.3 pts (0.4×ATR) | PDH 124.4 / PDL 115.0",
+   "prev_close": 115.98,
+   "prev_high": 124.4,
+   "prev_low": 115.0,
+   "atr": 8.18,
+   "avg_value_cr": 42.4,
+   "headline": "Gamco acquires 33% stake in Shalimar Gamco Glasses for ₹33,000. "
   }
  ]
 }
