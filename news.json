@@ -1,39 +1,95 @@
 {
- "generated_at": "2026-12-04T19:07:46.936749+05:30",
- "generated_ist": "Fri 04 Dec 2026, 19:07 IST",
+ "generated_at": "2026-12-05T03:10:08.266128+05:30",
+ "generated_ist": "Sat 05 Dec 2026, 03:10 IST",
  "brief": {
   "bullish": 9,
-  "bearish": 47,
-  "news_tone": -0.68,
+  "bearish": 46,
+  "news_tone": -0.67,
   "top_positive": [
-   "GKENERGY",
+   "BASF",
+   "HCC",
    "DIVISLAB",
    "BSE",
-   "GEOJITFSL",
-   "RENUKA",
-   "KSHINTL"
+   "VEDL",
+   "COALINDIA"
   ],
   "top_negative": [
+   "IDBI",
+   "STEELXIND",
    "CUB",
    "KOTAKBANK",
    "HCLTECH",
-   "CUMMINSIND",
-   "POLICYBZR",
-   "PENINLAND"
+   "CUMMINSIND"
   ],
   "macro_themes": [
    "RBI rate hike",
-   "geopolitical risk",
    "Fed hawkish",
-   "GDP strong",
+   "geopolitical risk",
    "positive open cue",
+   "GDP strong",
    "momentum low"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.306,
+   "impact": 1.223,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BASF",
+   "sectors": "—",
+   "type": "news",
+   "headline": "BASF India receives certified NCLT order for agri business demerger",
+   "summary": "BASF India receives certified NCLT order for agri business demerger",
+   "why": "Bullish for BASF (order win).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "04 Dec 20:10",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVdNVVh5aVYzV0Z6emJFNlNob0lfY2FNX1VZSFc1WEp5TEs4eERQVnRKdlZ5Y24xbExRRGJYcUV2QklRX210eVRZcmxfQ0NxVWRRVVJNNFpJeVE0cXpFV2lmQnNkUnE0NVVGampGSUZPcl91dXktdHZRUEJ6QzZvT1k0UUJQXzk2eGhKUVhtM2V4QlhuZ3Y5cmRKTnpBMFBCeFZNekRBd2k?oc=5"
+  },
+  {
+   "#": 2,
+   "impact": 1.189,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike",
+   "summary": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike); reported by 2 sources.",
+   "sources": "Press Trust of India (via Google News), MillenniumPost (via Google News)",
+   "time": "04 Dec 23:02",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYm9BcUI4WXpYWDQ5X0tSMEhBZzRZclRpZGFva1MxMWFvQVhSSkxkOVpOZUFLOXNHUTlnc1lzUGhSa2VlRTNLUzN4dlp6cW5SYkZnMi1welBOa1JnblBLbFlISXRDU2JYWUJyMVlxZTZQeUpQVUJSMDViVERDYm00RlNHbUVNLTNMelNmZ3MxWVlEa0ZoR1I5X0w5aE9PSXF0ZUtsYV9ObWo1TTlwMUNkRVRoelNpelBMc0tkWkMxUWlEQ0o1YjJaUktCUmtlV0NXSHc1eWprODdIc2s?oc=5"
+  },
+  {
+   "#": 3,
+   "impact": 1.073,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains",
+   "summary": "The Nifty50 rose 0.2% to close at 25,698.90, while the 30-share Sensex gained 0.5% to 83,796.94, led by banking stocks.",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "Mint Markets",
+   "time": "04 Dec 21:17",
+   "url": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+  },
+  {
+   "#": 4,
+   "impact": 1.057,
+   "sentiment": "🟢 Bullish",
+   "stocks": "HCC",
+   "sectors": "—",
+   "type": "news",
+   "headline": "HCC secures Rs. 204 crore repeat order from Hindalco",
+   "summary": "HCC secures Rs. 204 crore repeat order from Hindalco",
+   "why": "Bullish for HCC (order win).",
+   "sources": "EquityBulls (via Google News)",
+   "time": "04 Dec 15:28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0p1RmxwQmFVdmFnX0RjcUlHN0g5VXB3SlpXQUM5ZG93bUtMVlJRaWQ2RjJnQkpINk1UYzlHcEFqYzFBc2VPcjRzdHBJaXhiUEltaElrcjNtcUNFcnFTcTRTdHdjTTVrcWZfVkY1b2d1T2N2SXJhMkJRWktvVXp0VEQ2cXpJMEtmYlVlNzdNSQ?oc=5"
+  },
+  {
+   "#": 5,
+   "impact": 1.042,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -46,78 +102,50 @@
    "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
   },
   {
-   "#": 2,
-   "impact": 1.269,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "RBI MPC 50 bps repo rate hike decision impact on Sensex, Nifty: How Stock Market fared as Guv Sanjay Malhotra announced",
-   "summary": "Stock market today: The Sensex jumped rebounded over 900 points, recovering from the day's low, while the Nifty 50 climbed above the 25,700 mark.",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "04 Dec 10:28",
-   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-50-bps-repo-rate-hike-decision-impact-on-sensex-nifty-how-stock-market-fared-as-guv-sanjay-malhotra-announced-11796359146413.html"
-  },
-  {
-   "#": 3,
-   "impact": 1.15,
-   "sentiment": "🟢 Bullish",
-   "stocks": "GKENERGY",
-   "sectors": "—",
-   "type": "news",
-   "headline": "GK Energy Secures ₹117.96 Crore Solar Water Pump Order in Maharashtra; Shares Rise 2.11%",
-   "summary": "GK Energy Secures ₹117.96 Crore Solar Water Pump Order in Maharashtra; Shares Rise 2.11%",
-   "why": "Bullish for GKENERGY (order win).",
-   "sources": "HDFC Sky (via Google News)",
-   "time": "04 Dec 10:15",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BOFh4YXRkWjI1Q0JxcGJUaUdyUDVXQ2ZXRFl6QlBQQzRjTEI5NUdxZ1dMUWF1Nmk4d2ZfTF9TVTZURGtUM2RGbnpMUUxOQ2FwTmlDOC1FT3hsQlc3ZWdvWE5FalAtcHBJZ0Jac0g0ZzVNU0p0Wl8zYw?oc=5"
-  },
-  {
-   "#": 4,
-   "impact": 1.139,
-   "sentiment": "🟡 Two-way",
-   "stocks": "SRIT",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "SRIT India Limited: General Updates",
-   "summary": "SRIT India Limited has informed the Exchange about acquisition of 6% shareholding in a Private Limited Company, being the Subsidiary of the Company.",
-   "why": "Two-way for SRIT (M&A); reported by 2 sources.",
-   "sources": "NSE filing, scanx.trade (via Google News)",
-   "time": "04 Dec 19:01",
-   "url": "https://nsearchives.nseindia.in/corporate/SRIT_04122026190005_RICT_Share_Transfer_Intimation_signed.pdf"
-  },
-  {
-   "#": 5,
-   "impact": 1.075,
-   "sentiment": "🔴 Bearish",
-   "stocks": "CUB",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "news",
-   "headline": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-   "summary": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose.",
-   "why": "Bearish for CUB (momentum low, RBI rate hike); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "04 Dec 15:43",
-   "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html"
-  },
-  {
    "#": 6,
-   "impact": 1.011,
+   "impact": 0.949,
    "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty, Broad market",
-   "type": "macro",
-   "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-   "summary": "The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates.",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty, Broad market (RBI rate hike, GDP strong, expansion); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "04 Dec 17:22",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
+   "stocks": "IDBI, STEELXIND",
+   "sectors": "—",
+   "type": "news",
+   "headline": "IDBI Trusteeship sells 3.38% stake in Steel Exchange after default",
+   "summary": "IDBI Trusteeship sells 3.38% stake in Steel Exchange after default",
+   "why": "Bearish for IDBI, STEELXIND (red flag).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "04 Dec 11:18",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWXplakx0VzlESXNIbUFGRVI0YWVpaHEzZ3BSUHQwbWROa1VaSHJ1eEdGajJwdUY5ak9FY0ZPYjVpQy1XMFl4SFJLSWpxU2VVV0JBMENaVWN0WlFYdkgyTXFGcTh4M3p3MVdwYkR3Rzhya0JWcTNRWXUyQ1I1YmVMQ2tYY2NjMXNERzcyZm8ydHh3Q3ZGZUZ1Q0VabVlwZjdmZEh3cGFhNTduMC1CTEVqVkxGdw?oc=5"
   },
   {
    "#": 7,
-   "impact": 1.004,
+   "impact": 0.937,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
+   "summary": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike); reported by 2 sources.",
+   "sources": "TradingView (via Google News), Moneycontrol.com (via Google News)",
+   "time": "04 Dec 15:52",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWUNrNDhNOVJuTFB3UFJXV21faThaZGp1czRrQTNvYnZKNXBJSlNyQWFpcFdBS3pHZ2Q2MmplVXJxTTM3eHhmLWJPVUVQRkFzWkc0eDllRWlzZm05Q3NyY3VGSDVORk9ZV3FHYXIybXhxNWRueU9TYWZNYWRiYllEZnUwbnJjWnZ6djFfYTZ3djJoS2ZHQkJFdndZMzlqcU1XU0FJZnlUVmE3Y2F5Vmc0eG9CYzhOai1CYUFacGZMWVlwLUdtaVZodFdsUTAxRVlHQXF2QmQ5Yl9QOUxKZTBRbUx5WEdQWDlUTl82dzRB?oc=5"
+  },
+  {
+   "#": 8,
+   "impact": 0.853,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Sensex Rebounds 430 Points as RBI Rate Hike Lifts Indian Markets",
+   "summary": "Sensex Rebounds 430 Points as RBI Rate Hike Lifts Indian Markets",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "INDIA New England News (via Google News)",
+   "time": "04 Dec 21:07",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEluTXBVZUxuT0doNXFiaF8tRm5MbW05UEVESmlqaDVINlIxRG5vRVF3R2xzNm1ObXpFZGZtMWNEWExSMHNwS1pqNklNWnhhU3Zub2owNFh5THZsZnIwTkdCNDdFSjhyN3dKUFZRQVVXaVd4Z3F2U3BWQ1RJTS1rVWUwNXM0cWtkcXZrbzA0Q1FMdC1ZYzc0bg?oc=5"
+  },
+  {
+   "#": 9,
+   "impact": 0.801,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -130,8 +158,36 @@
    "url": "https://www.livemint.com/market/bonds/indian-bonds-drop-as-rbi-surprises-with-50-bps-rate-hike-11796362641909.html"
   },
   {
-   "#": 8,
-   "impact": 0.985,
+   "#": 10,
+   "impact": 0.797,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher",
+   "summary": "Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "TradingView (via Google News)",
+   "time": "04 Dec 19:07",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVJNTnJXZW91WUJwY0llM24yNUs0dFU3MFpIM3JzclBuN2NqRjBhRkNLVVV6Y1B5YlI2b21hNlR5Z1BiOXd1dWZKNnRFXzVfLWVaMDdWODd2YU5SXzMyYy1EbzFMOTN4UFZVbldKVV9NMlFKSVNMckdCMG0tSXRPeXRCd2VFOXRSNHpyRnJkLWhhVFg2WGhFYlVVcHBHSFRZZlBfOHdTMmJpeDVkcDJ6SFZyTGtRUkg2aXZIZVc1aEJiOXNLNXZtYkp2SmVKQQ?oc=5"
+  },
+  {
+   "#": 11,
+   "impact": 0.786,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "RBI MPC 50 bps repo rate hike decision impact on Sensex, Nifty: How Stock Market fared as Guv Sanjay Malhotra announced",
+   "summary": "Stock market today: The Sensex jumped rebounded over 900 points, recovering from the day's low, while the Nifty 50 climbed above the 25,700 mark.",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "Mint Markets",
+   "time": "04 Dec 10:28",
+   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-50-bps-repo-rate-hike-decision-impact-on-sensex-nifty-how-stock-market-fared-as-guv-sanjay-malhotra-announced-11796359146413.html"
+  },
+  {
+   "#": 12,
+   "impact": 0.767,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -144,36 +200,22 @@
    "url": "https://www.thehindubusinessline.com/markets/banks-lift-markets-after-rbis-surprise-50-bps-rate-hike/article71776317.ece"
   },
   {
-   "#": 9,
-   "impact": 0.982,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Why Sensex, Nifty shrugged off the MPC rate hike to snap a three-day slide",
-   "summary": "Why Sensex, Nifty shrugged off the MPC rate hike to snap a three-day slide",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "The Week (via Google News)",
-   "time": "04 Dec 16:50",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3NDZ0Y1cHZJWjVIREN2SUJiTWtOai04YlVqNjdEbHFsN2pLQ0I1WTY2UUxMRENfLVE2UGxVamVETFRXb2l4V01IaHRwU01kcTMzbWxUSGk5Nm8yWm9IRnBMLUt3cmJjdDJpWWtZYWxuOFhWTEJwOWVna2YwTEJHWTRNakhZbC15YWFhYUI2XzhaT0MyZjFRT0JGTWhhclZITDdlRWYxQ01nbnd1Y0JGVlZVdkdVM0tWU0M3NmhOTTJoOGN20gHKAUFVX3lxTFBIM1ZsU1NOSVhveWk2SU93WmtDalRodzZJcjdUV3dza2J1WWhKakh5WTNBRENLc0twVG9uWnF2eUNlT01Oalc0eU1QLTRHT0RlYkNRV0Q5eW0tOHNNQ2NNdjZ0Z3BVUzh1VjRLWUR0TjVJS01MZ0wwdTE0eC15WFBUNVRkSUVpSFI4VzNvSmUtSDBtQzQxWHQ4eXBWX2VMekQyeDR1VjB1aFd2UXpjcUpSUGVJaUJUWjhTc1BfVXpwY181VW5vb2ZoTVE?oc=5"
-  },
-  {
-   "#": 10,
-   "impact": 0.981,
+   "#": 13,
+   "impact": 0.76,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty, Broad market",
    "type": "macro",
-   "headline": "Banks shrug off RBI’s 50 bps hike, lead market recovery",
-   "summary": "Nifty PSU Bank rose 1.94 per cent, Nifty Private Bank gained 1.44 per cent, and Nifty Bank advanced 1.33 per cent",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty, Broad market (RBI rate hike, positive open cue).",
-   "sources": "BusinessLine Markets",
-   "time": "04 Dec 18:23",
-   "url": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"
+   "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+   "summary": "The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates.",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty, Broad market (RBI rate hike, GDP strong, expansion); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "04 Dec 17:22",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
   },
   {
-   "#": 11,
-   "impact": 0.967,
+   "#": 14,
+   "impact": 0.757,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -186,22 +228,36 @@
    "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms"
   },
   {
-   "#": 12,
-   "impact": 0.964,
+   "#": 15,
+   "impact": 0.742,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
    "type": "macro",
-   "headline": "RBI MPC meeting rate hike decision today: Bad news for loan borrowers; 50 bps announced by Guv Sanjay Malhotra in speech",
-   "summary": "The RBI raised its benchmark repo rate by 50 basis points to 6%, marking its second consecutive hike.",
+   "headline": "Why Sensex, Nifty shrugged off the MPC rate hike to snap a three-day slide",
+   "summary": "Why Sensex, Nifty shrugged off the MPC rate hike to snap a three-day slide",
    "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "Mint Markets",
-   "time": "04 Dec 10:04",
-   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html"
+   "sources": "The Week (via Google News)",
+   "time": "04 Dec 16:50",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3NDZ0Y1cHZJWjVIREN2SUJiTWtOai04YlVqNjdEbHFsN2pLQ0I1WTY2UUxMRENfLVE2UGxVamVETFRXb2l4V01IaHRwU01kcTMzbWxUSGk5Nm8yWm9IRnBMLUt3cmJjdDJpWWtZYWxuOFhWTEJwOWVna2YwTEJHWTRNakhZbC15YWFhYUI2XzhaT0MyZjFRT0JGTWhhclZITDdlRWYxQ01nbnd1Y0JGVlZVdkdVM0tWU0M3NmhOTTJoOGN20gHKAUFVX3lxTFBIM1ZsU1NOSVhveWk2SU93WmtDalRodzZJcjdUV3dza2J1WWhKakh5WTNBRENLc0twVG9uWnF2eUNlT01Oalc0eU1QLTRHT0RlYkNRV0Q5eW0tOHNNQ2NNdjZ0Z3BVUzh1VjRLWUR0TjVJS01MZ0wwdTE0eC15WFBUNVRkSUVpSFI4VzNvSmUtSDBtQzQxWHQ4eXBWX2VMekQyeDR1VjB1aFd2UXpjcUpSUGVJaUJUWjhTc1BfVXpwY181VW5vb2ZoTVE?oc=5"
   },
   {
-   "#": 13,
-   "impact": 0.959,
+   "#": 16,
+   "impact": 0.729,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty, Broad market",
+   "type": "macro",
+   "headline": "Banks shrug off RBI’s 50 bps hike, lead market recovery",
+   "summary": "Nifty PSU Bank rose 1.94 per cent, Nifty Private Bank gained 1.44 per cent, and Nifty Bank advanced 1.33 per cent",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty, Broad market (RBI rate hike, positive open cue).",
+   "sources": "BusinessLine Markets",
+   "time": "04 Dec 18:23",
+   "url": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"
+  },
+  {
+   "#": 17,
+   "impact": 0.729,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -214,64 +270,22 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5"
   },
   {
-   "#": 14,
-   "impact": 0.956,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Sensex Rebounds 430 Points After RBI Rate Hike, Nifty Closes Near 25,700",
-   "summary": "Sensex Rebounds 430 Points After RBI Rate Hike, Nifty Closes Near 25,700",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "Free Press Journal (via Google News)",
-   "time": "04 Dec 16:08",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGU3d3RSM0JSOFdqRjNBSmpnQVBrVmpKcU9rd0tQNFQ4bUVmTkxlam9NQktKWlV0bVIzbXd0OTlnWjBmWkI0UkVzamlUX09YWm0wSGxsdG12REFfWTBTT0MtbEYxeldIWk1EV0VMcWJ6ODd1bURrYV9sLUpTVEJ6aEJCamliU3BjOEJ4TXRYamFUWUUxYWUzLWpNeWhZTXNTa0EyLWtoUi03YXZGS3VJLdIBtgFBVV95cUxPNERRUVFJVmE3ZVd4ZjJBazVONGJXRHV2TkdxdWNhYlplX294N1NPVVl3SEVJLXNCbWdEbXRaYjllbGJRaGRqQmNCUVlMOW9OQi1tVDEzb3VvMEpVcFYyb2hSWHJFUlBacHkwWURNRXlsSWE3Zm55UXRoNGIxODBnVC03c0Juc212aEM5VDhmSHVCRTRlZlktQkNYOWZVOGcxeUNuakRRYWhXdE5fekR4M1FyNWdKdw?oc=5"
-  },
-  {
-   "#": 15,
-   "impact": 0.945,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
-   "summary": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "Moneycontrol.com (via Google News)",
-   "time": "04 Dec 15:52",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5"
-  },
-  {
-   "#": 16,
-   "impact": 0.938,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BSE, DIVISLAB",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month",
-   "summary": "Four BSE 100 stocks, including Divi's Laboratories, Apollo Hospitals and Kotak Mahindra Bank, hit fresh 52-week highs, with monthly gains of up to 27%.",
-   "why": "Bullish for BSE, DIVISLAB (momentum high); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "04 Dec 18:13",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-27-in-a-month/slideshow/136454538.cms"
-  },
-  {
-   "#": 17,
-   "impact": 0.898,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
-   "summary": "Gold’s sharp decline from its January peak is pushing some gold loans above permitted loan-to-value limits, even when borrowers have not missed payments.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk, momentum low).",
-   "sources": "Mint Markets",
-   "time": "04 Dec 13:23",
-   "url": "https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html"
-  },
-  {
    "#": 18,
-   "impact": 0.875,
+   "impact": 0.727,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike",
+   "summary": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike",
+   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
+   "sources": "Kotak Neo (via Google News)",
+   "time": "04 Dec 16:09",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUlmLXl5dl9lcG9POURmeXdWWHhDczFSNHE1WVlVU2hTazhMY3VYNFYzdDI5eWNweGN4ZjhxNWI1ZHh6b19kQ1hwd0dEM1lHNFlVWk91cUVKWFVNLVRySUtzV3dBUG5rNWRkM3FwUjVTRHptSG12WS0tOVd1WE1hTzZBS2JpcnpEenlJNEVzcmdzOE5yRjd4LTFxME9qYU96YkMtY2hLNnpuSjN4bWZrT1BGaWdqZkh2bEp6cjRDdHk2TEROVjhTbVl3SQ?oc=5"
+  },
+  {
+   "#": 19,
+   "impact": 0.705,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -284,8 +298,50 @@
    "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms"
   },
   {
-   "#": 19,
-   "impact": 0.836,
+   "#": 20,
+   "impact": 0.702,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
+   "summary": "Gold’s sharp decline from its January peak is pushing some gold loans above permitted loan-to-value limits, even when borrowers have not missed payments.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk, momentum low).",
+   "sources": "Mint Markets",
+   "time": "04 Dec 13:23",
+   "url": "https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html"
+  },
+  {
+   "#": 21,
+   "impact": 0.699,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE, DIVISLAB",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month",
+   "summary": "Four BSE 100 stocks, including Divi's Laboratories, Apollo Hospitals and Kotak Mahindra Bank, hit fresh 52-week highs, with monthly gains of up to 27%.",
+   "why": "Bullish for BSE, DIVISLAB (momentum high); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "04 Dec 18:13",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-27-in-a-month/slideshow/136454538.cms"
+  },
+  {
+   "#": 22,
+   "impact": 0.686,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Sensex, Nifty fall nearly 2 percent amid US–Iran war",
+   "summary": "Sensex, Nifty fall nearly 2 percent amid US–Iran war",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk, negative open cue).",
+   "sources": "DD News (via Google News)",
+   "time": "04 Dec 14:02",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5"
+  },
+  {
+   "#": 23,
+   "impact": 0.663,
    "sentiment": "🟡 Two-way",
    "stocks": "PRICOLLTD",
    "sectors": "Broad market, OMCs",
@@ -298,8 +354,8 @@
    "url": "https://www.livemint.com/market/mark-to-market/pricol-warburg-pincus-pricol-autotech-demerger-promoter-stake-sale-automotive-electronics-dicvs-investor-wealth-11796361820789.html"
   },
   {
-   "#": 20,
-   "impact": 0.809,
+   "#": 24,
+   "impact": 0.644,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -312,8 +368,8 @@
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdE1Hb0JadlVBZnNEVk4tZHhBNEV3Vm44cVBVTmhQX0RqNW1DUnBVVW55NUFpS1BTYkpfaEppeHlQblBaTm50cVkteVg1M3F0OTNDTTJCM1ZzOTEzWVMzQkhRN3RYNDZ1S2dScUZMU0M3RmQzd2wyT3NveDNwX0dTSGRpTUlTS3J3bWp6blQwVVg0UEFRQkdLQ2RQckQ2am5EaXUybXlBcXh4eXJwSGJxazROMnpEcGVnTXRIQVJBWEZvdnVBTUxZZUFKSGxkdVlkT3ZJdUdtQ0pBa1pMUkc2SlExb3BndVBycWRqZlpWZUhZaE0x?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.806,
+   "#": 25,
+   "impact": 0.643,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Banks, NBFCs, Auto, Realty",
@@ -324,62 +380,6 @@
    "sources": "Kotak Neo (via Google News)",
    "time": "04 Dec 11:26",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFRxRWo5a01MRWdwTDlxNGdSbmxKNlFkM201SHlOdlBSaWtJcUtudktwcFNuQmZzeW9BelhEbi15d01QNXVCaGJkNHNwWGRDSFBNRERwUk4zWVk3WHpoVmdVdGdCX3Y2aUlHS2NxMWlJNzhWUm5nRTF1V3RkRUUtdkcwSnp0VVVOUV9QWlNYXzRKNlFkd2ppN0h3?oc=5"
-  },
-  {
-   "#": 22,
-   "impact": 0.806,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Bank Nifty Surges Over 1,600 Points From Day's Low As Banking Stocks Rebound After RBI's 50-Bps Rate Hike",
-   "summary": "Bank Nifty Surges Over 1,600 Points From Day's Low As Banking Stocks Rebound After RBI's 50-Bps Rate Hike",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "News18 (via Google News)",
-   "time": "04 Dec 11:25",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbk92cUlPTVh6bUpuR0w2TjdfSlMyU1Zud3lFU0pKWE9nTmExakxTWWFDQ0oxNFZaSEhvdzRocFlkamNUT05oanRCODJvR09VejVfRDNhSm00WGxLaWp3YVQwbXNmWmtpSlNSa2tvanB6UTlWMmszM1AyM1VQWS01clFvNzlrSXJ5ZDZic2ZiZklLeVRiQ1FhRTlWbkszNDdqWldnS2dkenppTWNDUm44dHA0TVZFZm5QbS1RRkh1NGFZMnRGcWNGVE5YYXJKNnFtc1NtSUpMQXp3d0VaVTRtZG44Mk1MZGdJb3hoVEZrZURXZ01DYlU4S1oxYWpwYW_SAYQCQVVfeXFMTi0xQ3o2cUI0cE5NQ3JZay15V1Y0akVuSjY2QjY2YnYtaXdqZXlaVURPS1ZqTjUtLUxGbVJNTk1oYjFUOGktUGhpMXZ2VE43eFoydWR1bV9JaXk0Z2l3LWpKY0M5UVN4bkI4UGdRRW5JbFF3RzhGVTlhS2pjc1RmaFdfUEUzRXNWalJKZTBoQ084Rm5nVTByQXRPZmpBZ1h1bkQwQVNzcmNFcHlJeGdnTy15bmJzeUw1QTlSSzE0dmtYTVYxNmRkMWlvZHN2a1ZreWM3SE5TRFJOODhob3BqTmdmWVREUXBrOE9Ec0VzcE1zdjdVM1ZNUVI2TDZpMlVpZVdReEQ?oc=5"
-  },
-  {
-   "#": 23,
-   "impact": 0.793,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Stock market update: RBI's 50 bps hike jolts markets but for the better as Sensex soars 720+ points",
-   "summary": "Stock market update: RBI's 50 bps hike jolts markets but for the better as Sensex soars 720+ points",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "The Week (via Google News)",
-   "time": "04 Dec 10:56",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjB6TWl2aHpWRkFONG56cl9TTGdJQlhqUXg2NXdoZVBhRGZMSGcxemcxMTIzbVN5cGpxVlJidWZ3bjN6XzJhczRYVHpNOGZXdkRqYktQVEJBaHdzckZkdUtBd3NKd2J2SUlIaXJycGpOX0lTSjZrdzNCT0ZOVmVDU3VQeXlFd9IBiwFBVV95cUxOYmhCZU00WEstX3ZZc3hleUQ0cC1nUkh4UzN2VFNBRDM2N3dYd1h6MnFybGwxY1RXRzhRQ3ZuLXhjWjJqVVJXTTBzd1hsSWJWWDVzVGtKTkE1QWpleUVDMWxUNVJUZmdES1d3dlJRQm9pTXFVQklOaDMzUFNTeE1KWHA2eFlMRF82TUtj?oc=5"
-  },
-  {
-   "#": 24,
-   "impact": 0.785,
-   "sentiment": "🟢 Bullish",
-   "stocks": "GEOJITFSL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Geojit Financial Services launches digital account opening facility for NRIs",
-   "summary": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant countries to open trading and demat accounts remotely.",
-   "why": "Bullish for GEOJITFSL (expansion); reported by 3 sources.",
-   "sources": "ET Markets, ET Stocks, BusinessLine Markets",
-   "time": "04 Dec 18:41",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms"
-  },
-  {
-   "#": 25,
-   "impact": 0.768,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Importers (+IT, Pharma exporters)",
-   "type": "macro",
-   "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-   "summary": "Rupee opened at 92.95/$, briefly touched 92.76, then settled at 93.00 (provisional), down 3 paise from yesterday",
-   "why": "Bearish for Importers (+IT, Pharma exporters) (rupee weak); reported by 2 sources.",
-   "sources": "BusinessLine Markets, The New Indian Express (via Google News)",
-   "time": "04 Dec 16:54",
-   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "ok",
-   "items": 4
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Business",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Results",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Mint Markets",
@@ -446,22 +446,22 @@
   {
    "source": "Google News · Indian stocks",
    "status": "ok",
-   "items": 66
+   "items": 100
   },
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 27
+   "items": 60
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 100
+   "items": 98
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 14
+   "items": 16
   },
   {
    "source": "BSE filings",
