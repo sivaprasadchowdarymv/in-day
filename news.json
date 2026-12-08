@@ -1,65 +1,78 @@
 {
- "generated_at": "2026-12-07T18:38:38.861468+05:30",
- "generated_ist": "Mon 07 Dec 2026, 18:38 IST",
+ "generated_at": "2026-12-08T06:17:23.632515+05:30",
+ "generated_ist": "Tue 08 Dec 2026, 06:17 IST",
  "brief": {
-  "bullish": 27,
-  "bearish": 26,
-  "news_tone": 0.02,
+  "bullish": 21,
+  "bearish": 22,
+  "news_tone": -0.02,
   "top_positive": [
+   "TIPSFILMS",
+   "SAATVIKGL",
+   "AHLUCONT",
+   "BASF",
    "BBOX",
-   "CUPID",
-   "HATSUN",
-   "PCJEWELLER",
-   "COFORGE",
-   "BSE"
+   "CUPID"
   ],
   "top_negative": [
-   "KTKBANK",
-   "BANKINDIA",
-   "MBAPL",
-   "OLAELEC"
+   "AFSL",
+   "HDFCBANK",
+   "DOLLAR"
   ],
   "macro_themes": [
    "geopolitical risk",
+   "Fed hawkish",
    "positive open cue",
    "rupee strong",
-   "Fed hawkish",
-   "RBI rate hike",
-   "red flag"
+   "red flag",
+   "Fed dovish"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 3.787,
-   "sentiment": "🔴 Bearish",
-   "stocks": "KTKBANK",
-   "sectors": "Affected financials",
-   "type": "macro",
-   "headline": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
-   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 1, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka (the bank) for contravention of…",
-   "why": "Bearish for KTKBANK (red flag, regulatory curb).",
-   "sources": "RBI Press Releases",
-   "time": "07 Dec 17:35",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142"
+   "impact": 1.665,
+   "sentiment": "🟢 Bullish",
+   "stocks": "TIPSFILMS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Tips Films delisting: Promoters offer ₹400 per share to buy out public shareholders; 18% premium to floor price",
+   "summary": "Tips Films may delist from the BSE and NSE after its board approved a proposal for promoters to acquire the public’s 25.02% stake.",
+   "why": "Bullish for TIPSFILMS (promoter buying, M&A).",
+   "sources": "Mint Markets",
+   "time": "07 Dec 22:20",
+   "url": "https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html"
   },
   {
    "#": 2,
-   "impact": 3.43,
-   "sentiment": "🔴 Bearish",
-   "stocks": "BANKINDIA",
+   "impact": 1.58,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SAATVIKGL",
    "sectors": "—",
-   "type": "macro",
-   "headline": "Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi",
-   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 2, 2026, imposed a monetary penalty of ₹58 lakh (Rupees Fifty Eight Lakh only) on Himachal Pradesh Grameen Bank, Mandi (the bank) for contravention of the provisions of…",
-   "why": "Bearish for BANKINDIA (red flag).",
-   "sources": "RBI Press Releases",
-   "time": "07 Dec 17:30",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143"
+   "type": "news",
+   "headline": "Saatvik Green Energy Secures Solar Module Order | Swara Baby Products Reduces Proposed IPO Size | Top Buzzing Stocks Today",
+   "summary": "Saatvik Green Energy Secures Solar Module Order | Swara Baby Products Reduces Proposed IPO Size | Top Buzzing Stocks Today",
+   "why": "Bullish for SAATVIKGL (order win).",
+   "sources": "Equitymaster (via Google News)",
+   "time": "08 Dec 06:00",
+   "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPcVRvZjQxVXBHZ25DakJZUmxHUEJYa2dNSGRMSmdSaXVuRDlNekQwWllwT3ZINDFUTlhmNGpMdVlPZ05ra1YxR0YzWm8tZDRveU54c1lobVBxbmpwX0d0VlFTMTRtNDhJSFFjRjFRb2lDQzV4YnVnbHNOc2FCWER2UmhIRUxYWGQxdGNydmpUZmpQRzhmSFNQeTFZLTFIOWZ1N19xdGpsaHEwWVY3VzVvYk52d0c2N1NkMkxVMVpyRkxwLUo4MDVjVE5YOXZNZjA5eERnY1FoajBVNDNLOEhtTzA3enFRWG9ZUlQwZm50WldxbFpHX0VpSFN3ajExOEFsQkdNaExBZ2FTZEdWWkNPT2thOWREcjNoVkctcV9aT1RVNmlDUHlzMlMxd1FuS2dyalBQNDBYX29oQXlaNWNKa1h6WnBNTWlWcmYyaDN0Zk5abFhoMEtkdG8zckpoNGtQRnZsa1RVSURkZG1jaEpHb3Bn?oc=5"
   },
   {
    "#": 3,
-   "impact": 1.763,
+   "impact": 1.269,
+   "sentiment": "🟡 Two-way",
+   "stocks": "FORTIS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Fortis to acquire Gleneagles Healthcare India in ₹2,182 cr share-swap deal",
+   "summary": "Fortis to acquire Gleneagles Healthcare India in ₹2,182 cr share-swap deal",
+   "why": "Two-way for FORTIS (M&A); reported by 17 sources.",
+   "sources": "Business Standard (via Google News), BusinessToday Malaysia (via Google News), Fortune India (via Google News), The Malaysian Reserve (via Google News), Rediff MoneyWiz (via Google News), Sahi (via Google News), Moneycontrol.com (via Google News), TaxGuru (via Google News), Free Malaysia Today (via Google News), Traders Union (via Google News), KLSE Screener (via Google News), The Economic Times (via Google News), Zee Business (via Google News), The Financial Express (via Google News), ET Now (via Google News), Wisevoter (via Google News), Business Upturn (via Google News)",
+   "time": "08 Dec 06:05",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZXFZdEFOendQOUlDTkRoRFpKbW5IZEJiZnJERmRmcUlGS2RJMnN4VWJLUHR0b3lVWm9KZXI5ZnplR19JRDA0eWxIMWdhekJ4clFkWkFjNVhSWEVmQktMNWlvRFdkZU1fV2tNQUNwOV83Q2ktdGNWb3VWclJ1N3NfTFN4RjlxcFlHUHh1RXVJZ3NNYWE0Y29XcjZ1NlBTdWVCdWU1Yk1LZjJoLTFyTlUxZFA2YXI4Tkh5XzhQVi1US1dmTDJVd283NkRVS3VwNWxCYjc0UFpHZ9IB3wFBVV95cUxQdzdQZTZJVndiQnMzbm5MN0N2Rzl3bUN4MGhnMm9wVFZERDFKbXltT0RuZFF6WWFKVGJZMEl3QWRsLWQxX1ZHczJFX0M0TV9WTmY1cFdXMkJ6dExTamlPbUJ3Mkh2SGRKYnpSNVdELXlmcDNsN2IwV2JRczl2dGQyejNsYUZfNTRPS0VIbWdMMVVzUUM1cnBjWXEwMDB6bUxjNjRuYVc1cjJhc2VucTc4blJHaUFOUm4wa21kV1lnUDFjajRCNWwtVGxDQV82ak5mOTl1bkcwVXBzakktZzhr?oc=5"
+  },
+  {
+   "#": 4,
+   "impact": 1.208,
    "sentiment": "🟢 Bullish",
    "stocks": "CUPID",
    "sectors": "—",
@@ -72,8 +85,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-cupid-touches-52-week-high-soars-331-in-2026-gives-21-000-returns-in-5-years-key-levels-to-watch-11796626845918.html"
   },
   {
-   "#": 4,
-   "impact": 1.581,
+   "#": 5,
+   "impact": 1.083,
    "sentiment": "🟢 Bullish",
    "stocks": "BBOX",
    "sectors": "—",
@@ -86,36 +99,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/black-box-stock-jumps-15-on-massive-volume-spike-90-jump-in-2026-is-another-multibagger-run-coming-11796638173013.html"
   },
   {
-   "#": 5,
-   "impact": 1.4,
-   "sentiment": "🟢 Bullish",
-   "stocks": "HATSUN",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Hatsun Agro Promoter Group Acquires 2.59 Lakh Shares For 0.12% Stake",
-   "summary": "Hatsun Agro Promoter Group Acquires 2.59 Lakh Shares For 0.12% Stake",
-   "why": "Bullish for HATSUN (promoter buying, M&A).",
-   "sources": "Sahi (via Google News)",
-   "time": "07 Dec 11:31",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0NtcDgwTG9FUl9sU2x5ZUFxdTBsQ1hFSHZyV0xJM09zbFVaTXRlS19YQTgzZnNTY0M1Y0RuVFRzQm03UXhsR09pLXQtZkxMRTg1VjJNNEdiUFFuQ0RGQjlfTEhLXzlHQ3JGYTcxRndrR3hZYVBnWGp4X3hETi11S0Zhdjluand3LTVLRnNlaG1OT3dOcEVULQ?oc=5"
-  },
-  {
    "#": 6,
-   "impact": 1.278,
+   "impact": 1.016,
    "sentiment": "🟢 Bullish",
-   "stocks": "PCJEWELLER",
+   "stocks": "AHLUCONT",
    "sectors": "—",
    "type": "news",
-   "headline": "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
-   "summary": "PC Jeweller shares rose nearly 5% on 7 December, supported by rising gold prices, strong Q2 FY27 earnings, debt-free status and expansion plans.",
-   "why": "Bullish for PCJEWELLER (strong results).",
-   "sources": "Mint Markets",
-   "time": "07 Dec 14:40",
-   "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html"
+   "headline": "Ahluwalia Contracts India Ltd secures order worth Rs. 252 crores. | EquityBulls",
+   "summary": "Ahluwalia Contracts India Ltd secures order worth Rs. 252 crores. | EquityBulls",
+   "why": "Bullish for AHLUCONT (order win).",
+   "sources": "Howl.Link (via Google News)",
+   "time": "07 Dec 17:10",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FUjRlalVDT0hHUzhKZ2VQYWZDMm1PbjFqcVFBdk84Vld2U3JEMUdPTzdYQTdHOHdSTGU0?oc=5"
   },
   {
    "#": 7,
-   "impact": 1.277,
+   "impact": 0.965,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BASF",
+   "sectors": "—",
+   "type": "news",
+   "headline": "BASF India (NSE:BASF) Receives Certified NCLT Order on Agri Business Demerger",
+   "summary": "BASF India (NSE:BASF) Receives Certified NCLT Order on Agri Business Demerger",
+   "why": "Bullish for BASF (order win).",
+   "sources": "Kalkine India (via Google News)",
+   "time": "07 Dec 15:08",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVpKNi1Benp5Tkdfdk9ydUZ0UktYTHlJNF8wR01yd2pfNktqSTBTWm5pNjA5VUZLZ29YckJVUVZNd1NGNVpnR05nckhSYl9VOEhPWWVqQVZPQzlScFpabHFzR0M2TmdqNW1CRk51UGdmMkJzWENhSFBBcjhnZWlTOHZJNUg1WE1PLVZ2cFJDX1BmZmtYM2lfd3NCNE94SElpTnRuX1FXYXJQa3BLRDhuNVE0ZVdLeXBkS05Nb0R0XzUyNnNaZVl1VDNoQ3BMOFY5UXd0bmxWYWlUNWh5TjdKVE95dlpDQmpQRVE?oc=5"
+  },
+  {
+   "#": 8,
+   "impact": 0.922,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -128,8 +141,36 @@
    "url": "https://www.livemint.com/companies/news/lessor-warns-delhi-hc-of-spicejet-insolvency-risk-seeks-urgent-hearing-11796623045007.html"
   },
   {
-   "#": 8,
-   "impact": 1.258,
+   "#": 9,
+   "impact": 0.895,
+   "sentiment": "🟢 Bullish",
+   "stocks": "PCJEWELLER",
+   "sectors": "—",
+   "type": "news",
+   "headline": "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
+   "summary": "PC Jeweller shares rose nearly 5% on 7 December, supported by rising gold prices, strong Q2 FY27 earnings, debt-free status and expansion plans.",
+   "why": "Bullish for PCJEWELLER (strong results).",
+   "sources": "Mint Markets",
+   "time": "07 Dec 14:40",
+   "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html"
+  },
+  {
+   "#": 10,
+   "impact": 0.89,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market, OMCs",
+   "type": "macro",
+   "headline": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions",
+   "summary": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions",
+   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
+   "sources": "BigGo Finance (via Google News)",
+   "time": "08 Dec 00:05",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDODlDcFhNSWItYVYya3JTNmh1MnV5NnRmbm9LOURtM1lYMkRxU0RRNzk3eUVhZkw3QUJGeFBpNFViTTdqQ2ZyWGRlendIeE1vbVNibHdLVDBiWDBVOFNNQTh6ZWprZkwtekxKZHFzYU95VFNQY3c?oc=5"
+  },
+  {
+   "#": 11,
+   "impact": 0.837,
    "sentiment": "🟡 Two-way",
    "stocks": "TATASTEEL, TMPV",
    "sectors": "—",
@@ -142,50 +183,8 @@
    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
   },
   {
-   "#": 9,
-   "impact": 1.252,
-   "sentiment": "🟡 Two-way",
-   "stocks": "FORTIS",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Fortis to acquire Gleneagles Healthcare India in ₹2,182 cr share-swap deal",
-   "summary": "Fortis to acquire Gleneagles Healthcare India in ₹2,182 cr share-swap deal",
-   "why": "Two-way for FORTIS (M&A); reported by 12 sources.",
-   "sources": "Business Standard (via Google News), BusinessToday Malaysia (via Google News), The Malaysian Reserve (via Google News), scanx.trade (via Google News), TaxGuru (via Google News), Free Malaysia Today (via Google News), KLSE Screener (via Google News), Kotak Neo (via Google News), Moneycontrol.com (via Google News), The Economic Times (via Google News), Zee Business (via Google News), Business Upturn (via Google News)",
-   "time": "07 Dec 18:07",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZXFZdEFOendQOUlDTkRoRFpKbW5IZEJiZnJERmRmcUlGS2RJMnN4VWJLUHR0b3lVWm9KZXI5ZnplR19JRDA0eWxIMWdhekJ4clFkWkFjNVhSWEVmQktMNWlvRFdkZU1fV2tNQUNwOV83Q2ktdGNWb3VWclJ1N3NfTFN4RjlxcFlHUHh1RXVJZ3NNYWE0Y29XcjZ1NlBTdWVCdWU1Yk1LZjJoLTFyTlUxZFA2YXI4Tkh5XzhQVi1US1dmTDJVd283NkRVS3VwNWxCYjc0UFpHZ9IB3wFBVV95cUxQdzdQZTZJVndiQnMzbm5MN0N2Rzl3bUN4MGhnMm9wVFZERDFKbXltT0RuZFF6WWFKVGJZMEl3QWRsLWQxX1ZHczJFX0M0TV9WTmY1cFdXMkJ6dExTamlPbUJ3Mkh2SGRKYnpSNVdELXlmcDNsN2IwV2JRczl2dGQyejNsYUZfNTRPS0VIbWdMMVVzUUM1cnBjWXEwMDB6bUxjNjRuYVc1cjJhc2VucTc4blJHaUFOUm4wa21kV1lnUDFjajRCNWwtVGxDQV82ak5mOTl1bkcwVXBzakktZzhr?oc=5"
-  },
-  {
-   "#": 10,
-   "impact": 1.132,
-   "sentiment": "🟡 Two-way",
-   "stocks": "MBAPL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
-   "summary": "H.G. Infra shares rose over 12% after the company emerged as the lowest bidder for a Madhya Pradesh power transmission project worth annual charges of ₹154.69 crore. The company also completed a ₹302.70 crore subsidiary stake sale.",
-   "why": "Two-way for MBAPL (weak results, block/stake deal).",
-   "sources": "Mint Markets",
-   "time": "07 Dec 10:17",
-   "url": "https://www.livemint.com/market/stock-market-news/hg-infra-shares-jump-12-after-emerging-as-l-1-bidder-for-m-p-project-stock-up-9-in-one-week-what-lies-ahead-11796616972117.html"
-  },
-  {
-   "#": 11,
-   "impact": 0.985,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "Importers",
-   "type": "macro",
-   "headline": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "summary": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty also experiencing significant growth.",
-   "why": "Bullish for Importers (rupee strong); reported by 6 sources.",
-   "sources": "ET Markets, The Economic Times (via Google News), Rediff MoneyWiz (via Google News), The Hindu (via Google News), Business Standard (via Google News), The Pioneer (via Google News)",
-   "time": "07 Dec 16:25",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms"
-  },
-  {
    "#": 12,
-   "impact": 0.93,
+   "impact": 0.625,
    "sentiment": "🟢 Bullish",
    "stocks": "BSE, COFORGE",
    "sectors": "—",
@@ -199,49 +198,21 @@
   },
   {
    "#": 13,
-   "impact": 0.89,
+   "impact": 0.589,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
+   "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
-   "summary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle.",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "ET Economy",
-   "time": "07 Dec 10:23",
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms"
+   "headline": "Propstack inks pact with Knight Frank India to provide data on office, warehousing assets",
+   "summary": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "ET Markets",
+   "time": "07 Dec 18:15",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms"
   },
   {
    "#": 14,
-   "impact": 0.866,
-   "sentiment": "🟡 Two-way",
-   "stocks": "VEEGALAND",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Veegaland Developers Limited: General Updates",
-   "summary": "Veegaland Developers Limited has informed the Exchange about Acquisition of land out of the net proceeds of the Initial Public Offer.",
-   "why": "Two-way for VEEGALAND (M&A).",
-   "sources": "NSE filing",
-   "time": "07 Dec 18:15",
-   "url": "https://nsearchives.nseindia.in/corporate/VEEGALAND_07122026181451_Land_Acquistion_from_IPO_Proceeds_SD.pdf"
-  },
-  {
-   "#": 15,
-   "impact": 0.857,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Banks, NBFCs, Auto, Realty",
-   "type": "macro",
-   "headline": "Rupee poised for further support on US payrolls drop and RBI rate hike",
-   "summary": "Currency expected to open near 92.90-92.94; traders see hawkish RBI signal providing a floor despite fading Friday rally",
-   "why": "Bearish for Banks, NBFCs, Auto, Realty (RBI rate hike).",
-   "sources": "BusinessLine Markets",
-   "time": "07 Dec 09:12",
-   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-poised-for-further-support-on-us-payrolls-drop-and-rbi-rate-hike/article71785678.ece"
-  },
-  {
-   "#": 16,
-   "impact": 0.81,
+   "impact": 0.573,
    "sentiment": "🟢 Bullish",
    "stocks": "ONGC, COALINDIA",
    "sectors": "—",
@@ -254,8 +225,36 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms"
   },
   {
+   "#": 15,
+   "impact": 0.538,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Importers",
+   "type": "macro",
+   "headline": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+   "summary": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty also experiencing significant growth.",
+   "why": "Bullish for Importers (rupee strong); reported by 3 sources.",
+   "sources": "ET Markets, The Economic Times (via Google News), Rediff MoneyWiz (via Google News)",
+   "time": "07 Dec 16:25",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms"
+  },
+  {
+   "#": 16,
+   "impact": 0.497,
+   "sentiment": "🔴 Bearish",
+   "stocks": "AFSL",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Abans Financial Services Limited: Resignation of Director/KMP/SMP",
+   "summary": "Abans Financial Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "why": "Bearish for AFSL (board change).",
+   "sources": "NSE filing",
+   "time": "07 Dec 22:50",
+   "url": "https://nsearchives.nseindia.in/corporate/AFSL_ROID_105686_KMP_Doc.zip"
+  },
+  {
    "#": 17,
-   "impact": 0.713,
+   "impact": 0.493,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -269,12 +268,12 @@
   },
   {
    "#": 18,
-   "impact": 0.705,
+   "impact": 0.469,
    "sentiment": "🟡 Two-way",
    "stocks": "TATASTEEL, TMCV, TATAPOWER",
    "sectors": "—",
    "type": "news",
-   "headline": "Tata Sons IPO: Tata Steel, Tata Motors, Tata Power: Report reveals which companies could cash in on listing",
+   "headline": "Tata Sons IPO: Report reveals Tata Steel, Tata Motors, Tata Power among group firms that could cash in on listing",
    "summary": "Tata Sons is exploring stake sales by Tata Steel, Tata Power and other group firms as it prepares for a potentially record-breaking IPO.",
    "why": "Two-way for TATASTEEL, TMCV, TATAPOWER (block/stake deal).",
    "sources": "Mint Companies",
@@ -283,21 +282,21 @@
   },
   {
    "#": 19,
-   "impact": 0.677,
-   "sentiment": "🟡 Two-way",
-   "stocks": "CHENNPETRO",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Polyhose India explores minority stake sale to raise up to $150 million",
-   "summary": "The Chennai-based industrial manufacturer will sound out private equity investors, including ChrysCapital, Multiples and Kedaara, as it looks to strengthen its domestic position and accelerate global expansion",
-   "why": "Two-way for CHENNPETRO (block/stake deal); reported by 2 sources.",
-   "sources": "Mint Companies, Livemint (via Google News)",
-   "time": "07 Dec 10:00",
-   "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html"
+   "impact": 0.467,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Treasury Yields vs Fed Guidance and Why Warsh Wants Markets to Judge",
+   "summary": "Treasury Yields vs Fed Guidance and Why Warsh Wants Markets to Judge",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "StoneX (via Google News)",
+   "time": "07 Dec 22:22",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFZ2OC1UUlZsVDdYZ19ENTZsNnM4TTZ4OTNCVS03X0tjY1lxbkZvWTFNWkhiQUJSVWFfRU9uNWRsMU9VcXJqQXJFallzXzlVWkFaaHl3bHNTLTlEOXNUTUNUak10NDJLYm1wNFpQWGlqWnRSRC14dVM4OUlyRUVSbjVUWUtYNTRPX2Fhd05PdVF6NGdRY0QyM1ZQcTg5Nk1GSlFhM3lTOA?oc=5"
   },
   {
    "#": 20,
-   "impact": 0.66,
+   "impact": 0.457,
    "sentiment": "🟢 Bullish",
    "stocks": "APOLLO",
    "sectors": "—",
@@ -311,73 +310,73 @@
   },
   {
    "#": 21,
-   "impact": 0.613,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
-   "type": "macro",
-   "headline": "Nifty may hit 30,000 by next year as crude prices ease: Alchemy's Hiren Ved",
-   "summary": "Nifty may hit 30,000 by next year as crude prices ease: Alchemy's Hiren Ved",
-   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
-   "sources": "CNBC TV18 (via Google News)",
-   "time": "07 Dec 14:40",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOci1ER0I0N243ckZPQ1VNTmhqaDBuRHBtd1lNVExtaDRIaEhqN2ZWNE1WU0hjWmRrM3BzR2NxOXI0TlNxX2Z3V1ZJZnpiaW01NC1XZDllMTVHQ2VoUWhNYTREd1FMeHhnbDh5eTFDUklYLTBVdnNLRDJaTUZHNkVDZEw3bWFPdEJ6R2ZsbERqSldpZ2xNUzlETzNaMEdqbEpCRkRnNjBSVF9MbUFWbm9rcXRDWndqRWpBMC00N0x4a1hFdlNEbHRzOS1EcGJyNlk0a1YxcTQ1a1FmZUlodl9YTHFmQTVsUm1FSUVQY0ViVW11V3JON1VmZ1g5eUNtWGota203OHdxNVVSbjNEb1BwSUNYMllHVHVKWTFBcEFhRnJLY0NRMnFuYXRHZHNTWjVyWVB5cV9lMU5mZ9IBvwJBVV95cUxPZTFnSTlYc3NaZVpmM1dBbmhpVURmX2ktcVVmR3FiNWVvUDZKRlRzejR5VllnR2NZREY2amdMRWY1TzJWMGV0OGJMN2ZQMG1oLWZRSC04MVNveTBLX2ExdUVWRHg5NEp6WGJId2lHdHVSbVR6c2dQb0MxcW9UWE1tT1Jfa3FHeVFESkw0cHQ0NnFQMGx5RXZCdmx4cjcza3NORzhablhmNUJUQU5UMC1RcWdIVUlrcno4SmYtb3dlOGdJTWxDU3pKUlZtUUhuVVRkeFZMclc0N0sxNGhQdTBUVDhsSVE0Y3NDWTBCYWxGWmNaem9sQXV3Z1dBY29DQ0duLXlNWGhFNk84bGItT3FiTDJNbUpvQ183Z2tSWGM3MmVZMHNEcFZsRThxSlhmbnU5Vk5sRHAxaFJwcGN5VGw4?oc=5"
+   "impact": 0.452,
+   "sentiment": "🟡 Two-way",
+   "stocks": "TATASTEEL, TMCV, TATAPOWER, INDHOTEL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin",
+   "summary": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin",
+   "why": "Two-way for TATASTEEL, TMCV, TATAPOWER, INDHOTEL (block/stake deal).",
+   "sources": "Kotak Neo (via Google News)",
+   "time": "07 Dec 20:51",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKejMwaWd3cGk1TkkwZmhEV0dod25mMTYwRmdWbEJvVFBiS0I3Sm9fSTNXQkhOakhYT1JmNkhyWnpBNUNMd3ZVNVpSSFFsb2VBU25CdVVzaWdXWWMxbW9PNldaenBOUmpuY1hIREI1bGZR?oc=5"
   },
   {
    "#": 22,
-   "impact": 0.6,
+   "impact": 0.446,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike",
-   "summary": "Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike",
+   "headline": "Warsh's Fed Silence Leaves January Rate Path Unclear as Markets Eye Year-End Rally",
+   "summary": "Warsh's Fed Silence Leaves January Rate Path Unclear as Markets Eye Year-End Rally",
    "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Fortune (via Google News)",
-   "time": "07 Dec 17:29",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjM1a0VXbC14YWlFc2xuVHFSb1BXNTRETm4yZ1Z6bkMxRmtRVGJGZk1mUnIwRXVZV2NuenVHcWFiUnBjVUJKOFI4dkhsR2NBWTcwWHlWUHZkVTZWUEN1OXREYXpIRVFZTWJBQWZna29NRE4zVmRhUF9kcmJBYXkxRS10TEZ2bUxTM3VTdnJYT3Z0QQ?oc=5"
+   "sources": "TradingView (via Google News)",
+   "time": "07 Dec 20:59",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdjFsbERuV1NCWTVyTjZVTkxKVTc1azNkQVlNOVBoa2M1Sm1xX3g1V3JnXzRLdllMbFNJdThobEctMW1JSEEwQ04wdXVZck5RdF9yaW1jZlFDNWFqbVM2eERpdFpMc2JSYjZSbUczM1J2LTRHalE1WGNNQVNWWVlHN1NOTjYxcGh4cXgzaUdMdWotbVg2Z1MtdXBhSG0xdmUwRmV4bHhNWXA1R0hldWlTX3N2eHpSdXdjdHlPRVZ0V2pvRXp4bnoyTFlEbV9Eb1hVYng5dWhmODAybTRVTXc?oc=5"
   },
   {
    "#": 23,
-   "impact": 0.591,
+   "impact": 0.441,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "Broad market, OMCs",
+   "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Crude oil price today: Brent futures gain on fresh reports of attacks on vessels",
-   "summary": "At 10.01 am on Monday, February Brent oil futures were at $93.01, up by 1.51%, and January crude oil futures on WTI (West Texas Intermediate) were at $84.44, up by 1.55%",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "BusinessLine Markets",
-   "time": "07 Dec 10:14",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece"
+   "headline": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+   "summary": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "HousingWire (via Google News)",
+   "time": "08 Dec 03:02",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MXZMRkJBMDBCY2Q3dmlIWXlQWk1lX1hlckVNXzBpMnA2cEdodzhMcWNTUDZxSnVrV1Q0M0RtanJwMUprY19nTlRUWjhjRXMtMG1YcGJKV1I0a01XRW9HZ0V6VE13bHFLNENKdnFGWQ?oc=5"
   },
   {
    "#": 24,
-   "impact": 0.579,
-   "sentiment": "🟢 Bullish",
+   "impact": 0.434,
+   "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
-   "summary": "Some non-banking financial companies (NBFCs) have flagged signs of stress and are building additional provisions in their rural loan books.",
-   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
-   "sources": "Mint Markets",
-   "time": "07 Dec 06:00",
-   "url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html"
+   "headline": "Markets expect a Fed rate hike this week, but w...",
+   "summary": "Markets expect a Fed rate hike this week, but w...",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "Pluang (via Google News)",
+   "time": "08 Dec 02:35",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJoTFRaalVHTlVpVW55NzQzQS1VNmlqd3hsQ1Z5M2VacVhyUkdvaF9GUGE4bzJ4aVFaTlk4cWZ2VHlfOXAwUktDMGRZRmVvLXoyejMxREtkWmlUakNRdElVQnB4cDdHaGp4clF5cmtkX2R3bHVkVFZjc0FVY014QjB3ZnJiU0FiVlhxZHN4c0x1bFE?oc=5"
   },
   {
    "#": 25,
-   "impact": 0.57,
-   "sentiment": "🔴 Bearish",
+   "impact": 0.427,
+   "sentiment": "🟢 Bullish",
    "stocks": "—",
-   "sectors": "Broad market, OMCs",
+   "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Wall Street’s 23-Hour Trading Push Could Backfire on Investors, JPMorgan Warns: What Experts Are Worried About",
-   "summary": "Wall Street’s 23-Hour Trading Push Could Backfire on Investors, JPMorgan Warns: What Experts Are Worried About",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Benzinga (via Google News)",
-   "time": "07 Dec 16:13",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVXpFMEJ1RXF0eWtTeU5qTEhmSTVCX3R0VG9ubTg4eEVjVDBXWS1DLXJWZl95MG5BR3g4b1llN0c3NXFoMXNZbUNHd3M0UG5xeTFjMEN6SWhjZ21RRU1rUm5wNU5GX0hUVVd5Tkl0U1JjT1B5eWdoVklhR1lSdFZQRHlGTi0yWmlGNVpiVTRBNXhxRzhCUXdUMHc0Ti1acVN1SFdPbTJWZW9IamNQNjZXUEwtQjhFc0lKMUJlZlJSbkdpMFl2cjBxN0J0VC1HMUItZjctYkpoRW9mNFQwemtXT2txZks5dEZKRTZ4d0p1aFFOZjVwSkVn?oc=5"
+   "headline": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "why": "Bullish for IT, Metals, Broad market (Fed dovish).",
+   "sources": "CNBC (via Google News)",
+   "time": "08 Dec 02:12",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5"
   }
  ],
  "sources": [
@@ -398,18 +397,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "ok",
-   "items": 4
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Business",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Results",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Mint Markets",
@@ -438,8 +437,8 @@
   },
   {
    "source": "RBI Press Releases",
-   "status": "ok",
-   "items": 10
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Google News · Indian stocks",
@@ -449,7 +448,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 56
+   "items": 51
   },
   {
    "source": "Google News · Global cues",
@@ -459,7 +458,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 14
+   "items": 9
   },
   {
    "source": "BSE filings",
