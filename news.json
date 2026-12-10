@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-10T23:30:07.107720+05:30",
- "generated_ist": "Thu 10 Dec 2026, 23:30 IST",
+ "generated_at": "2026-12-11T02:51:42.125764+05:30",
+ "generated_ist": "Fri 11 Dec 2026, 02:51 IST",
  "brief": {
-  "bullish": 8,
-  "bearish": 36,
-  "news_tone": -0.64,
+  "bullish": 10,
+  "bearish": 35,
+  "news_tone": -0.56,
   "top_positive": [
    "PTCIL",
-   "HAL",
    "SAIL",
-   "COALINDIA",
    "BOSCHLTD",
-   "NUVAMA"
+   "NUVAMA",
+   "PATANJALI",
+   "MOTHERSON"
   ],
   "top_negative": [
-   "BSE",
    "INDUSINDBK",
    "MPHASIS",
-   "WIPRO",
+   "BSE",
    "INOXWIND",
+   "RELIANCE",
    "INFY"
   ],
   "macro_themes": [
@@ -33,21 +33,7 @@
  "news": [
   {
    "#": 1,
-   "impact": 4.085,
-   "sentiment": "🔴 Bearish",
-   "stocks": "BSE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "SpiceJet shares suspended on BSE: ₹705 cr Q4 loss, auditor resignation and flight halt deepen crisis",
-   "summary": "SpiceJet published its March-quarter results on Sunday, several months after the deadline. However, its auditors said they could not express an opinion on the financial statements.",
-   "why": "Bearish for BSE (top-level exit, board change); reported by 5 sources.",
-   "sources": "Mint Markets, Business Standard Markets, India Infoline (via Google News), The Indian Express (via Google News), The Tribune (via Google News)",
-   "time": "10 Dec 14:33",
-   "url": "https://www.livemint.com/market/stock-market-news/spicejet-shares-suspended-from-trading-on-bse-over-penal-reasons-11796881530923.html"
-  },
-  {
-   "#": 2,
-   "impact": 2.24,
+   "impact": 1.984,
    "sentiment": "🔴 Bearish",
    "stocks": "INDUSINDBK",
    "sectors": "—",
@@ -60,22 +46,22 @@
    "url": "https://www.business-standard.com/markets/news/indusind-bank-probe-sat-rejects-khurana-s-plea-for-wider-document-access-126121000820_1.html"
   },
   {
-   "#": 3,
-   "impact": 1.713,
+   "#": 2,
+   "impact": 1.552,
    "sentiment": "🟢 Bullish",
    "stocks": "PTCIL",
-   "sectors": "—",
+   "sectors": "Exporters, Metals, Auto parts",
    "type": "news",
-   "headline": "PTC Industries shares jump as company bags order from Indian Air Force",
-   "summary": "PTC Industries shares jump as company bags order from Indian Air Force",
-   "why": "Bullish for PTCIL (order win); reported by 2 sources.",
-   "sources": "Business Today (via Google News), Dailyhunt (via Google News)",
-   "time": "10 Dec 18:37",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWXljaVVSOEdlR1JVNVhzd3dmYk9zSjhvYzQ2ZWNjdHNYV3dwYmE0RWlxU1RGWjY5bTVDRFFTSG1GZzJXN0p2aEQxNWlmUERMeFZ1YTZfaElqXzA2ZllqR2RYdWN2S0FYZFV5RkRWLUlmcmw3ZC1QS1AwbEY4bjVSLXpOSTE0dXIyaGtBR3Y0TUY1eGx1T0J5WXEwWndqYlAyOGxIRi1MRVk2S2lqQ1JtbGRqelUzdzQzeU90VTJBaTlLOC1jbGN5T0xZd3U2VFhwS09SNtIB2gFBVV95cUxONW5LZU1PTXp5dHItUFF1NzV1YjNUclhEQ0ZmQ2c0Rm9YbGRpTHRhcTFlQzFqd1I4ckdLcks5S0JJOHNKOEZ1d1JydUFabndXMmFySDdrT1ZpMGdUMDZiUnU3NFRyOEd2TEJJbHQzNm5qTVBpRlhUb0FhMUdLNDhBcGVPQkNDMGJhWU43aGd1UFJTWjlqY0wzYTVLdkVKNXBPcGhNN3JBazBzR18tVXpxUFZGdVpTeUF4eVJkMi05c2dFMm53SDUxVjJHYlZRdzNrRUFsXzRQcmFKZw?oc=5"
+   "headline": "PTC Industries Secures Project Sanction Order from Indian Air Force for Design and Development of Complete 1,000 kg Aerial Bomb | EquityBulls",
+   "summary": "PTC Industries Secures Project Sanction Order from Indian Air Force for Design and Development of Complete 1,000 kg Aerial Bomb | EquityBulls",
+   "why": "Bullish for PTCIL (order win, tariff / sanctions risk); reported by 2 sources.",
+   "sources": "Howl.Link (via Google News), Business Today (via Google News)",
+   "time": "10 Dec 23:40",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04dHRjemw0dWRsYkpvaFpWUC01QjM1ajdMQTJDQ192U2M3SjNjZFlKWWdJSlIyVUdRZDVv?oc=5"
   },
   {
-   "#": 4,
-   "impact": 1.463,
+   "#": 3,
+   "impact": 1.351,
    "sentiment": "🟡 Two-way",
    "stocks": "MPHASIS",
    "sectors": "—",
@@ -88,36 +74,50 @@
    "url": "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html"
   },
   {
-   "#": 5,
-   "impact": 1.308,
+   "#": 4,
+   "impact": 1.009,
    "sentiment": "🟡 Two-way",
    "stocks": "SAIL",
    "sectors": "—",
    "type": "news",
    "headline": "SAIL shares fall 6% as government launches OFS to divest 7% stake, offers 9% discount on floor price -...",
    "summary": "SAIL shares fall 6% as government launches OFS to divest 7% stake, offers 9% discount on floor price -...",
-   "why": "Two-way for SAIL (expansion, block/stake deal); reported by 4 sources.",
-   "sources": "Moneycontrol.com (via Google News), Sahi (via Google News), The Economic Times (via Google News), Indian PSU (via Google News)",
+   "why": "Two-way for SAIL (expansion, block/stake deal); reported by 3 sources.",
+   "sources": "Moneycontrol.com (via Google News), The Economic Times (via Google News), Indian PSU (via Google News)",
    "time": "10 Dec 11:54",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVWp4VWd1VTFfOURpUTdVUkpsSlRueV9kUU9ldW16SmpEcThkLVhyVmxwWVE2T1VidnNVamtwNHBVYkMyazBEOS11blZQaGFmVFd5eTE2TWZraWhZTnJNUFEzSy1IUXlSa0t0eFVMWHVwMHFlUkdjUk9USk5BYlpsckd2cUIyYTFUaGFLMjBJdm1uNU80UmhVM2RTRFpwc1ZXaHlIWThLeVc1d1ZJaFc4NHM3Rm5SOFJDekc5bGN4cS1XaDlRNHZUOUpURm9VeE5vZE1oY01VY3BIYjNjdDhZN0dpWjkyUUZ1c2lBRnR1QmJTNFJ2bVNpNEZKWl82VDRDS0FSU1JR0gGLAkFVX3lxTE83Um1fYW9hak90eXE1V2hxSEx0Y2VXZ3hpeDYzU0VBMml0Z1pVX2dOc1V0ZnZUZk5NWlN0RGh3ajRFYVZfcnpqcFpLWWV2LWVlb1h2NG9VX1VZVXE2Q3FIdlViOFowX1VYclJ2Z0t6ZWZaTkUxbVIwUGdMX0tkZlRCUWVaOHVzaVRxQ1ZuZW5CdHJfV2dEdzdEcnZHWF92UWk2Z19aN1ZzNl9WczJNZDhTR1hOTDRySld1VVBlVm1vNU1uaTZjZFIxQ1hXNVBLVjFjYzcyZW9tRHhiSFBYQXA4RWFHbVdubHhKUU5pOVFfWUVSWUdMVlphcTFIV2FDZDYwLWZiYlVETDRlYw?oc=5"
   },
   {
+   "#": 5,
+   "impact": 1.003,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market, OMCs",
+   "type": "macro",
+   "headline": "'I’m Disappointed’: Trump Slams Fed’s Rate Hike, But Stops Short Of Blaming Warsh",
+   "summary": "'I’m Disappointed’: Trump Slams Fed’s Rate Hike, But Stops Short Of Blaming Warsh",
+   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
+   "sources": "NDTV Profit (via Google News)",
+   "time": "10 Dec 23:52",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlZLVVpTbXJQNkU0djNHYXhjb1dja252MGs2ZlNfUDdXcHpobVluU1p4ZjM4anc5SVJPclRFeHdmQk5kMkc4Ti1wREhyODU2bkJBdWtPNWY5RjdIcHdqYUNYX3ppem13TVBBVnRFX0V3T3dhV1hNOU1Kd1QxdHFJOHFEeFo1SHZNRzh2czdUOXpzdjZOVjh3djJBb0hsVmd3Z25YSUtuZGVmMGkzNnZ5Q0ZOdEVldm5xY1lieHlR0gHGAUFVX3lxTFBkejAwR2hkQTB1aFB2dlBfc3BiYnlOcm9JbEc2bjdYWEJkWER3eDhILUEzU1pXSHFKY0UxV0YzUWRZaGdGVWZjQ3Fqa01zcW9lc3YyR0gyNUt0YXlSd21xZ0pGS2l6b3RWd2IzdG45MHdIdHRXZEY1dWpLOWJQZ3lxelpBTG11TGw3N2U2UU5DN2JsUVp5Rjk2RnY5ZGVYZjkwX1VDbHhpMFRzeEhZZXlqa25ZdFh4MVNKYmlibC1RdE5uMGZVdw?oc=5"
+  },
+  {
    "#": 6,
-   "impact": 1.207,
-   "sentiment": "🟡 Two-way",
-   "stocks": "COALINDIA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis",
-   "summary": "Blackstone is looking to sell up to 17.4 million shares, or a 9.5 per cent stake, in the Mphasis through a block deal worth around ₹4,159 crore.",
-   "why": "Two-way for COALINDIA (block/stake deal, contract win); reported by 2 sources.",
-   "sources": "Business Standard Markets, Business Standard (via Google News)",
-   "time": "10 Dec 08:02",
-   "url": "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html"
+   "impact": 0.941,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market, OMCs",
+   "type": "macro",
+   "headline": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
+   "sources": "Reuters (via Google News)",
+   "time": "10 Dec 22:10",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
   },
   {
    "#": 7,
-   "impact": 0.989,
+   "impact": 0.874,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market, OMCs",
@@ -131,35 +131,7 @@
   },
   {
    "#": 8,
-   "impact": 0.976,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
-   "summary": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "10 Dec 18:58",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html"
-  },
-  {
-   "#": 9,
-   "impact": 0.96,
-   "sentiment": "🟡 Two-way",
-   "stocks": "SAIL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "India’s SAIL Shares Drop as Government Announces Stake Sale",
-   "summary": "India’s SAIL Shares Drop as Government Announces Stake Sale",
-   "why": "Two-way for SAIL (block/stake deal); reported by 4 sources.",
-   "sources": "Bloomberg (via Google News), Sarkaritel.com (via Google News), Multibagg AI (via Google News), Kalinga TV (via Google News)",
-   "time": "10 Dec 17:26",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMURmMzBhUzhzeU01cG91VlNENVVUUGRLSGdzdXVRckxXMC00WkpLbDQtZ1YxekhoMkljUk5vZXFWNjRxMHZwbWk1ZXhuYXU0RmRVTVBJc0JBeDJELUxaakl4VV9naTBXVHJkdWpaVjc2WWdJQ29faG1zbm54eTVSMUU0Tkk1eVRXNWVaem5hMFVnU0RVWElsUU5ndGpmeVpVeEVxaXlmVkJmRXdWUWgw?oc=5"
-  },
-  {
-   "#": 10,
-   "impact": 0.95,
+   "impact": 0.863,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -172,8 +144,8 @@
    "url": "https://www.thehindubusinessline.com/markets/d-street-pares-gains-amid-us-fed-rate-hike-and-it-stocks-slide-nse-mcap-crosses-6-lakh-crore/article71798721.ece"
   },
   {
-   "#": 11,
-   "impact": 0.94,
+   "#": 9,
+   "impact": 0.828,
    "sentiment": "🟡 Two-way",
    "stocks": "BSE",
    "sectors": "—",
@@ -186,36 +158,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms"
   },
   {
-   "#": 12,
-   "impact": 0.924,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market, OMCs",
-   "type": "macro",
-   "headline": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-   "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
-   "sources": "Reuters (via Google News)",
-   "time": "10 Dec 18:19",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
-  },
-  {
-   "#": 13,
-   "impact": 0.91,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Gold, silver extend losses as Fed raises rates, signals further hikes",
-   "summary": "Analysts see limited downside despite firm dollar and hawkish rate signals",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish); reported by 2 sources.",
-   "sources": "Business Standard Markets, Business Standard (via Google News)",
-   "time": "10 Dec 22:49",
-   "url": "https://www.business-standard.com/markets/news/gold-silver-extend-losses-as-fed-raises-rates-signals-further-hikes-126121001177_1.html"
-  },
-  {
-   "#": 14,
-   "impact": 0.904,
+   "#": 10,
+   "impact": 0.82,
    "sentiment": "🟡 Two-way",
    "stocks": "SAIL",
    "sectors": "—",
@@ -228,8 +172,8 @@
    "url": "https://www.business-standard.com/markets/news/sail-shares-tank-5-as-govt-s-4-279-crore-ofs-kicks-off-should-you-apply-126121000274_1.html"
   },
   {
-   "#": 15,
-   "impact": 0.833,
+   "#": 11,
+   "impact": 0.73,
    "sentiment": "🟡 Two-way",
    "stocks": "ARIS",
    "sectors": "—",
@@ -242,36 +186,22 @@
    "url": "https://nsearchives.nseindia.in/corporate/ARISINFRA2024_10122026220552_Reg_30_Acquisition_Final.pdf"
   },
   {
-   "#": 16,
-   "impact": 0.8,
-   "sentiment": "🟢 Bullish",
-   "stocks": "HAL",
+   "#": 12,
+   "impact": 0.723,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SAIL",
    "sectors": "—",
    "type": "news",
-   "headline": "HAL share price jumps 5% to 52-week high after ₹650-crore defence contract, stock up 32% in 6 months | What lies ahead",
-   "summary": "HAL shares rose 5% to a 52-week high after the Defence Ministry awarded the company a ₹650-crore contract to upgrade electro-optical and infrared systems on 32 Coast Guard Dornier aircraft.",
-   "why": "Bullish for HAL (momentum high, broker upgrade).",
-   "sources": "Mint Markets",
-   "time": "10 Dec 10:41",
-   "url": "https://www.livemint.com/market/hal-share-price-jumps-5-to-52-week-high-after-rs-650-crore-defence-contract-stock-up-32-in-6-months-what-lies-ahead-11796877400423.html"
+   "headline": "India’s SAIL Shares Drop as Government Announces Stake Sale",
+   "summary": "India’s SAIL Shares Drop as Government Announces Stake Sale",
+   "why": "Two-way for SAIL (block/stake deal); reported by 3 sources.",
+   "sources": "Bloomberg (via Google News), Sarkaritel.com (via Google News), Multibagg AI (via Google News)",
+   "time": "10 Dec 17:26",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMURmMzBhUzhzeU01cG91VlNENVVUUGRLSGdzdXVRckxXMC00WkpLbDQtZ1YxekhoMkljUk5vZXFWNjRxMHZwbWk1ZXhuYXU0RmRVTVBJc0JBeDJELUxaakl4VV9naTBXVHJkdWpaVjc2WWdJQ29faG1zbm54eTVSMUU0Tkk1eVRXNWVaem5hMFVnU0RVWElsUU5ndGpmeVpVeEVxaXlmVkJmRXdWUWgw?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.765,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BOSCHLTD",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy?",
-   "summary": "Bosch stock split and bonus record date: Bosch shares on Thursday hit a record high but retreated to close in the red at ₹56,820. Bosh has set December 23 as the record for stock split and bonus issue.&nbsp;",
-   "why": "Bullish for BOSCHLTD (shareholder payout, momentum high).",
-   "sources": "Mint Markets",
-   "time": "10 Dec 16:33",
-   "url": "https://www.livemint.com/market/stock-market-news/bonus-stock-split-bound-bosch-shares-retrace-after-hitting-a-new-peak-ahead-of-record-date-should-you-buy-11796899752613.html"
-  },
-  {
-   "#": 18,
-   "impact": 0.765,
+   "#": 13,
+   "impact": 0.702,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters), Importers, IT, Metals, Broad market",
@@ -284,8 +214,22 @@
    "url": "https://www.livemint.com/market/rupee-gains-bond-rally-fades-as-markets-weigh-us-fed-s-hawkish-signals-11796881128976.html"
   },
   {
-   "#": 19,
-   "impact": 0.753,
+   "#": 14,
+   "impact": 0.687,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BOSCHLTD",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy?",
+   "summary": "Bosch stock split and bonus record date: Bosch shares on Thursday hit a record high but retreated to close in the red at ₹56,820. Bosh has set December 23 as the record for stock split and bonus issue.&nbsp;",
+   "why": "Bullish for BOSCHLTD (shareholder payout, momentum high).",
+   "sources": "Mint Markets",
+   "time": "10 Dec 16:33",
+   "url": "https://www.livemint.com/market/stock-market-news/bonus-stock-split-bound-bosch-shares-retrace-after-hitting-a-new-peak-ahead-of-record-date-should-you-buy-11796899752613.html"
+  },
+  {
+   "#": 15,
+   "impact": 0.674,
    "sentiment": "🟡 Two-way",
    "stocks": "BANKINDIA, CONTROLPR",
    "sectors": "—",
@@ -298,8 +242,22 @@
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171"
   },
   {
-   "#": 20,
-   "impact": 0.702,
+   "#": 16,
+   "impact": 0.667,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
+   "summary": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Mint Markets",
+   "time": "10 Dec 18:58",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html"
+  },
+  {
+   "#": 17,
+   "impact": 0.622,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -312,22 +270,50 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVF9lUzRzZEZXd1Z3M1laUTRpNjAtMXRDNUtnbm1CUEREbEVobmdtQXdCa3BrYWZfaDFKek1UVzM5UWNwMGhLa1JjblBrN0lZWEV5dGRpOFd3MUxOQlV3U0R2TEVCeTc4LUF5Q25QdlV5X08yTG13QTBBWnpFc1JrVmdzY21GRGRBZHJQV094aS1Db0tJeHJEdjNFcEhrZ29zcnFJUURqZUlHU2F2anfSAbMBQVVfeXFMTWU1YlRha1RpdXB5X2RfWXpSYUZyM2UtWkpkODgza3lWSXBSNlhtclFyanZFcnVHbmY3Mzk3VGNVVW9lUDhZTlNSa2psVWVoUG9TV1JvRUdTMVk4TGdrR0ZoVDh1NUNkVDE5U09aSXZNeFZJT3R2VFVUZVJIWlZ2dkNKaG5mUmFjMDhWd0JtRENFdm5VWkpVb2xsaG1VMFlCLXRFM1dId05PczJla19XbzJad2c?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.675,
+   "#": 18,
+   "impact": 0.612,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "IT, Metals, Broad market, OMCs",
+   "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
-   "summary": "Investors welcomed the positive tone of Federal Reserve Chair Kevin Warsh after the recent interest-rate hike. This led to a surge in tech stocks, notably Nvidia Corp., which gained ground after releasing its latest earnings.",
-   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "10 Dec 06:25",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms"
+   "headline": "Gold, silver extend losses as Fed raises rates, signals further hikes",
+   "summary": "Analysts see limited downside despite firm dollar and hawkish rate signals",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "Business Standard Markets",
+   "time": "10 Dec 22:49",
+   "url": "https://www.business-standard.com/markets/news/gold-silver-extend-losses-as-fed-raises-rates-signals-further-hikes-126121001177_1.html"
   },
   {
-   "#": 22,
-   "impact": 0.662,
+   "#": 19,
+   "impact": 0.604,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+   "summary": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish); reported by 2 sources.",
+   "sources": "Bloomberg (via Google News), Yahoo Finance (via Google News)",
+   "time": "11 Dec 00:55",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
+  },
+  {
+   "#": 20,
+   "impact": 0.598,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "Crude Oil Prices Expected to Ease in 2027",
+   "summary": "Crude Oil Prices Expected to Ease in 2027",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "WSJ (via Google News)",
+   "time": "11 Dec 01:37",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn?oc=5"
+  },
+  {
+   "#": 21,
+   "impact": 0.593,
    "sentiment": "🔴 Bearish",
    "stocks": "BSE",
    "sectors": "—",
@@ -340,8 +326,22 @@
    "url": "https://www.livemint.com/companies/news/spicejet-seeks-195-million-govt-bailout-through-loans-tax-refunds-as-crisis-deepens-flights-suspended-till-17-dec-11796898569991.html"
   },
   {
+   "#": 22,
+   "impact": 0.573,
+   "sentiment": "🟢 Bullish",
+   "stocks": "NUVAMA",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
+   "summary": "Nuvama identifies 11 stocks that could offer dividend yields of over 3.5% in FY28, backed by low business cyclicality, improving free cash flow and ongoing capital expenditure cycles.",
+   "why": "Bullish for NUVAMA (shareholder payout); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "10 Dec 10:33",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms"
+  },
+  {
    "#": 23,
-   "impact": 0.634,
+   "impact": 0.567,
    "sentiment": "🟡 Two-way",
    "stocks": "MPHASIS",
    "sectors": "—",
@@ -355,21 +355,7 @@
   },
   {
    "#": 24,
-   "impact": 0.628,
-   "sentiment": "🟡 Two-way",
-   "stocks": "TVSMOTOR",
-   "sectors": "—",
-   "type": "news",
-   "headline": "TVS Motor enters Grand Prix racing, buys 50% stake in REDS for €1.2 mn",
-   "summary": "The acquisition makes TVS Motor the only Indian manufacturer to compete in the Moto2 World Championship, with the team set to race as TVS REDS Racing from the 2027 season",
-   "why": "Two-way for TVSMOTOR (M&A).",
-   "sources": "Business Standard Companies",
-   "time": "10 Dec 20:08",
-   "url": "https://www.business-standard.com/companies/news/tvs-motor-enters-grand-prix-racing-buys-50-stake-in-reds-for-1-2-mn-126121001284_1.html"
-  },
-  {
-   "#": 25,
-   "impact": 0.626,
+   "impact": 0.562,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -380,6 +366,20 @@
    "sources": "Multibagg AI (via Google News)",
    "time": "10 Dec 16:30",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnhGSDRLRk14WUxmSlRQbXQyeGo5Zm5WaGRxSUNJVzIzM1R6bXFFMGdONERmRV9DN2d6Mms2cWo3c19HeDc2OWxqTm55aXN3RWZiLTdEc2V5aGdoSWJuMmtaaFh2amE0c1hUdi1mUGwwQzBWMHB5V0FMWFhlNFlRY01RUms3ZlpaMm9oZVFvS3BzbjJpREZnVlMxbEk3d0N1?oc=5"
+  },
+  {
+   "#": 25,
+   "impact": 0.555,
+   "sentiment": "🟡 Two-way",
+   "stocks": "TVSMOTOR",
+   "sectors": "—",
+   "type": "news",
+   "headline": "TVS Motor enters Grand Prix racing, buys 50% stake in REDS for €1.2 mn",
+   "summary": "The acquisition makes TVS Motor the only Indian manufacturer to compete in the Moto2 World Championship, with the team set to race as TVS REDS Racing from the 2027 season",
+   "why": "Two-way for TVSMOTOR (M&A).",
+   "sources": "Business Standard Companies",
+   "time": "10 Dec 20:08",
+   "url": "https://www.business-standard.com/companies/news/tvs-motor-enters-grand-prix-racing-buys-50-stake-in-reds-for-1-2-mn-126121001284_1.html"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "ok",
-   "items": 4
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Business",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Results",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Mint Markets",
@@ -461,7 +461,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 8
+   "items": 10
   },
   {
    "source": "BSE filings",
