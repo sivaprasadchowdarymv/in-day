@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T22:38:47.474683+05:30",
- "generated_ist": "Fri 11 Dec 2026, 22:38 IST",
+ "generated_at": "2026-12-12T00:53:28.217884+05:30",
+ "generated_ist": "Sat 12 Dec 2026, 00:53 IST",
  "brief": {
-  "bullish": 29,
-  "bearish": 23,
-  "news_tone": 0.12,
+  "bullish": 28,
+  "bearish": 24,
+  "news_tone": 0.08,
   "top_positive": [
    "RAILTEL",
    "SWIGGY",
@@ -14,26 +14,26 @@
    "BOSCHLTD"
   ],
   "top_negative": [
-   "BANKINDIA",
-   "CONSOFINVT",
-   "CLEDUCATE",
+   "SOUTHBANK",
    "TITAN",
    "KALYANKJIL",
-   "PCJEWELLER"
+   "PCJEWELLER",
+   "LALITHAA",
+   "BSE"
   ],
   "macro_themes": [
    "Fed hawkish",
-   "geopolitical risk",
    "crude down",
+   "geopolitical risk",
    "rupee strong",
-   "red flag",
-   "regulatory curb"
+   "negative open cue",
+   "tariff / sanctions risk"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 3.392,
+   "impact": 3.156,
    "sentiment": "🟢 Bullish",
    "stocks": "RAILTEL",
    "sectors": "—",
@@ -41,27 +41,13 @@
    "headline": "RailTel wins ₹525 crore order to maintain Indian Navy communication network",
    "summary": "The three-year annual maintenance contract awarded to RailTel covers the Indian Navy's IP-MPLS and captive satellite communication network and will be executed by December 17, 2029",
    "why": "Bullish for RAILTEL (order win, power-cost saving); reported by 6 sources.",
-   "sources": "Business Standard Companies, HDFC Sky (via Google News), TradingView (via Google News), Howl.Link (via Google News), Dalal Street Investment Journal (via Google News), PSU Connect (via Google News)",
+   "sources": "Business Standard Companies, HDFC Sky (via Google News), Howl.Link (via Google News), TradingView (via Google News), Dalal Street Investment Journal (via Google News), PSU Connect News (via Google News)",
    "time": "11 Dec 15:14",
    "url": "https://www.business-standard.com/companies/news/railtel-wins-525-crore-order-to-maintain-indian-navy-communication-network-126121100462_1.html"
   },
   {
    "#": 2,
-   "impact": 3.092,
-   "sentiment": "🔴 Bearish",
-   "stocks": "BANKINDIA, CONSOFINVT",
-   "sectors": "Affected financials",
-   "type": "macro",
-   "headline": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
-   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions…",
-   "why": "Bearish for BANKINDIA, CONSOFINVT (red flag, regulatory curb).",
-   "sources": "RBI Press Releases",
-   "time": "11 Dec 17:35",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181"
-  },
-  {
-   "#": 3,
-   "impact": 1.442,
+   "impact": 1.339,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Importers",
@@ -74,8 +60,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms"
   },
   {
-   "#": 4,
-   "impact": 0.805,
+   "#": 3,
+   "impact": 0.744,
    "sentiment": "🟢 Bullish",
    "stocks": "EICHERMOT",
    "sectors": "—",
@@ -88,8 +74,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms"
   },
   {
-   "#": 5,
-   "impact": 0.739,
+   "#": 4,
+   "impact": 0.692,
    "sentiment": "🟡 Two-way",
    "stocks": "KWIL",
    "sectors": "—",
@@ -102,8 +88,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/kwality-wall-share-price-jumps-6-on-go-zero-acquisition-buzz-stock-surges-20-in-6-months-what-lies-ahead-11796974877821.html"
   },
   {
-   "#": 6,
-   "impact": 0.689,
+   "#": 5,
+   "impact": 0.647,
    "sentiment": "🟢 Bullish",
    "stocks": "SWIGGY",
    "sectors": "—",
@@ -116,36 +102,50 @@
    "url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html"
   },
   {
+   "#": 6,
+   "impact": 0.595,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
+   "summary": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "BNN Bloomberg (via Google News)",
+   "time": "11 Dec 23:31",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWxPOUU3NXcyOVRLTXJJS3o5ZlM3N3RGMEthb1FzRkN4Nm9XYW5kR1FsVWtzTks5M2JlZGRVYUw4d3RQRjQxci1lY0ZncmJoczk2dnhUT3lMUU5KZFVVdkhUMFl0ak1ON0x1ZWI5N1VxSXJBTzFKY3poWHR5QUVVNE1QR292WVdKX2pyMzNRNFNsUFZrRFk3RmdDOU00bUVYY3hWSVZSeGN3NjU2MUt1MGtOR1RxS2Vna09YdTIyUlJZWG5IekVNZDhRR2p5b2ZfVktoYzNR?oc=5"
+  },
+  {
    "#": 7,
-   "impact": 0.648,
-   "sentiment": "🟡 Two-way",
-   "stocks": "SAIL",
+   "impact": 0.592,
+   "sentiment": "🔴 Bearish",
+   "stocks": "SOUTHBANK",
    "sectors": "—",
-   "type": "news",
-   "headline": "SAIL OFS for retail investors opens today, should you subscribe? Experts answer",
-   "summary": "SAIL OFS for retail investors opens today, should you subscribe? Experts answer",
-   "why": "Two-way for SAIL (expansion, block/stake deal).",
-   "sources": "Livemint (via Google News)",
-   "time": "11 Dec 08:47",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSzlhYldfeDJTVXhUUlFKU1ZVa05lZ0F1WlYta3UxSi1tSE5DRFFtNXg5d0puYXhrOVh0YllJeUMweXdacTFYYWoxVWhJTXdoc2d2Q0F3bDNwSnExS3lDYXQzbnZNR284alRDcU1DOFI0c285SEJsOTA3eXRaUHo0aXVzbGltZHo4OVhUMkZiSU45X0tQNWhBcGd1ekNETFg5YzFlRFRIRjVlSy1Ec25ITHQwSXlmZ0Z3eFo3RU5qdmVwa0doN1c4SkNySEVkMEQ1MHlrWHRFVXVvR09ieFFURNIB5gFBVV95cUxNeDZlczhBaVA2b3llVmEzejNCNVlmanRUOEFxT2VpMTFFWm9qeFg0UE1rS1JDZDJpTjc1Nmg3VDcwZDR5bFozNmQ0bE5YTElobXhXYk1MTWUzMklWYzNzM281czg2Z2VveHFOcXp4UDNxQmRGeXdjNnJaUVZTRy1DbWk0c1FGUjJ4VG1udzlUa3ZiczRfSGJ6UDdvc0h4SWZuNUphbGZJVGdCdExoR2pEdVlmb3JlRWdvaURoUUJKVUs0VEprcDAtVkhPYkxkQnFtTVFIWEJ3UUV0VEV6UzJ0QmRJSGdRQQ?oc=5"
+   "type": "filing",
+   "headline": "The South Indian Bank Limited: Resignation of Director/KMP/SMP",
+   "summary": "The South Indian Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "why": "Bearish for SOUTHBANK (board change).",
+   "sources": "NSE filing",
+   "time": "11 Dec 22:15",
+   "url": "https://nsearchives.nseindia.in/corporate/SOUTHBANK_ROID_105862_KMP_Doc.zip"
   },
   {
    "#": 8,
-   "impact": 0.643,
+   "impact": 0.589,
    "sentiment": "🔴 Bearish",
-   "stocks": "CLEDUCATE",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "CL Educate Limited: Resignation",
-   "summary": "CL Educate Limited has informed the Exchange regarding Resignation of Mr. Arjun Wadhwa as Chief Financial Officer of the company w.e.f. December 15, 2026.",
-   "why": "Bearish for CLEDUCATE (board change).",
-   "sources": "NSE filing",
-   "time": "11 Dec 22:02",
-   "url": "https://nsearchives.nseindia.in/corporate/CLEDUCATE_11122026215101_CL_Educate_CFO_Resignation-sd.pdf"
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Real estate emerges as a relatively stable investment in volatile 2026; premium housing, offices and warehousing drive growth: ANAROCK",
+   "summary": "Indian real estate recorded 7-8% residential price appreciation in 2026, supported by premium housing, Grade A office leasing and warehousing demand.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "ET Markets",
+   "time": "11 Dec 12:53",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/real-estate-emerges-as-a-relatively-stable-investment-in-volatile-2026-premium-housing-offices-and-warehousing-drive-growth-anarock/articleshow/136646532.cms"
   },
   {
    "#": 9,
-   "impact": 0.64,
+   "impact": 0.588,
    "sentiment": "🟡 Two-way",
    "stocks": "SUNPHARMA",
    "sectors": "—",
@@ -159,21 +159,7 @@
   },
   {
    "#": 10,
-   "impact": 0.629,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Real estate emerges as a relatively stable investment in volatile 2026; premium housing, offices and warehousing drive growth: ANAROCK",
-   "summary": "Indian real estate recorded 7-8% residential price appreciation in 2026, supported by premium housing, Grade A office leasing and warehousing demand.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "11 Dec 12:53",
-   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/real-estate-emerges-as-a-relatively-stable-investment-in-volatile-2026-premium-housing-offices-and-warehousing-drive-growth-anarock/articleshow/136646532.cms"
-  },
-  {
-   "#": 11,
-   "impact": 0.622,
+   "impact": 0.577,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -186,8 +172,22 @@
    "url": "https://www.business-standard.com/companies/news/world-s-top-selling-whisky-is-indian-but-now-it-s-caught-in-uk-tariff-row-126121100716_1.html"
   },
   {
+   "#": 11,
+   "impact": 0.557,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "US stocks bounce back as oil prices tumble",
+   "summary": "US stocks bounce back as oil prices tumble",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "Reuters (via Google News)",
+   "time": "11 Dec 21:53",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
+  },
+  {
    "#": 12,
-   "impact": 0.597,
+   "impact": 0.546,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -201,21 +201,7 @@
   },
   {
    "#": 13,
-   "impact": 0.574,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
-   "type": "macro",
-   "headline": "U.S. stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
-   "summary": "U.S. stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
-   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
-   "sources": "BNN Bloomberg (via Google News)",
-   "time": "11 Dec 20:23",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWxPOUU3NXcyOVRLTXJJS3o5ZlM3N3RGMEthb1FzRkN4Nm9XYW5kR1FsVWtzTks5M2JlZGRVYUw4d3RQRjQxci1lY0ZncmJoczk2dnhUT3lMUU5KZFVVdkhUMFl0ak1ON0x1ZWI5N1VxSXJBTzFKY3poWHR5QUVVNE1QR292WVdKX2pyMzNRNFNsUFZrRFk3RmdDOU00bUVYY3hWSVZSeGN3NjU2MUt1MGtOR1RxS2Vna09YdTIyUlJZWG5IekVNZDhRR2p5b2ZfVktoYzNR?oc=5"
-  },
-  {
-   "#": 14,
-   "impact": 0.563,
+   "impact": 0.524,
    "sentiment": "🟢 Bullish",
    "stocks": "NAVINFLUOR",
    "sectors": "—",
@@ -228,8 +214,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html"
   },
   {
-   "#": 15,
-   "impact": 0.556,
+   "#": 14,
+   "impact": 0.511,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -238,40 +224,12 @@
    "summary": "Daily round-up: Indian polymer prices fall across major markets; crude drops sharply amid surplus concerns",
    "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
    "sources": "BigMint (via Google News)",
-   "time": "11 Dec 19:37",
+   "time": "11 Dec 19:36",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY1E0V2hTN2R2U3BpVGtrRFdfUXE2MWJXSWlJaXBPVS02cEVaRE96XzRsSjQ4c2tWQnk0X212MXVnSy1PTE1Qa1d0R0h6UkxwUnI2ZU9RaUJwb1NGNlZncmZGTFhXZEJTOXdnM0k3VEZ4YzFKYW03ZDE1X3lVNDNCbXB5VldtaGxVNTNKZUsySTdiZUtUV1R4SVg2TDZFejlxZzJuajE2S28tTXc3aVNheU1tLVJILXNONTZ1Wk1yMHpWWVhDTUtiRHRPQ09PTXBWZWswY0lqcEF5RHl4T3FRNnRrQy0?oc=5"
   },
   {
-   "#": 16,
-   "impact": 0.543,
-   "sentiment": "🟢 Bullish",
-   "stocks": "JNPR",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Juniper Green Energy Limited: Bagging/Receiving of orders/contracts",
-   "summary": "Juniper Green Energy Limited has informed the Exchange about execution of Power Purchase Agreement with Gujarat Urja Vikas Nigam Limited",
-   "why": "Bullish for JNPR (power-cost saving).",
-   "sources": "NSE filing",
-   "time": "11 Dec 22:20",
-   "url": "https://nsearchives.nseindia.in/corporate/JGEL2025_11122026222008_2026_12_11_Regulation_30_JGEL_GUVNL_PPA_Gamma_2.pdf"
-  },
-  {
-   "#": 17,
-   "impact": 0.542,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
-   "summary": "Major US equity indices have surrendered much of their gains for the year so far, even as Indian markets have staged a recovery from their March lows following the start of West Asia war",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
-   "sources": "Business Standard Markets, Business Standard (via Google News)",
-   "time": "11 Dec 20:49",
-   "url": "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html"
-  },
-  {
-   "#": 18,
-   "impact": 0.532,
+   "#": 15,
+   "impact": 0.497,
    "sentiment": "🟢 Bullish",
    "stocks": "BOSCHLTD, SHREEJISPG",
    "sectors": "—",
@@ -284,8 +242,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html"
   },
   {
-   "#": 19,
-   "impact": 0.521,
+   "#": 16,
+   "impact": 0.497,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
+   "summary": "Major US equity indices have surrendered much of their gains for the year so far, even as Indian markets have staged a recovery from their March lows following the start of West Asia war",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
+   "sources": "Business Standard Markets, Business Standard (via Google News)",
+   "time": "11 Dec 20:49",
+   "url": "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html"
+  },
+  {
+   "#": 17,
+   "impact": 0.495,
+   "sentiment": "🟢 Bullish",
+   "stocks": "JNPR",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Juniper Green Energy Limited: Bagging/Receiving of orders/contracts",
+   "summary": "Juniper Green Energy Limited has informed the Exchange about execution of Power Purchase Agreement with Gujarat Urja Vikas Nigam Limited",
+   "why": "Bullish for JNPR (power-cost saving).",
+   "sources": "NSE filing",
+   "time": "11 Dec 22:20",
+   "url": "https://nsearchives.nseindia.in/corporate/JGEL2025_11122026222008_2026_12_11_Regulation_30_JGEL_GUVNL_PPA_Gamma_2.pdf"
+  },
+  {
+   "#": 18,
+   "impact": 0.488,
    "sentiment": "🟢 Bullish",
    "stocks": "GALAXYSURF",
    "sectors": "—",
@@ -298,8 +284,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/15-stock-split-bonanza-midcap-chemical-stock-announces-first-ever-split-should-you-buy-record-date-yet-to-be-declared-11796970223327.html"
   },
   {
-   "#": 20,
-   "impact": 0.516,
+   "#": 19,
+   "impact": 0.487,
    "sentiment": "🟡 Two-way",
    "stocks": "BANKINDIA",
    "sectors": "—",
@@ -312,8 +298,8 @@
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms"
   },
   {
-   "#": 21,
-   "impact": 0.507,
+   "#": 20,
+   "impact": 0.476,
    "sentiment": "🟢 Bullish",
    "stocks": "INDIGOPNTS",
    "sectors": "—",
@@ -326,8 +312,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/indigo-shares-close-to-52-week-high-despite-spicejet-crisis-is-airbus-expansion-behind-this-rally-target-stoploss-11796968442457.html"
   },
   {
-   "#": 22,
-   "impact": 0.497,
+   "#": 21,
+   "impact": 0.461,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -340,22 +326,22 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbmtsVlo1VE4yVUgxNmpUWHBDelJrajViOW1UaGJ5d1pDbnRSNUpQYVFZX0g3bHJ3NEMtNE4zWUdZeHRZcEpXRzZBdmVENWR2TjRlS1R1YWhjQlBpTkdJQjBCOTJlbDNKYjZ4eXphRjBCdERwb1VxN3BibVdDdHN1cXhiTVJxNzBuSTJoSHhzYTUzS004V0thSWh4X21GMzdkWEdUd0dldHZZbUJPX1VuMVl4cGg3b2pKY0EyWWt4UjBxeW9JSGhqcmJ3?oc=5"
   },
   {
-   "#": 23,
-   "impact": 0.488,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
-   "type": "macro",
-   "headline": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
-   "summary": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
-   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
-   "sources": "investingLive (via Google News)",
-   "time": "11 Dec 16:02",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnQ2UFJjZm83c2V4Vkpmd2pWNDlNcWNWdzcxNGg3ejJpTmVkZVV4QW5pMEE2NzhUeW41eUs5ZFpBb2RCdjlQTkdUZ1R5bVh4VTRpajk0NWg0MlZQRHJUZFFpdzd0QkhxVU11OWxRX3U3WTRLT1JKeGtNOEdrWEhaQzByZUhYU0R0SzVhQURlVkI1c0tRSC14aXBNSWs2V21QT1RJNDFlVThEejFoY2czUFBTb2R4WDlLWEIzYXJncVJyLUhhR2s4S2NmSUpzXzRxeFJLMU5ETjAwVnJm?oc=5"
+   "#": 22,
+   "impact": 0.455,
+   "sentiment": "🟡 Two-way",
+   "stocks": "MEESHO",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Goldman Sachs, others lap up Meesho shares worth ₹1,865 cr via block deals",
+   "summary": "A total of 7 crore shares, or a 1.51% stake in Bengaluru-based Meesho, change hands in transactions executed at an average price of ₹266.51 apiece",
+   "why": "Two-way for MEESHO (block/stake deal).",
+   "sources": "BusinessLine Markets",
+   "time": "11 Dec 11:37",
+   "url": "https://www.thehindubusinessline.com/markets/goldman-sachs-others-lap-up-meesho-shares-worth-1865-cr-via-block-deals/article71802903.ece"
   },
   {
-   "#": 24,
-   "impact": 0.487,
+   "#": 23,
+   "impact": 0.453,
    "sentiment": "🟡 Two-way",
    "stocks": "SAIL",
    "sectors": "—",
@@ -368,18 +354,32 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0RTaW5jeDZNTVNqd2FJVW5EX2xnZjh6elBvMFpaMVpjdzhMTnBVeGdOV29NLXlYZEdUQ0dmbDZHc1NXcnNOd0Z6bnA4bjBZTm1MejFEaGdybUV0UlFvTjJpeGFoblpiaWF5X3BQaC04UFNhS0ZsZkp0d2o0U0JYMkpXNEUxOWhrX3ZJclpRaGhSTzVLYlBDcEluSlhDa1p4cWc?oc=5"
   },
   {
+   "#": 24,
+   "impact": 0.453,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
+   "summary": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "investingLive (via Google News)",
+   "time": "11 Dec 16:02",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnQ2UFJjZm83c2V4Vkpmd2pWNDlNcWNWdzcxNGg3ejJpTmVkZVV4QW5pMEE2NzhUeW41eUs5ZFpBb2RCdjlQTkdUZ1R5bVh4VTRpajk0NWg0MlZQRHJUZFFpdzd0QkhxVU11OWxRX3U3WTRLT1JKeGtNOEdrWEhaQzByZUhYU0R0SzVhQURlVkI1c0tRSC14aXBNSWs2V21QT1RJNDFlVThEejFoY2czUFBTb2R4WDlLWEIzYXJncVJyLUhhR2s4S2NmSUpzXzRxeFJLMU5ETjAwVnJm?oc=5"
+  },
+  {
    "#": 25,
-   "impact": 0.485,
-   "sentiment": "🟡 Two-way",
-   "stocks": "MEESHO",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Goldman Sachs, others lap up Meesho shares worth ₹1,865 cr via block deals",
-   "summary": "A total of 7 crore shares, or a 1.51% stake in Bengaluru-based Meesho, change hands in transactions executed at an average price of ₹266.51 apiece",
-   "why": "Two-way for MEESHO (block/stake deal).",
-   "sources": "BusinessLine Markets",
-   "time": "11 Dec 11:37",
-   "url": "https://www.thehindubusinessline.com/markets/goldman-sachs-others-lap-up-meesho-shares-worth-1865-cr-via-block-deals/article71802903.ece"
+   "impact": 0.445,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "How Fed chairman Warsh is viewing financial risk",
+   "summary": "How Fed chairman Warsh is viewing financial risk",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Axios (via Google News)",
+   "time": "11 Dec 15:28",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UNWtLQnNuY1JUeGs5RG1RZzE0WVdidmgzMDRyZjljbzlMWlQ3OGY0ZzRNMWk4Q0lBbExYcEptZ09BRlNRbzVyaWI5bGRmODZ6d3k0QmdsTTNVOWExZjJ1MzBRVjVzcnV3M2I2UXpPN0ZPTHp2dU1YenBMbw?oc=5"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "ok",
-   "items": 4
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Business",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Results",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Mint Markets",
@@ -451,7 +451,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 57
+   "items": 56
   },
   {
    "source": "Google News · Global cues",
@@ -461,7 +461,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 18
+   "items": 17
   },
   {
    "source": "BSE filings",
