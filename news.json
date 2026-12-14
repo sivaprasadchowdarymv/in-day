@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-14T21:51:57.190476+05:30",
- "generated_ist": "Mon 14 Dec 2026, 21:51 IST",
+ "generated_at": "2026-12-15T00:29:26.044849+05:30",
+ "generated_ist": "Tue 15 Dec 2026, 00:29 IST",
  "brief": {
-  "bullish": 22,
-  "bearish": 30,
-  "news_tone": -0.15,
+  "bullish": 20,
+  "bearish": 31,
+  "news_tone": -0.22,
   "top_positive": [
    "PACEDIGITK",
    "SAIL",
    "ICICILIFE",
-   "AGARIND",
-   "VAML",
-   "ENDURANCE"
+   "MOTILALOFS",
+   "ENDURANCE",
+   "GOKEX"
   ],
   "top_negative": [
    "OFSS",
@@ -33,7 +33,7 @@
  "news": [
   {
    "#": 1,
-   "impact": 2.834,
+   "impact": 2.861,
    "sentiment": "🟢 Bullish",
    "stocks": "PACEDIGITK",
    "sectors": "—",
@@ -42,12 +42,12 @@
    "summary": "The project will be developed at Telangana's Choutuppal through the EPC route and will include 15 years of comprehensive operation and maintenance",
    "why": "Bullish for PACEDIGITK (order win); reported by 5 sources.",
    "sources": "Business Standard Companies, HDFC Sky (via Google News), CNBC TV18 (via Google News), Dailyhunt (via Google News), Free Press Journal (via Google News)",
-   "time": "14 Dec 15:43",
+   "time": "14 Dec 18:37",
    "url": "https://www.business-standard.com/companies/news/pace-digitek-bags-1-074-crore-order-from-coal-india-for-bess-project-126121400420_1.html"
   },
   {
    "#": 2,
-   "impact": 1.352,
+   "impact": 1.232,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -61,7 +61,7 @@
   },
   {
    "#": 3,
-   "impact": 1.07,
+   "impact": 0.998,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
@@ -75,7 +75,7 @@
   },
   {
    "#": 4,
-   "impact": 1.067,
+   "impact": 0.974,
    "sentiment": "🟢 Bullish",
    "stocks": "SAIL, ICICILIFE",
    "sectors": "—",
@@ -89,7 +89,7 @@
   },
   {
    "#": 5,
-   "impact": 0.986,
+   "impact": 0.911,
    "sentiment": "🟡 Two-way",
    "stocks": "SUNPHARMA",
    "sectors": "—",
@@ -103,7 +103,21 @@
   },
   {
    "#": 6,
-   "impact": 0.923,
+   "impact": 0.91,
+   "sentiment": "🟢 Bullish",
+   "stocks": "MOTILALOFS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "35% upside potential! Motilal Oswal initiates coverage on newly listed stock with ₹2,550 target; should you buy?",
+   "summary": "Motilal Oswal initiated coverage of EAAA India Alternatives with a BUY rating and a ₹2,550 target, implying about 35% upside.",
+   "why": "Bullish for MOTILALOFS (broker upgrade, ESG/cert, equity dilution).",
+   "sources": "Mint Markets",
+   "time": "14 Dec 23:27",
+   "url": "https://www.livemint.com/market/stock-market-news/35-upside-potential-motilal-oswal-initiates-coverage-on-newly-listed-stock-with-rs-2-550-target-should-you-buy-11797266181252.html"
+  },
+  {
+   "#": 7,
+   "impact": 0.833,
    "sentiment": "🔴 Bearish",
    "stocks": "OFSS",
    "sectors": "—",
@@ -116,8 +130,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/oracle-stock-how-much-do-investors-need-to-earn-500-a-month-in-dividends-ahead-of-q2-earnings-stock-down-50-in-2026-11797257129787.html"
   },
   {
-   "#": 7,
-   "impact": 0.921,
+   "#": 8,
+   "impact": 0.833,
    "sentiment": "🟡 Two-way",
    "stocks": "ITC, HAPPSTMNDS",
    "sectors": "—",
@@ -125,13 +139,13 @@
    "headline": "ITC Infotech acquires 11% stake in Happiest Minds from promoters",
    "summary": "ITC Infotech acquires 11% stake in Happiest Minds from promoters",
    "why": "Two-way for ITC, HAPPSTMNDS (M&A); reported by 3 sources.",
-   "sources": "scanx.trade (via Google News), Kalkine India (via Google News), Multibagg AI (via Google News)",
+   "sources": "scanx.trade (via Google News), Multibagg AI (via Google News), Kalkine India (via Google News)",
    "time": "14 Dec 19:17",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnI4bFpueHNXNnFQN293TmtwVC1pN3JoWC1iQ2N0cnR0YVZKYlVVWmg4RXJka0w3NFVmUlNSRVVvamgwRkpmZ0hNQTBjTGZCSXhaeGs0NG9oMU1reFI4MmZNY3loWXJkVmg5bldfYmdJVUZ0TkZIOUVpay1XNVdxVW1DWnpCVzM0bnRNNXFYRFdDNFl2OVM2SXJfX3h1RkRucTFkVUpKVjFqNkNyRmJoa2VB?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.856,
+   "#": 9,
+   "impact": 0.781,
    "sentiment": "🟡 Two-way",
    "stocks": "SAIL",
    "sectors": "—",
@@ -144,8 +158,8 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaURDaXVVanFDVkx4WHVCRjFqNXYyZGp3Y3o0MXdTdU1BLWN3aGdfakRyNndRNkNMUVhCaWxJWkFKNklQTmpUaF9Rb2Z3bFQ3Z053aUtYdUpTTHo2dmNNSTI4enE2aXhFNnpvQ1BQb1Fqc2FmRUdXR1R3OGFiejFaQjdJM0dKN2pKT20yTngwQUQ5ZEM5ajhpSENxZE01ak1zWldiVEVySGg4OW9YR08w?oc=5"
   },
   {
-   "#": 9,
-   "impact": 0.822,
+   "#": 10,
+   "impact": 0.749,
    "sentiment": "🔴 Bearish",
    "stocks": "PIIND",
    "sectors": "—",
@@ -158,8 +172,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms"
   },
   {
-   "#": 10,
-   "impact": 0.812,
+   "#": 11,
+   "impact": 0.735,
    "sentiment": "🟡 Two-way",
    "stocks": "BIRLACORPN",
    "sectors": "—",
@@ -172,8 +186,22 @@
    "url": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html"
   },
   {
-   "#": 11,
-   "impact": 0.799,
+   "#": 12,
+   "impact": 0.73,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Billionaire Warren Buffetts will sets aside money for all the longtime employees at his HQ",
+   "summary": "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Mint Companies",
+   "time": "14 Dec 21:59",
+   "url": "https://www.livemint.com/companies/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq-11797265742845.html"
+  },
+  {
+   "#": 13,
+   "impact": 0.727,
    "sentiment": "🔴 Bearish",
    "stocks": "OFSS",
    "sectors": "Broad market, OMCs",
@@ -186,8 +214,8 @@
    "url": "https://www.livemint.com/companies/people/warren-buffett-s-sister-doris-lost-her-12m-fortune-in-1987-crash-why-oracle-of-omaha-refused-to-pay-her-2m-debt-11797248081536.html"
   },
   {
-   "#": 12,
-   "impact": 0.783,
+   "#": 14,
+   "impact": 0.717,
    "sentiment": "🔴 Bearish",
    "stocks": "GMRAIRPORT",
    "sectors": "—",
@@ -200,8 +228,8 @@
    "url": "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html"
   },
   {
-   "#": 13,
-   "impact": 0.752,
+   "#": 15,
+   "impact": 0.697,
    "sentiment": "🔴 Bearish",
    "stocks": "GERMAN",
    "sectors": "—",
@@ -214,22 +242,8 @@
    "url": "https://www.business-standard.com/companies/news/bombay-hc-upholds-1-4-bn-tax-demand-against-automaker-skoda-volkswagen-126121400344_1.html"
   },
   {
-   "#": 14,
-   "impact": 0.709,
-   "sentiment": "🟢 Bullish",
-   "stocks": "VAML, AGARIND",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Vedanta Aluminium shares jump 3%: Anil Agarwal's growth push puts stock in focus; what lies ahead? Check key levels",
-   "summary": "Vedanta Aluminium Metal shares rose over 3% on Monday as investors responded to plans to expand BALCO’s billet capacity to 12.5 lakh tonnes a year and strong quarterly results.",
-   "why": "Bullish for VAML, AGARIND (strong results); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "14 Dec 13:23",
-   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-price-rises-3-after-major-expansion-push-whats-driving-rally-check-analyst-views-key-levels-11797230752368.html"
-  },
-  {
-   "#": 15,
-   "impact": 0.699,
+   "#": 16,
+   "impact": 0.641,
    "sentiment": "🔴 Bearish",
    "stocks": "VEDL",
    "sectors": "—",
@@ -242,8 +256,8 @@
    "url": "https://www.livemint.com/companies/news/vedanta-faces-refinery-shutdown-risk-as-odisha-miner-opposes-bauxite-supply-11797239782252.html"
   },
   {
-   "#": 16,
-   "impact": 0.691,
+   "#": 17,
+   "impact": 0.639,
    "sentiment": "🟢 Bullish",
    "stocks": "ENDURANCE",
    "sectors": "—",
@@ -256,8 +270,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/endurance-technologies-share-price-zooms-12-nears-record-high-whats-driving-the-gains-and-should-you-buy-11797231318173.html"
   },
   {
-   "#": 17,
-   "impact": 0.627,
+   "#": 18,
+   "impact": 0.635,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SAIL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Steel Authority of India Limited stake falls to 58.04% after OFS",
+   "summary": "Steel Authority of India Limited stake falls to 58.04% after OFS",
+   "why": "Two-way for SAIL (block/stake deal); reported by 2 sources.",
+   "sources": "Multibagg AI (via Google News), PSU Connect (via Google News)",
+   "time": "14 Dec 17:27",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWg5YkQ5NHlReWtuMGxFbnZ5SjNkUFhWcGl4Wi1rZ21zbUJ1N1NRTC1UN1ZMcmtKby1HMk5ZVnZ5QzdPeDRvcjY4aE8xaHU0REZCczNPYl8zLWVYdWdfTkY3aUxsbWRHMlFkenRUSVVIeHFUek13bF9CMjU1cjJkSkl5ZlJUUXlBeE1tNS1ESFVZNko5VkJGdA?oc=5"
+  },
+  {
+   "#": 19,
+   "impact": 0.628,
+   "sentiment": "🟡 Two-way",
+   "stocks": "YATRA",
+   "sectors": "—",
+   "type": "news",
+   "headline": "ixigo to acquire 56% stake in Yatra Online for ₹960 crore; announces ₹449 crore open offer",
+   "summary": "ixigo to acquire 56% stake in Yatra Online for ₹960 crore; announces ₹449 crore open offer",
+   "why": "Two-way for YATRA (M&A).",
+   "sources": "IndiaIPO (via Google News)",
+   "time": "15 Dec 00:03",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajZXZHFRSVNSYVNIRlMzb3VZbHczUEQxZ1FzdFlUQ2dXWjducmFxVVpRT3dtUVpqQjR6YVdtdGNCUGRKRVJGYXRoQ3l0aElSUHpsd21TZTNneVJ2TWo0U1dlR2t4aXJjQkNycUpQWWlDbGZhazRzMTJTMDlPN0JDRzl0Y0poZEZOTnFJOG9UdlJkWm1uVW80THpBbjdSUUNKdmN0bkdmMG9BLTAyUDItNzZ6c1NfazV4OUFlVFdJOA?oc=5"
+  },
+  {
+   "#": 20,
+   "impact": 0.575,
    "sentiment": "🟡 Two-way",
    "stocks": "BSE",
    "sectors": "—",
@@ -270,8 +312,8 @@
    "url": "https://www.business-standard.com/companies/news/spicejet-appoints-new-auditor-moves-to-clear-pending-financial-results-126121400695_1.html"
   },
   {
-   "#": 18,
-   "impact": 0.626,
+   "#": 21,
+   "impact": 0.568,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -284,50 +326,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
   },
   {
-   "#": 19,
-   "impact": 0.62,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Turf Wars and Price Cuts Jolt Europe’s Patchy Market Plumbing",
-   "summary": "A tussle in stock and bond settlement is shaking up an industry that banks blame for excessive trading costs.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "14 Dec 11:37",
-   "url": "https://www.livemint.com/market/turf-wars-and-price-cuts-jolt-europe-s-patchy-market-plumbing-11797228453967.html"
-  },
-  {
-   "#": 20,
-   "impact": 0.581,
-   "sentiment": "🔴 Bearish",
-   "stocks": "DOLLAR",
-   "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
-   "type": "news",
-   "headline": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide",
-   "summary": "The US-Israel war on Iran upended 2026 forecasts for oil, gold and the dollar. Brent surged above expectations after disruptions to the Strait of Hormuz, while investors sought safety in the dollar.",
-   "why": "Bearish for DOLLAR (crude up, geopolitical risk); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "14 Dec 21:41",
-   "url": "https://www.livemint.com/market/commodities/oil-gold-vs-dollar-in-2026-how-the-iran-war-upended-forecasts-and-reshaped-global-markets-for-investors-worldwide-11797259886027.html"
-  },
-  {
-   "#": 21,
-   "impact": 0.578,
-   "sentiment": "🟢 Bullish",
-   "stocks": "GOKEX",
-   "sectors": "—",
-   "type": "news",
-   "headline": "26% up in 2026! Small-cap multibagger textile stock hits 52-week high on India-Canada trade deal | Check share returns",
-   "summary": "Small-cap multibagger stock: Gokaldas Exports shares surged nearly 9% in intraday trade on Monday, December 14, to hit a fresh 52-week high.",
-   "why": "Bullish for GOKEX (momentum high).",
-   "sources": "Mint Markets",
-   "time": "14 Dec 15:07",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-multibagger-textile-stock-gokaldas-exports-hits-52-week-high-on-india-canada-trade-deal-check-share-returns-11797239748242.html"
-  },
-  {
    "#": 22,
-   "impact": 0.576,
+   "impact": 0.531,
    "sentiment": "🟢 Bullish",
    "stocks": "PATANJALI",
    "sectors": "—",
@@ -341,7 +341,21 @@
   },
   {
    "#": 23,
-   "impact": 0.563,
+   "impact": 0.53,
+   "sentiment": "🟢 Bullish",
+   "stocks": "GOKEX",
+   "sectors": "—",
+   "type": "news",
+   "headline": "26% up in 2026! Small-cap multibagger textile stock hits 52-week high on India-Canada trade deal | Check share returns",
+   "summary": "Small-cap multibagger stock: Gokaldas Exports shares surged nearly 9% in intraday trade on Monday, December 14, to hit a fresh 52-week high.",
+   "why": "Bullish for GOKEX (momentum high).",
+   "sources": "Mint Markets",
+   "time": "14 Dec 15:07",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-multibagger-textile-stock-gokaldas-exports-hits-52-week-high-on-india-canada-trade-deal-check-share-returns-11797239748242.html"
+  },
+  {
+   "#": 24,
+   "impact": 0.528,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -354,32 +368,18 @@
    "url": "https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html"
   },
   {
-   "#": 24,
-   "impact": 0.561,
-   "sentiment": "🟢 Bullish",
-   "stocks": "MITTAL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Penny stock under Re 1: Reverse stock split after sub-division, check record date and other details; do you own?",
-   "summary": "Penny stock under 1: Mittal Life Style has announced the consolidation of shares. The company has set December 15 as the record date for reverse stock split.&nbsp;",
-   "why": "Bullish for MITTAL (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "14 Dec 14:15",
-   "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-re-1-reverse-stock-split-after-sub-division-check-record-date-and-other-details-do-you-own-11797237474665.html"
-  },
-  {
    "#": 25,
-   "impact": 0.557,
+   "impact": 0.521,
    "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.",
-   "summary": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "The Motley Fool (via Google News)",
-   "time": "14 Dec 18:51",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblV6ZC1vcm1YRnNpSHJXMGluelRuY19XUDFJUUNMTzljQkZvUldaS25kRE5sX0pVaDVzc0h0ckgzWjRIM1k4Mmxaa0tOOHcyVnRrcUN0elBfRThjN2hqSy1RYkhGa1ZZLTY2ZU81bTQ1cVZ3bVp6S3RWMldkSlNRNGtsLTYyZkNmcGhwbXd2N1NJczY5bnkwdG9YWDcyazN4bG1yazVJQzM3bk5VeUV4MWhPelFza3NoTlNlM3gtZENmcDVHWnROYkhWT3c1Ni0xXzR1SGlURzBCMk1CbkhFYW1sc0hJTVpLaDMybjJWUlA0Z2xxQ2c?oc=5"
+   "stocks": "DOLLAR",
+   "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
+   "type": "news",
+   "headline": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide",
+   "summary": "The US-Israel war on Iran upended 2026 forecasts for oil, gold and the dollar. Brent surged above expectations after disruptions to the Strait of Hormuz, while investors sought safety in the dollar.",
+   "why": "Bearish for DOLLAR (crude up, geopolitical risk); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "14 Dec 21:41",
+   "url": "https://www.livemint.com/market/commodities/oil-gold-vs-dollar-in-2026-how-the-iran-war-upended-forecasts-and-reshaped-global-markets-for-investors-worldwide-11797259886027.html"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "ok",
-   "items": 4
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Business",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Moneycontrol Results",
-   "status": "ok",
-   "items": 15
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Mint Markets",
@@ -456,12 +456,12 @@
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 81
+   "items": 90
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 12
+   "items": 16
   },
   {
    "source": "BSE filings",
