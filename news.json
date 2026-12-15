@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-16T02:23:31.229514+05:30",
- "generated_ist": "Wed 16 Dec 2026, 02:23 IST",
+ "generated_at": "2026-12-16T04:27:21.451551+05:30",
+ "generated_ist": "Wed 16 Dec 2026, 04:27 IST",
  "brief": {
-  "bullish": 24,
-  "bearish": 28,
-  "news_tone": -0.08,
+  "bullish": 25,
+  "bearish": 21,
+  "news_tone": 0.09,
   "top_positive": [
    "OFSS",
    "KPIL",
    "PACEDIGITK",
    "HFCL",
    "GODREJPROP",
-   "SRIT"
+   "GOODYEAR"
   ],
   "top_negative": [
-   "PTC",
    "PATANJALI",
    "KTKBANK",
    "BANSALWIRE",
@@ -22,17 +21,17 @@
   ],
   "macro_themes": [
    "geopolitical risk",
-   "tariff / sanctions risk",
    "Fed hawkish",
+   "tariff / sanctions risk",
    "rupee strong",
    "negative open cue",
-   "strike"
+   "positive open cue"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.896,
+   "impact": 1.759,
    "sentiment": "🟢 Bullish",
    "stocks": "OFSS",
    "sectors": "—",
@@ -46,7 +45,7 @@
   },
   {
    "#": 2,
-   "impact": 1.745,
+   "impact": 1.634,
    "sentiment": "🟢 Bullish",
    "stocks": "KPIL",
    "sectors": "—",
@@ -60,7 +59,7 @@
   },
   {
    "#": 3,
-   "impact": 1.534,
+   "impact": 1.438,
    "sentiment": "🟢 Bullish",
    "stocks": "PACEDIGITK",
    "sectors": "—",
@@ -74,7 +73,7 @@
   },
   {
    "#": 4,
-   "impact": 1.133,
+   "impact": 1.057,
    "sentiment": "🟢 Bullish",
    "stocks": "HFCL",
    "sectors": "—",
@@ -88,7 +87,7 @@
   },
   {
    "#": 5,
-   "impact": 1.058,
+   "impact": 1.001,
    "sentiment": "🟢 Bullish",
    "stocks": "GODREJPROP",
    "sectors": "—",
@@ -102,49 +101,7 @@
   },
   {
    "#": 6,
-   "impact": 0.924,
-   "sentiment": "🟡 Two-way",
-   "stocks": "LT",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Nvidia acquires 14.04% stake in L&T subsidiary LTN Compute for ₹218.6 crore to boost AI infrastructure in India",
-   "summary": "LTN Compute is a subsidiary of Vyoma.AI Limited and Vyoma is a wholly-owned subsidiary of L&amp;T. Both the companies are incorporated in India",
-   "why": "Two-way for LT (M&A); reported by 6 sources.",
-   "sources": "Mint Companies, Kotak Neo (via Google News), ET Infra (via Google News), DD India (via Google News), Livemint (via Google News), Trade Brains (via Google News)",
-   "time": "15 Dec 13:39",
-   "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html"
-  },
-  {
-   "#": 7,
-   "impact": 0.87,
-   "sentiment": "🟢 Bullish",
-   "stocks": "SRIT",
-   "sectors": "—",
-   "type": "news",
-   "headline": "SRIT India Q2FY27 results: Net profit up 38% YoY to ₹137.4 million",
-   "summary": "SRIT India Q2FY27 results: Net profit up 38% YoY to ₹137.4 million",
-   "why": "Bullish for SRIT (strong results).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "15 Dec 17:47",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0tiNHlrTGVGNHVfbm92MUJfYzN0cC1FT3dTZlQ4UUY4NHpvOGt5U0l2eUxwY3RRSGNCRU5rWGg5eGR5eUpEZXJHc2ZsMlduM215eWVGWmRMV0hCaHB1ajZUOXJ2cHRPclFVZ28yTU9wdWtGRnRYaVdjazN5MXg2S2pTbi1xNUJDQXE3OWp5SEZCdGlaaGpCNDJzNVA4dkFfMjdVcHNQWWxTNjQ5SGpNVzdZNnR0S3BI?oc=5"
-  },
-  {
-   "#": 8,
-   "impact": 0.866,
-   "sentiment": "🟡 Two-way",
-   "stocks": "YATRA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "ixigo to acquire up to 62.66% stake in Yatra India for ₹1,081 crore",
-   "summary": "Nasdaq-listed Yatra Online to sell stake at ₹110 per share in an all-cash deal, with ixigo acquiring an initial 55.59% stake and triggering a mandatory open offer for an additional 26%",
-   "why": "Two-way for YATRA (M&A); reported by 5 sources.",
-   "sources": "Business Standard Companies, Business Standard (via Google News), Fortune India (via Google News), scanx.trade (via Google News), The Economic Times (via Google News)",
-   "time": "15 Dec 11:06",
-   "url": "https://www.business-standard.com/companies/news/travel-agency-yatra-to-sell-controlling-stake-in-india-unit-to-ixigo-126121500079_1.html"
-  },
-  {
-   "#": 9,
-   "impact": 0.852,
+   "impact": 0.798,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -157,8 +114,22 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms"
   },
   {
-   "#": 10,
-   "impact": 0.722,
+   "#": 7,
+   "impact": 0.68,
+   "sentiment": "🟢 Bullish",
+   "stocks": "GOODYEAR",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Goodyear India Q2FY27 net profit up 32% YoY to ₹17.2 crore",
+   "summary": "Goodyear India Q2FY27 net profit up 32% YoY to ₹17.2 crore",
+   "why": "Bullish for GOODYEAR (strong results).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "15 Dec 10:29",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVhwTy1pdnFuT2ZHUU9aaVhwUHpvckZocVJkZjB2WTF2N29mdW1qRl91TTNKV2FOUE1NR0pXZlBURGc5TFhYTzhmZ21lZjZKbkEwck8yQXR0ekR5aE1OVEp6UGI0S3ZuenZIa2lhOVVjdVdtQmZ6ZDM2OFRkRlU5dmlIbVZaczQzSkQwOW5KUWhXaTJyWUsxX3pBSlg2SFA1d1dBQXlmQlNTT0pYdGpJ?oc=5"
+  },
+  {
+   "#": 8,
+   "impact": 0.672,
    "sentiment": "🟡 Two-way",
    "stocks": "POWERGRID",
    "sectors": "—",
@@ -171,36 +142,8 @@
    "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_15122026212542_BSENSEReg30dt15122026.pdf"
   },
   {
-   "#": 11,
-   "impact": 0.705,
-   "sentiment": "🔴 Bearish",
-   "stocks": "PTC",
-   "sectors": "—",
-   "type": "news",
-   "headline": "PTC India Financial Services Q2FY27 Results: Net profit down 50% to ₹44.04 crore",
-   "summary": "PTC India Financial Services Q2FY27 Results: Net profit down 50% to ₹44.04 crore",
-   "why": "Bearish for PTC (weak results).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "15 Dec 10:06",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXBTRnhvNjc3cll1ZXQxUDJvcVc4MlB1UC05X0lxNlVjYlVRSTR3aU44UUlRNmw3ZzhWN3VMQWxpeXgwTVdkc1g0SnNTQWRNclBlalNxeWZKTS1MeXVNZjgyYnpnRURxRDJpaEgwbHUwT2swWnNsellNaF95bjdUdE1HVVZJU2VCUEdHUnJpT2FIdDlWT3JVbkpKMmNwTmpWTDEteDZSQzBNLVRTam1wZFJiRWVqQQ?oc=5"
-  },
-  {
-   "#": 12,
-   "impact": 0.687,
-   "sentiment": "🔴 Bearish",
-   "stocks": "PATANJALI",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
-   "summary": "Five BSE 150 MidCap stocks, including Container Corporation, NLC India, Patanjali Foods, Supreme Industries and Vishal Mega Mart, hit fresh 52-week lows on Tuesday as the Sensex declined 143 points amid persistent selling pressure.",
-   "why": "Bearish for PATANJALI (momentum low); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "15 Dec 16:55",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms"
-  },
-  {
-   "#": 13,
-   "impact": 0.683,
+   "#": 9,
+   "impact": 0.649,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -213,8 +156,22 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5"
   },
   {
-   "#": 14,
-   "impact": 0.675,
+   "#": 10,
+   "impact": 0.647,
+   "sentiment": "🔴 Bearish",
+   "stocks": "PATANJALI",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+   "summary": "Five BSE 150 MidCap stocks, including Container Corporation, NLC India, Patanjali Foods, Supreme Industries and Vishal Mega Mart, hit fresh 52-week lows on Tuesday as the Sensex declined 143 points amid persistent selling pressure.",
+   "why": "Bearish for PATANJALI (momentum low); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "15 Dec 16:55",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms"
+  },
+  {
+   "#": 11,
+   "impact": 0.622,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -227,22 +184,8 @@
    "url": "https://www.livemint.com/market/gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive-11797362406851.html"
   },
   {
-   "#": 15,
-   "impact": 0.66,
-   "sentiment": "🟢 Bullish",
-   "stocks": "DHANBANK",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Dhanlaxmi Bank shares in focus as CEO Ajith Kumar to step down in June 2027; stock rebounds over 110% from March lows",
-   "summary": "Dhanlaxmi Bank CEO Ajith Kumar K K will step down when his term ends on June 19, 2027, and will not seek reappointment. The bank will identify a successor.",
-   "why": "Bullish for DHANBANK (strong results).",
-   "sources": "Mint Markets",
-   "time": "15 Dec 23:15",
-   "url": "https://www.livemint.com/market/stock-market-news/dhanlaxmi-bank-shares-in-focus-as-ceo-ajith-kumar-to-step-down-in-june-2027-stock-rebounds-over-110-from-march-lows-11797355297528.html"
-  },
-  {
-   "#": 16,
-   "impact": 0.659,
+   "#": 12,
+   "impact": 0.613,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -255,8 +198,22 @@
    "url": "https://www.thehindubusinessline.com/markets/ndr-invit-to-use-450-crore-fresh-issue-for-warehousing-acquisitions/article71818433.ece"
   },
   {
-   "#": 17,
-   "impact": 0.629,
+   "#": 13,
+   "impact": 0.61,
+   "sentiment": "🟢 Bullish",
+   "stocks": "DHANBANK",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Dhanlaxmi Bank shares in focus as CEO Ajith Kumar to step down in June 2027; stock rebounds over 110% from March lows",
+   "summary": "Dhanlaxmi Bank CEO Ajith Kumar K K will step down when his term ends on June 19, 2027, and will not seek reappointment. The bank will identify a successor.",
+   "why": "Bullish for DHANBANK (strong results).",
+   "sources": "Mint Markets",
+   "time": "15 Dec 23:15",
+   "url": "https://www.livemint.com/market/stock-market-news/dhanlaxmi-bank-shares-in-focus-as-ceo-ajith-kumar-to-step-down-in-june-2027-stock-rebounds-over-110-from-march-lows-11797355297528.html"
+  },
+  {
+   "#": 14,
+   "impact": 0.592,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -269,8 +226,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html"
   },
   {
-   "#": 18,
-   "impact": 0.623,
+   "#": 15,
+   "impact": 0.577,
    "sentiment": "🟡 Two-way",
    "stocks": "NYKAA",
    "sectors": "—",
@@ -283,8 +240,8 @@
    "url": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html"
   },
   {
-   "#": 19,
-   "impact": 0.615,
+   "#": 16,
+   "impact": 0.574,
    "sentiment": "🟡 Two-way",
    "stocks": "BANKINDIA",
    "sectors": "—",
@@ -297,8 +254,36 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0FSRnZkMndDMkNoVGNrNjR3SURNZ25oNThnWnRaODE1RXBOWGVjTzJZUGtEdzQtV0IwNi1LTV9BRXZCdnFibmNWNHJ4cnNFdkxFY0VJTUFKUnJpN2RSNUJScGwyWGcxYVNIMVF4SkdzUXJwaXltbEFhTHlPN0d2NGtoWmJQNXFpUy0zVU12Q3VKdnI4QlNPUkd6Zzk1RGlyX3ZBN2FzbHBQalVqSTcyMzRKUUVlalJRbW1HTkpNcTI1eW4xT0FmcVpWYjB0LUp0V25ueXRSMWpxZ9IB3wFBVV95cUxQQi1ieHNQcURITVdqdlhCNnFYNUlyNk93MU1zbjE4MUFQZjRrc2QyM19rRGllVHpxOVBoQVlkanVLRGdzdVUyWFM2cGloUnFzTHR0V0F6X0JvcllSQnZvUHRvdklRZldtU3RRREZHX0tzaDZra3liWDJWdTJWcjdjZ1NoOWJKelJWaTNWZVZHZVFnVmZRdlhDdHdxdUQ3aDNxbTlXWERuVlVkY3lLRkVUZlRTRXJCc21XRkJqdGVLbVRKOGk2YkFLb0tnb0pYVW5pTlRtOWxfT2lROFRzWDZZ?oc=5"
   },
   {
-   "#": 20,
-   "impact": 0.536,
+   "#": 17,
+   "impact": 0.568,
+   "sentiment": "🟡 Two-way",
+   "stocks": "HAPPSTMNDS, ITC",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Happiest Minds in Focus as ITC Infotech Acquires 11% Stake From Promoter Group",
+   "summary": "Happiest Minds in Focus as ITC Infotech Acquires 11% Stake From Promoter Group",
+   "why": "Two-way for HAPPSTMNDS, ITC (M&A); reported by 2 sources.",
+   "sources": "Kalkine India (via Google News), Multibagg AI (via Google News)",
+   "time": "15 Dec 17:54",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZldoak9lX1pPeUl3R2VSZWxJZ2tJbUdabXhDWDUzNEpIdENybTBtQjRyRWxqRnpQVWdSbl85SG5OU2w5RXk2bEVlSm5TNXRIZVRCSzQ2c3FTMFk5cnBqc29nRlFtUktQOWZxVXdkMzZDYl9GN0RLTk5DX1FvMjViaE9HY0RhNnNraHlWTUUzbUZaeDViYmN4MTZCYzJiR2J2T05KZy1VdlAxaTFnR0U3YUZHdzVVc3hQa0hBY0xDdw?oc=5"
+  },
+  {
+   "#": 18,
+   "impact": 0.506,
+   "sentiment": "🟡 Two-way",
+   "stocks": "LT",
+   "sectors": "—",
+   "type": "news",
+   "headline": "L&T Share Price Rises Over 1% After Nvidia Acquires 14% Stake in AI Subsidiary for ₹218.6 Crore",
+   "summary": "L&T Share Price Rises Over 1% After Nvidia Acquires 14% Stake in AI Subsidiary for ₹218.6 Crore",
+   "why": "Two-way for LT (M&A); reported by 2 sources.",
+   "sources": "Kotak Neo (via Google News), Trade Brains (via Google News)",
+   "time": "15 Dec 13:39",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQW9MaTRLY2RpbS1NazZQclJSV0VhSC1JT1E5UlpQUGM5RTRpLUFtZGMzaEdYTGJhMGplT0x4Qm83WFljQUdWdENDY0ZaWGtNQlVYbUlZMzBaOUpPTldmXzBZM2EzUWtvNGhMZ1NzeFpNZWdiY24zSzVqd1FQUldIMVRVcm80a1Rsc0tsS0pRVllDTFV5TUUzUnB0MHNrNndNVnpUOWl0bHk0QnR0VGJ0S2tSMmoxNGUwX2lxeF9uMUxpQVFjNE1BWlNtaktGYjJoUG5BdjAtQVhrUGFCZDhJOGFJMA?oc=5"
+  },
+  {
+   "#": 19,
+   "impact": 0.504,
    "sentiment": "🟢 Bullish",
    "stocks": "ONGC, BPCL, IOC, CHENNPETRO",
    "sectors": "—",
@@ -311,8 +296,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-king-ongc-bpcl-indian-oil-or-chennai-petro-which-oil-gas-psu-pays-most-keeps-raising-dividend-11797335261081.html"
   },
   {
-   "#": 21,
-   "impact": 0.528,
+   "#": 20,
+   "impact": 0.5,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -325,8 +310,8 @@
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/"
   },
   {
-   "#": 22,
-   "impact": 0.525,
+   "#": 21,
+   "impact": 0.494,
    "sentiment": "🟢 Bullish",
    "stocks": "LOKESHMACH",
    "sectors": "—",
@@ -339,8 +324,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/multibagger-lokesh-machines-shares-surge-10-on-heavy-volumes-rally-over-125-in-2026-whats-driving-the-gains-11797331765101.html"
   },
   {
-   "#": 23,
-   "impact": 0.506,
+   "#": 22,
+   "impact": 0.478,
    "sentiment": "🟢 Bullish",
    "stocks": "RKFORGE",
    "sectors": "—",
@@ -353,8 +338,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/75-returns-in-2026-ramkrishna-forgings-shares-hit-52-week-high-with-7-intraday-jump-will-rally-continue-explained-11797325721953.html"
   },
   {
-   "#": 24,
-   "impact": 0.494,
+   "#": 23,
+   "impact": 0.466,
    "sentiment": "🔴 Bearish",
    "stocks": "KTKBANK, BANSALWIRE",
    "sectors": "—",
@@ -367,18 +352,32 @@
    "url": "https://www.business-standard.com/companies/news/karnataka-hc-pauses-ed-s-show-cause-notice-against-sachin-bansal-myntra-126121500819_1.html"
   },
   {
+   "#": 24,
+   "impact": 0.437,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BIRLACORPN",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+   "summary": "Ananya Birla-founded Svatantra Microfin is launching a Rs 2,115-crore IPO from December 16-18, with a price band of Rs 104-110. India's second-largest NBFC-MFI aims to strengthen capital, expand lending and improve its market position.",
+   "why": "Bullish for BIRLACORPN (expansion); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "15 Dec 17:22",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms"
+  },
+  {
    "#": 25,
-   "impact": 0.472,
+   "impact": 0.431,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Warren Buffett’s will leaves $3 million to assistant, $2 million to CFO and $100,000 to all Berkshire Hathaway HQ staff",
-   "summary": "Warren Buffett’s will directs substantial gifts to longtime employees, close associates and family, including $3 million for his assistant and $2 million for his longtime CFO.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Mint Companies",
-   "time": "15 Dec 09:45",
-   "url": "https://www.livemint.com/companies/people/warren-buffett-s-will-leaves-3-million-to-assistant-2-million-to-cfo-and-100-000-to-all-berkshire-hathaway-hq-staff-11797307445394.html"
+   "headline": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+   "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "15 Dec 20:21",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms"
   }
  ],
  "sources": [
@@ -450,7 +449,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 56
+   "items": 57
   },
   {
    "source": "Google News · Global cues",
