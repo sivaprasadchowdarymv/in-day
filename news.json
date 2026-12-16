@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-16T18:23:17.628311+05:30",
- "generated_ist": "Wed 16 Dec 2026, 18:23 IST",
+ "generated_at": "2026-12-16T19:44:12.258825+05:30",
+ "generated_ist": "Wed 16 Dec 2026, 19:44 IST",
  "brief": {
   "bullish": 13,
-  "bearish": 39,
-  "news_tone": -0.5,
+  "bearish": 38,
+  "news_tone": -0.49,
   "top_positive": [
    "TCI",
    "GAIL",
    "DATAPATTNS",
    "SAFARI",
    "PNB",
-   "MAXHEALTH"
+   "VOGL"
   ],
   "top_negative": [
    "LICI",
    "LICHSGFIN",
    "ULTRACEMCO",
+   "TEAMLEASE",
    "BOSCHLTD",
-   "VMM",
-   "HCLTECH"
+   "VMM"
   ],
   "macro_themes": [
+   "geopolitical risk",
    "Fed hawkish",
    "negative open cue",
-   "geopolitical risk",
    "momentum low",
    "rupee strong",
-   "positive open cue"
+   "RBI rate cut"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 2.245,
+   "impact": 2.138,
    "sentiment": "🔴 Bearish",
    "stocks": "LICI",
    "sectors": "—",
@@ -47,7 +47,7 @@
   },
   {
    "#": 2,
-   "impact": 2.075,
+   "impact": 1.984,
    "sentiment": "🔴 Bearish",
    "stocks": "LICHSGFIN",
    "sectors": "—",
@@ -61,7 +61,21 @@
   },
   {
    "#": 3,
-   "impact": 1.137,
+   "impact": 1.233,
+   "sentiment": "🔴 Bearish",
+   "stocks": "TEAMLEASE",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Teamlease Services Limited: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "summary": "Conclusion of proceedings with NIL observations in respect of the Show Cause Notice received from the Department of Commercial Taxes, Government of Karnataka under Section 73(1) of the Karnataka Goods and Services Tax Act, 2017 ( KGST Act…",
+   "why": "Bearish for TEAMLEASE (USFDA/regulatory flag, tax notice).",
+   "sources": "NSE filing",
+   "time": "16 Dec 19:07",
+   "url": "https://nsearchives.nseindia.in/corporate/TEAMLEASE_16122026190116_TeamLeaseSCNClosureIntimation15122026.pdf"
+  },
+  {
+   "#": 4,
+   "impact": 1.087,
    "sentiment": "🔴 Bearish",
    "stocks": "ULTRACEMCO",
    "sectors": "—",
@@ -74,8 +88,8 @@
    "url": "https://www.livemint.com/market/mark-to-market/ultratech-capacity-expansion-threatens-to-delay-cement-price-recovery-11797396357671.html"
   },
   {
-   "#": 4,
-   "impact": 1.113,
+   "#": 5,
+   "impact": 1.063,
    "sentiment": "🟢 Bullish",
    "stocks": "TCI",
    "sectors": "—",
@@ -88,8 +102,8 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmRJOHBJQXJJay0wTlpqNE1VRm5oXzVmUzBVMXdrNEFlX0JQUTB3YVh2WmMyYkR6NVVzTzNmUUdzMVh6RFFUYkJPUDAtUWdxSl95YlNiTVMyRktmckVaNU8tYzJ1OVNjWl9OVXd3enBNRW1TbFM5amFOeHdDakFvLU1mUUltSElZUUNlck1TX0E4S3owdXpLRzhyWDRwcks3SktZRklQYjVDalN0dTdhMw?oc=5"
   },
   {
-   "#": 5,
-   "impact": 1.076,
+   "#": 6,
+   "impact": 1.02,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -102,22 +116,22 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms"
   },
   {
-   "#": 6,
-   "impact": 0.945,
-   "sentiment": "🔴 Bearish",
-   "stocks": "VMM",
+   "#": 7,
+   "impact": 0.919,
+   "sentiment": "🟡 Two-way",
+   "stocks": "MSUMI",
    "sectors": "—",
    "type": "news",
-   "headline": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
-   "summary": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month.",
-   "why": "Bearish for VMM (momentum low); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "16 Dec 17:38",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms"
+   "headline": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
+   "summary": "Auto components major Samvardhana Motherson International Ltd on Wednesday announced acquisitions of the Philippines-based Integrated Micro-Electronics Inc (IMI) and Japan's Akebono Brake Industry, with the combined valuation of the two…",
+   "why": "Two-way for MSUMI (M&A); reported by 2 sources.",
+   "sources": "Business Standard Companies, Mint Companies",
+   "time": "16 Dec 19:18",
+   "url": "https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121600532_1.html"
   },
   {
-   "#": 7,
-   "impact": 0.942,
+   "#": 8,
+   "impact": 0.9,
    "sentiment": "🔴 Bearish",
    "stocks": "BOSCHLTD",
    "sectors": "—",
@@ -130,22 +144,36 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemxBY01TWVp3elExMmRQQmlEXzJlQnY5ZUtJa2dRai1TT3RzSmVPMzh0a1F5MW5EV1JUbmljcTNZUUswcjBHV0ZsZk02RDU5SDRZSzkzYm5aaVJoSjRUOG1WTUJFZnJ1ZENxN1Y1UGRCdVJpWk5RcnhoV3pxV0hiUTNYdWdQWVRNVXI5RWZXSUd5MVV3Um12SkVRRlR0Z2hxNzB1X0Jtbi1ZUnR2bDZZdWtNZEl1SU1mXzM0X3BhYlNwdnhBXy1xdHAydjhDenFTeWM1UlpzRUlFbnQwRlhYRVBiQVJfbVk?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.871,
+   "#": 9,
+   "impact": 0.898,
    "sentiment": "🟡 Two-way",
-   "stocks": "HFCL",
+   "stocks": "PRUDMOULI, ICICILIFE",
    "sectors": "—",
-   "type": "filing",
-   "headline": "HFCL Limited: Updates",
-   "summary": "HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in…",
-   "why": "Two-way for HFCL (M&A).",
-   "sources": "NSE filing",
-   "time": "16 Dec 18:08",
-   "url": "https://nsearchives.nseindia.in/corporate/AHMED_16122026180749_HFCL_STX_Reg29_2_16122026.pdf"
+   "type": "news",
+   "headline": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+   "summary": "The UK insurer's promoter reclassification comes with a phased sell-down mandate as it prepares to acquire a 75% stake in Bharti Life Insurance.",
+   "why": "Two-way for PRUDMOULI, ICICILIFE (promoter buying, promoter selling, M&A).",
+   "sources": "Mint Companies",
+   "time": "16 Dec 18:31",
+   "url": "https://www.livemint.com/companies/news/irdai-reclassifies-prudential-as-investor-sets-18-month-deadline-for-icici-life-stake-cut-11797421248107.html"
   },
   {
-   "#": 9,
-   "impact": 0.865,
+   "#": 10,
+   "impact": 0.894,
+   "sentiment": "🔴 Bearish",
+   "stocks": "VMM",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
+   "summary": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month.",
+   "why": "Bearish for VMM (momentum low); reported by 2 sources.",
+   "sources": "ET Markets, ET Stocks",
+   "time": "16 Dec 17:38",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms"
+  },
+  {
+   "#": 11,
+   "impact": 0.821,
    "sentiment": "🟢 Bullish",
    "stocks": "GAIL",
    "sectors": "—",
@@ -158,22 +186,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html"
   },
   {
-   "#": 10,
-   "impact": 0.732,
+   "#": 12,
+   "impact": 0.786,
    "sentiment": "🔴 Bearish",
-   "stocks": "RELIANCE, HCLTECH, INFY, CANBK",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
-   "summary": "Stock market crash: Among the key benchmark indices, the BSE Sensex and the Nifty 50 are down by 0.75%, whereas the Bank Nifty index is down by near 1.50%",
-   "why": "Bearish for RELIANCE, HCLTECH, INFY, CANBK (momentum low); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "16 Dec 10:53",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html"
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Warren Buffett put $1.3 billion into Coke and never sold. It’s now $37 billion, a lesson in patience for investors",
+   "summary": "Warren Buffett invested $1.3 billion in Coca-Cola and never sold a share. Nearly four decades later, Berkshire Hathaway's stake is worth around $37 billion.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Mint Companies",
+   "time": "16 Dec 19:02",
+   "url": "https://www.livemint.com/companies/people/warren-buffett-put-1-3-billion-into-coke-and-never-sold-it-s-now-37-billion-a-lesson-in-patience-for-investors-11797425797765.html"
   },
   {
-   "#": 11,
-   "impact": 0.722,
+   "#": 13,
+   "impact": 0.766,
+   "sentiment": "🟡 Two-way",
+   "stocks": "AMBUJACEM",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
+   "summary": "Nexus Select Trust has agreed to buy Patna’s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on long-term lease.",
+   "why": "Two-way for AMBUJACEM (M&A).",
+   "sources": "ET Markets",
+   "time": "16 Dec 18:43",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms"
+  },
+  {
+   "#": 14,
+   "impact": 0.691,
    "sentiment": "🟢 Bullish",
    "stocks": "DATAPATTNS",
    "sectors": "—",
@@ -186,8 +228,22 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms"
   },
   {
-   "#": 12,
-   "impact": 0.663,
+   "#": 15,
+   "impact": 0.653,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Banks, NBFCs, Auto, Realty",
+   "type": "macro",
+   "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+   "summary": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach.",
+   "why": "Bullish for Banks, NBFCs, Auto, Realty (RBI rate cut).",
+   "sources": "ET Markets",
+   "time": "16 Dec 18:56",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms"
+  },
+  {
+   "#": 16,
+   "impact": 0.632,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -200,22 +256,8 @@
    "url": "https://economictimes.indiatimes.com/news/economy/policy/the-geopolitical-stakes-of-a-skills-gap/articleshow/136781810.cms"
   },
   {
-   "#": 13,
-   "impact": 0.655,
-   "sentiment": "🔴 Bearish",
-   "stocks": "HPIL",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Hindprakash Industries Limited: Resignation of Director/KMP/SMP",
-   "summary": "Hindprakash Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "why": "Bearish for HPIL (board change).",
-   "sources": "NSE filing",
-   "time": "16 Dec 18:11",
-   "url": "https://nsearchives.nseindia.in/corporate/HPIL_ROID_105998_KMP_Doc.zip"
-  },
-  {
-   "#": 14,
-   "impact": 0.633,
+   "#": 17,
+   "impact": 0.61,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -228,8 +270,8 @@
    "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms"
   },
   {
-   "#": 15,
-   "impact": 0.61,
+   "#": 18,
+   "impact": 0.581,
    "sentiment": "🔴 Bearish",
    "stocks": "VOLTAS",
    "sectors": "—",
@@ -242,22 +284,22 @@
    "url": "https://www.livemint.com/market/mark-to-market/voltas-market-share-room-air-conditioners-india-11797400280739.html"
   },
   {
-   "#": 16,
-   "impact": 0.603,
-   "sentiment": "🟡 Two-way",
-   "stocks": "MSUMI",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
-   "summary": "Auto components major Samvardhana Motherson International Ltd on Wednesday announced acquisitions of the Philippines-based Integrated Micro-Electronics Inc (IMI) and Japan's Akebono Brake Industry, with the combined valuation of the two…",
-   "why": "Two-way for MSUMI (M&A).",
-   "sources": "Business Standard Companies",
-   "time": "16 Dec 13:59",
-   "url": "https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121600532_1.html"
+   "#": 19,
+   "impact": 0.563,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Warsh’s Go-To US Labor Market Gauge Turns Heads on Wall Street",
+   "summary": "Warsh’s Go-To US Labor Market Gauge Turns Heads on Wall Street",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Bloomberg.com (via Google News)",
+   "time": "16 Dec 17:00",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhrc1Ezb0xaRlVJTUQwT1ZnSkYzQjVub25LUTNkUC1MU1h1SkRYSUJ6TU13VEI5SWlHQVlEYmF5YjYwUG5kVmh0UVU4TzBsTm1BTGh3M3lPSXNWVDZrd1VjNXA5akk5VE1uSzRjMG5hRkVwaUdmU19COGN6Vjg1QTZwT1h2bkt3TFdZOTYtTm5nUUNsN19oblVCa1p0N0dTRTZWNDVsMDF3X2FGYmN0QjFDSnBfLVE?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.578,
+   "#": 20,
+   "impact": 0.548,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -270,8 +312,8 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFN2ZklNZnBZaTR3eWVVeXFPdFhZakVlaUd6b1ZJZkU0M0RHVk96N3Y4LXNaaXV6Yk5FSE9SVXRoalZWWHhWcEpVbVY1UEFsaXdxY2hQN3ExS1hZMG1aVExxb0ZnbEtDLWpYdjk4QmhCeVVIeTYyNmF1V1EtQ2VIc0VZYS1vanZMRU1jSXVUbDk5QQ?oc=5"
   },
   {
-   "#": 18,
-   "impact": 0.565,
+   "#": 21,
+   "impact": 0.539,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -284,8 +326,8 @@
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVU1yN3lxU0pVLV84d1ZhdEhreWV5ZmExLVJTZzZHQVNidjlNMVJVdy10c3FnZ1dETWJDR1J3a2hiaUtqSE1ReFIwRGM5X1NXcW9lRTE1QmJUR29MOW1iaHZ2c3VpQ0s0ZTg2a042OTlqa2oybXYxc1ljMEpTX2lYV2xrWUFJMVZCOUFnQnpqeFZDRDhkRlJEVVU1WFVtdWRhaXpYRFU5T0NnOGs3MEsyR3dNQVpJenItaGlRVWZNZDBkSi1xNlNJeFZhZ1FYMUpXemw0TXJVYlNxQzNPVmE1OElnMEtlM1lsUEdmdzdXVEtqMGpwOWtYYXBUSUFFV2VGZVdjXzVfUHR3enlsTS13OU03dmNkdzE0Tmc?oc=5"
   },
   {
-   "#": 19,
-   "impact": 0.536,
+   "#": 22,
+   "impact": 0.517,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -298,8 +340,8 @@
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms"
   },
   {
-   "#": 20,
-   "impact": 0.532,
+   "#": 23,
+   "impact": 0.507,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -312,8 +354,8 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZkp4bVB6N2F5S0ZiQWpGQjZleEZ6VHlFSml6cG14T3ZreE4xcTMzSjUycTRySVNDWmdVbF9zYjBtUzVlcEdKdV9ld3NvRzhGT0lvSE96Q3k4clFLWFhHbEVmWjd3bkpQVXdDRzMwUmVLSmI2MUhkWUFzYmh5b2FKNUpYT21McEI2X2JkREFhWm8tc2tCSVd3U0RyVjgxOUtYNGktS3RSZ0pMR1ZVbFltVmxqX2RTdWVERDJDVlEzVzh4MFhrUE95NDV6NlJoU3ZKeHVBeTZUa2hCaFRQRWkwZkVlLW1hOF84eXlKa3hBcDI?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.524,
+   "#": 24,
+   "impact": 0.499,
    "sentiment": "🟡 Two-way",
    "stocks": "JKPAPER",
    "sectors": "—",
@@ -326,60 +368,18 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWdiWmpOZjVCQ3o3YWZULWdIVlZ0bjRwdlRtb2RLSUhJVFZHckxRUVVCMEF6UFNjRHo3c0lFTVV5cW9oSF9IV3RHRDFNSks4M0tPYmdWdGZ2RUY1UVA5WXlnVGRMUE5sRjJIV1gzYmZXQmFTclBOeGFaVkRIQ0ZlZERpLV9BNERVa2pDTzIwdHY2TmtYSE95NzUyWFE0ZzFUdUN4WkhjOFZQT25ienNzWWF0NWozNEZSZ29KbEJOSQ?oc=5"
   },
   {
-   "#": 22,
-   "impact": 0.521,
+   "#": 25,
+   "impact": 0.497,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Goldman Sachs brings forward Fed rate hike forecast to January from March",
-   "summary": "Goldman Sachs brings forward Fed rate hike forecast to January from March",
+   "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Will",
+   "summary": "Goldman Sachs shifts Fed rate hike forecast to January after Will",
    "why": "Bearish for IT, Metals, Broad market (Fed hawkish); reported by 2 sources.",
-   "sources": "The Economic Times (via Google News), Global Banking & Finance Review (via Google News)",
+   "sources": "Global Banking & Finance Review (via Google News), The Economic Times (via Google News)",
    "time": "16 Dec 12:32",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORjlKck54MjlqTF9VUnlhR19FLVJ6Z0U4TTFYeEN3QVRXbks4V2NoQXhmQXhFNmJxbW1VNGNjV2lhSFVHSXJ3M29waXVOc1Uzbjg0ZGo4aXh5VTVTSlVhSEhUblp4dHo2VzZUOGduMnE5bWdVVVFIVGRqdUF3TDZBZ19LcEk1TlhrTlltdGt2ZHY0NUJSN3ZjRUhSX3dSYi1ETWptTkRSTmM4SVlPNFlVbTNlbHZoNFpWS2JUWmoxcmNEd1E4R3Z2MjVYUjBaaWVyUmh3NlE4TTBZaExNVm1KU3JIX294elUxYkFMdkpoOHppa212c1HSAfsBQVVfeXFMTlNLVGdsM1gzM3cwV3B3eG1kZVo0X09fMERZMTJvb0ZWSm55YmlKVTQzdjc2QUZFVXNWbldDalo0X0lmN0ludVAzem9VU1plOHAxbGpLbUg4QXF6ZnNRVHkyY2ZCUHRSaTZiY1A3WlNGdGhYai1xakVvekM1OXNqVkN1SE9OM05hQlF1SE94cTFLb0pFbDdGS2gwend3dU5PbWxfemx2TUdqTHltcFBLbWx2eEo1b2doVHFPWWhHYVNJOUFzbUZaRnl6cEp1SDF1Mm9LTGttSjJtbFUxekpNRlFlUS1jeWhhMklUS3k5dTBocHdkd3gtQllFcE0?oc=5"
-  },
-  {
-   "#": 23,
-   "impact": 0.509,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market",
-   "type": "macro",
-   "headline": "Sensex, Nifty crash: Why banks and IT stocks failed to hold gains",
-   "summary": "Sensex, Nifty crash: Why banks and IT stocks failed to hold gains",
-   "why": "Bearish for Broad market (negative open cue, momentum low).",
-   "sources": "THE WEEK (via Google News)",
-   "time": "16 Dec 16:58",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXFLUXV5MUJHZkZjV2VtcHVsRTJnekpkZEE1YnktbTBKTDJnYUUyZDBBbzhleE1CSURVOEpTeVlCc2RmaThscWM4Yi1oV0tJZ19sTmhSaDQtWjl5eHA1OE85TU9fQ3NjVFJQY0w2cUt6X2RFR3FqVmkwYUdGcFJPR0Jyd3gyYnNyYnpWZWp2bFdmZjYzbUVXZTVyUkdtS29vdHdGbDFfaUxrR19SNXFKcHM2Q1pXSm8?oc=5"
-  },
-  {
-   "#": 24,
-   "impact": 0.504,
-   "sentiment": "🟡 Two-way",
-   "stocks": "DALBHARAT",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Dalmia Power to Acquire 4.32% Dalmia Bharat Sugar Stake",
-   "summary": "Dalmia Power to Acquire 4.32% Dalmia Bharat Sugar Stake",
-   "why": "Two-way for DALBHARAT (M&A).",
-   "sources": "Multibagg AI (via Google News)",
-   "time": "16 Dec 12:16",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUZzRXVNWVdEajFzU1ViQUFPRFIxcFdmVUNuR1J0bzVyWmhPVkw5MGdna05aTGtlMm5GTGg3STBnMjZRWTdxbmFFQ1VfYjV0TnMyV1I3R3JzNVRsMENkdTQ1emFMRWZOMS00S2tYVmltdjZUTlIwMUNYdm01N0RHcFhTME9VUllWd2VHdms1ZlB0TDQxQzJpdQ?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.493,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "T. Rowe Price warns markets misjudge Fed rate risks",
-   "summary": "T. Rowe Price warns markets misjudge Fed rate risks",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "InvestorDaily (via Google News)",
-   "time": "16 Dec 12:04",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclVfRkl4XzF5UFNqcXVfdUhhdTFJTnhIT2xuNEh5RjlZNDlpWVNCSGo0YVJXS1lXZk1tMnFfZnI1T2trSS1kWVdLQjlNQjM3aTU2NmNMTm1UMGtxcXI3VlJITmh0SlpJbzhJWkRmQldsemRDeHMydzRReHRpZHBhZjNwSEF3VmEySGNKZg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlRxLThqbF8wTVF3WklibHptX0RVZDZqV29WUjh4T1VzYmVZQ0lNbjRLZUxoTXR2SVo4SVJlcmg5OVBGdE5BNnhBdENxQVJMaEMyZkZhUGVmdTV6S2NacjRaVDdObjdGNWNzTUJNUk4xajV0bjhWNlFTOUtjUUV4VU1USV9aMTFLY1dRcmlFOVA1bldKbFotT2JwUVJjLUpNN3V3?oc=5"
   }
  ],
  "sources": [
@@ -451,7 +451,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 63
+   "items": 65
   },
   {
    "source": "Google News · Global cues",
@@ -461,7 +461,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 12
+   "items": 14
   },
   {
    "source": "BSE filings",
