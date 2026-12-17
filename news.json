@@ -1,67 +1,106 @@
 {
- "generated_at": "2026-12-17T15:10:44.348812+05:30",
- "generated_ist": "Thu 17 Dec 2026, 15:10 IST",
+ "generated_at": "2026-12-17T22:50:12.379781+05:30",
+ "generated_ist": "Thu 17 Dec 2026, 22:50 IST",
  "brief": {
-  "bullish": 23,
-  "bearish": 29,
-  "news_tone": -0.12,
+  "bullish": 34,
+  "bearish": 18,
+  "news_tone": 0.31,
   "top_positive": [
    "PATANJALI",
    "ATLANTAELE",
    "WELCORP",
    "ALPHAGEO",
-   "HONASA",
-   "DEEPINDS"
+   "DEEPINDS",
+   "POONAWALLA"
   ],
   "top_negative": [
-   "AARNAV",
-   "RAYMOND",
-   "INCRDFIN",
-   "SANSERA",
-   "AMBER",
-   "INFY"
+   "BANKINDIA",
+   "LATENTVIEW",
+   "PNB"
   ],
   "macro_themes": [
    "geopolitical risk",
    "crude up",
    "Fed hawkish",
-   "negative open cue",
-   "rupee weak",
-   "momentum low"
+   "red flag",
+   "regulatory curb",
+   "tariff / sanctions risk"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 2.856,
-   "sentiment": "🟢 Bullish",
-   "stocks": "PATANJALI",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Patanjali Foods board approves ₹965 crore buyback at up to ₹400 per share",
-   "summary": "Patanjali Foods Ltd's board has approved buy back of equity shares worth Rs 965 crore from shareholders excluding those held by promoters.",
-   "why": "Bullish for PATANJALI (buyback, promoter buying); reported by 5 sources.",
-   "sources": "Business Standard Companies, Mint Markets, BusinessLine Markets, Mint Companies, Business Standard Markets",
-   "time": "17 Dec 14:14",
-   "url": "https://www.business-standard.com/companies/news/patanjali-foods-board-approves-965-crore-buyback-at-up-to-400-per-share-126121700452_1.html"
+   "impact": 3.217,
+   "sentiment": "🔴 Bearish",
+   "stocks": "BANKINDIA",
+   "sectors": "Affected financials",
+   "type": "macro",
+   "headline": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 09, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Sai Sanjivani Co-operative Bank Ltd.",
+   "why": "Bearish for BANKINDIA (red flag, regulatory curb).",
+   "sources": "RBI Press Releases",
+   "time": "17 Dec 17:35",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213"
   },
   {
    "#": 2,
-   "impact": 1.776,
+   "impact": 2.788,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
    "type": "macro",
    "headline": "Oil prices rise as Middle East tanker attacks revive supply concerns",
    "summary": "Oil prices climbed Thursday as tanker attacks across the Middle East revived fears of crude supply disruptions. Brent and U.S. crude futures extended Wednesday’s gains after rebounding from four-month lows.",
-   "why": "Bearish for OMCs, Paints, Aviation, Tyres, Broad market (crude up, geopolitical risk); reported by 2 sources.",
-   "sources": "ET Markets, Business Standard Markets",
-   "time": "17 Dec 07:58",
+   "why": "Bearish for OMCs, Paints, Aviation, Tyres, Broad market (crude up, geopolitical risk); reported by 3 sources.",
+   "sources": "ET Markets, Business Standard Markets, Reuters (via Google News)",
+   "time": "17 Dec 22:04",
    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms"
   },
   {
    "#": 3,
-   "impact": 1.558,
+   "impact": 2.045,
+   "sentiment": "🟢 Bullish",
+   "stocks": "PATANJALI",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Patanjali Foods board approves ₹965 crore buyback at up to ₹400 per share",
+   "summary": "Patanjali Foods Ltd's board has approved buy back of equity shares worth Rs 965 crore from shareholders excluding those held by promoters.",
+   "why": "Bullish for PATANJALI (buyback, promoter buying); reported by 4 sources.",
+   "sources": "Business Standard Companies, BusinessLine Markets, Business Standard Markets, Business Standard (via Google News)",
+   "time": "17 Dec 14:14",
+   "url": "https://www.business-standard.com/companies/news/patanjali-foods-board-approves-965-crore-buyback-at-up-to-400-per-share-126121700452_1.html"
+  },
+  {
+   "#": 4,
+   "impact": 1.657,
+   "sentiment": "🟡 Two-way",
+   "stocks": "LATENTVIEW",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Latent View Analytics Limited: General Updates",
+   "summary": "As informed vide the earlier intimations, the acquisition of the balance 20% of the equity share capital of Decision Point Private Limited under the Share Purchase Agreement dated March 28, 2024, as amended ( SPA ), has been delayed on…",
+   "why": "Two-way for LATENTVIEW (project delay, M&A).",
+   "sources": "NSE filing",
+   "time": "17 Dec 22:10",
+   "url": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_17122026220923_SE_Intimation_Appointment_of_Arbitrator_Signed.pdf"
+  },
+  {
+   "#": 5,
+   "impact": 1.519,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
+   "type": "macro",
+   "headline": "US Stock Market Live: Brent crude oil price climbs 3% to $89 as Iran attacks on ships threaten supplies",
+   "summary": "US Stock Market Live: Brent crude oil price climbs 3% to $89 as Iran attacks on ships threaten supplies",
+   "why": "Bearish for OMCs, Paints, Aviation, Tyres, Broad market (crude up, geopolitical risk).",
+   "sources": "ET Markets",
+   "time": "17 Dec 18:36",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms"
+  },
+  {
+   "#": 6,
+   "impact": 1.205,
    "sentiment": "🟢 Bullish",
    "stocks": "ATLANTAELE",
    "sectors": "—",
@@ -74,8 +113,8 @@
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/atlanta-electricals-bags-305-crore-getco-transformer-order/article71825882.ece"
   },
   {
-   "#": 4,
-   "impact": 1.536,
+   "#": 7,
+   "impact": 1.192,
    "sentiment": "🟢 Bullish",
    "stocks": "WELCORP",
    "sectors": "—",
@@ -88,8 +127,22 @@
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/welspun-corp-wins-2200-crore-us-line-pipe-order-order-book-hits-record/article71825790.ece"
   },
   {
-   "#": 5,
-   "impact": 1.511,
+   "#": 8,
+   "impact": 1.186,
+   "sentiment": "🟡 Two-way",
+   "stocks": "KWIL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Kwality Wall's jumps 4.5% as icemaker acquires Go Zero at ₹600 cr valuation",
+   "summary": "Go Zero reported revenue of ₹103 crore in FY26, registering 145.3 per cent year-on-year (YoY) growth, and expects its turnover to reach ₹200-220 crore in FY27.",
+   "why": "Two-way for KWIL (M&A); reported by 6 sources.",
+   "sources": "Business Standard Markets, Upstox (via Google News), The Economic Times (via Google News), Kotak Neo (via Google News), Moneycontrol.com (via Google News), Trade Brains (via Google News)",
+   "time": "17 Dec 14:55",
+   "url": "https://www.business-standard.com/markets/news/kwality-wall-s-share-price-jumps-4-5-as-icemaker-acquires-go-zero-at-600-cr-valuation-126121700248_1.html"
+  },
+  {
+   "#": 9,
+   "impact": 1.144,
    "sentiment": "🟢 Bullish",
    "stocks": "ALPHAGEO",
    "sectors": "—",
@@ -102,8 +155,8 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtNVhlaXNnR0RVTF9DUlktaXVEOW1rREE4MzFnT3AzUHhWZk1KU05sbXFScjlQM0tSUmxV?oc=5"
   },
   {
-   "#": 6,
-   "impact": 1.469,
+   "#": 10,
+   "impact": 1.103,
    "sentiment": "🟢 Bullish",
    "stocks": "POONAWALLA",
    "sectors": "—",
@@ -116,64 +169,36 @@
    "url": "https://www.business-standard.com/markets/news/poonawalla-fincorp-share-price-jumps-3-to-52-week-high-after-jefferies-raises-target-126121700605_1.html"
   },
   {
-   "#": 7,
-   "impact": 1.355,
-   "sentiment": "🟡 Two-way",
-   "stocks": "HONASA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% - ₹1,636 cr block deal details",
-   "summary": "Honasa Consumer shares hit a record high of ₹571.50, rising 98% in 2026, even as a block deal transferred 9.78% of the company for about ₹1,636 crore.",
-   "why": "Two-way for HONASA (block/stake deal, momentum high, ESG/cert).",
-   "sources": "Mint Markets",
-   "time": "17 Dec 10:13",
-   "url": "https://www.livemint.com/market/stock-market-news/record-high-mamaearth-shares-117-in-1-year-ghazal-alagh-led-honasa-consumer-up-8-rs-1-636-cr-block-deal-details-11797481619040.html"
-  },
-  {
-   "#": 8,
-   "impact": 1.322,
-   "sentiment": "🟡 Two-way",
-   "stocks": "HONASA, PATANJALI",
-   "sectors": "Broad market",
-   "type": "news",
-   "headline": "Nifty 500: Honasa hits record high after block deal; Patanjali Foods slips despite buyback",
-   "summary": "Nifty 500: Honasa hits record high after block deal; Patanjali Foods slips despite buyback",
-   "why": "Two-way for HONASA, PATANJALI (buyback, block/stake deal, momentum high).",
-   "sources": "CNBC TV18 (via Google News)",
-   "time": "17 Dec 09:43",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZEpoUTYyYVJjNlZ4dVVhTmJxOUFYb3R2TUo0S1BwNjZtQzdTbW5Ici1xZG9pdU1WeTFsOFAzbjcxNXJtUjl2dGUxSnlfeW5tZVJOMXFEbkx0VHJlT1FtWmJ5d09qVWVKYUdJRHQyOThDUS1CMDhFMDNWYWxuemRBX1FJaWRmTWtJX3BUX19JbkpGbFBVeXBPNGJJcVZEeDBQOWlnaWp6aEdzNmZ6dlhDVGZPQVdBbk5nbW9pS0t0QmRpdzhaX1RmT2RGamhEeEJILXh4TWNuUEZkT2dGd1c5TFd4M25PclBF0gHuAUFVX3lxTFBSTDN0XzRYbUJ4STY1ckJLdG5QaTB6akJ3UEFVTUV2dnJWWHgwWTV4NkREU0VZMXNwN0MwR2RHQm1TR294NDNlX0dfLWlSdk9TQ1Q1VHZuQ3JsY2RUbS12TG5pY2d1WVVIZFVlUDBpampfNXd2OTUzdm5YN1ZCeDhSRkFNRkd0c2RUbURLckotekZfdVJXUmxDMUt1ZFNJaEt2MG9pN25uWmZFUExIY05qaGZZQUdOWU9YSVkwUnAwSGhWQS1jTDZZVXFQaXBFRWFVRVZCY2FFd0xnUF9SUUpYS0hsN0oya08yZVplNGc?oc=5"
-  },
-  {
-   "#": 9,
-   "impact": 1.32,
-   "sentiment": "🟡 Two-way",
-   "stocks": "KWIL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for ₹430 crore",
-   "summary": "The ice-cream company, spun off from former parent HUL in December last year, will acquire 63.67% of SKKY Desserts, the parent firm of Go Zero, by the March 2027 quarter, valuing the company at ₹600 crore.",
-   "why": "Two-way for KWIL (M&A); reported by 9 sources.",
-   "sources": "Mint Companies, Business Standard Companies, Business Standard Markets, Upstox (via Google News), The Economic Times (via Google News), Moneycontrol.com (via Google News), EquityBulls (via Google News), The Times of India (via Google News), Trade Brains (via Google News)",
-   "time": "17 Dec 13:05",
-   "url": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html"
-  },
-  {
-   "#": 10,
-   "impact": 1.308,
-   "sentiment": "🔴 Bearish",
-   "stocks": "AARNAV",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Aarnav Fashions promoter group sells 2.48% stake in company",
-   "summary": "Aarnav Fashions promoter group sells 2.48% stake in company",
-   "why": "Bearish for AARNAV (promoter selling).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "17 Dec 10:06",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVNubjN1eGtaOTJoVXlMLUstU3Fsc21nbmJzeWhZbS0xVVBjYXZKalJsREFmMW1HUFlramVlREJGYzNlMjVQZl8xZmhNX3RZeTVUY0M4cmpQOEpUWjF5dlF6QkhlN3VtOXRLaXNWZEJjc3pZVTZ6MXNHa0EyM2lCMHlLbFNGYWo5U3I3QWlTcUFrenlHeDNZU2JmVGczNU9QRmpnSjlVRzlwNVlfNHRxNmpn?oc=5"
-  },
-  {
    "#": 11,
-   "impact": 1.236,
+   "impact": 1.043,
+   "sentiment": "🟢 Bullish",
+   "stocks": "KEC",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "KEC International Limited: Bagging/Receiving of orders/contracts",
+   "summary": "KEC International wins New Orders of Rs. 2,135 crores",
+   "why": "Bullish for KEC (order win).",
+   "sources": "NSE filing",
+   "time": "17 Dec 21:34",
+   "url": "https://nsearchives.nseindia.in/corporate/KEC_17122026213401_PressRelease.pdf"
+  },
+  {
+   "#": 12,
+   "impact": 0.958,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE, APOLLOHOSP",
+   "sectors": "—",
+   "type": "news",
+   "headline": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month",
+   "summary": "Five BSE 200 stocks, including Apollo Hospitals, Marico, NSE, Sun Pharma and Zydus Lifesciences, touched fresh 52-week highs as Sensex gained 49 points. NSE led monthly gains at nearly 27%, followed by Sun Pharma and Apollo Hospitals.",
+   "why": "Bullish for BSE, APOLLOHOSP (momentum high); reported by 3 sources.",
+   "sources": "ET Markets, ET Stocks, The Economic Times (via Google News)",
+   "time": "17 Dec 17:05",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-27-in-a-month/slideshow/136819912.cms"
+  },
+  {
+   "#": 13,
+   "impact": 0.942,
    "sentiment": "🟢 Bullish",
    "stocks": "INOXINDIA",
    "sectors": "—",
@@ -186,8 +211,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-inox-india-share-price-jumps-13-hits-52-week-high-will-rally-continue-after-140-gains-in-2026-11797490728570.html"
   },
   {
-   "#": 12,
-   "impact": 1.138,
+   "#": 14,
+   "impact": 0.928,
    "sentiment": "🟢 Bullish",
    "stocks": "DEEPINDS",
    "sectors": "—",
@@ -200,22 +225,64 @@
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTXNBVVhEQ3IxT2lueVRwUldkSVFjR2JlbXA5eldXbnp3VG9VemozTUN1Nmo2bEoxbTUyM1QxRnRQSVFjRWNPWC1VcVdBcmZfXzZzX3JGeFBsUnZJRGpsZld6c3hMUHdHOWt3QmdycVJhU2g1T2w3TEtlUk9JRmF6UWJzeEhFOUVneWhha3hBc29nbkM3bW0wOVNmSXBrQmEwTzFhSGpJWUFaR0Y4N0hkYm0zU25KOXlFcVpXSUl6UDNGdUZ4Y05DXzJ2QmdBeHBjTGFZRUc3RV9FNW9iRlZRVjlHclZUc0F6R2ZYV29DTHpZWTUtaVdLNXprMGxJLU1UR1E4NWVrQmdXSVlSNTBjbGlPOUo5LVU?oc=5"
   },
   {
-   "#": 13,
-   "impact": 1.112,
+   "#": 15,
+   "impact": 0.858,
+   "sentiment": "🟡 Two-way",
+   "stocks": "GABRIEL",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Gabriel India Limited: Acquisition",
+   "summary": "Gabriel India Limited has informed the Exchange regarding the infusion of the second tranche of Rs. 40 Crores in its Joint Venture Company, Faurecia Anand Seating India Private Limited.",
+   "why": "Two-way for GABRIEL (M&A).",
+   "sources": "NSE filing",
+   "time": "17 Dec 22:14",
+   "url": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026221336_Stock_exchange_Final_signed.pdf"
+  },
+  {
+   "#": 16,
+   "impact": 0.852,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SHALPAINTS",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Shalimar Paints Limited: Press Release",
+   "summary": "Shalimar Paints Limited has informed the Exchange regarding a press release dated December 17, 2026, titled \"Shalimar Paints completes share swap and acquires control of Infra.Market; Board approves new name, Infra Market Limited\".",
+   "why": "Two-way for SHALPAINTS (M&A).",
+   "sources": "NSE filing",
+   "time": "17 Dec 22:04",
+   "url": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_17122026215344_BSENSEPressReleaseDec17.pdf"
+  },
+  {
+   "#": 17,
+   "impact": 0.845,
+   "sentiment": "🟢 Bullish",
+   "stocks": "UNIMECH, NUVAMA",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
+   "summary": "Unimech Aerospace shares rose about 10% after Nuvama initiated coverage with a Buy rating and a ₹2,282 target, implying 24.4% upside. The brokerage cited long-term contracts, a growing order book and expansion into precision components.",
+   "why": "Bullish for UNIMECH, NUVAMA (broker upgrade, ESG/cert).",
+   "sources": "Mint Markets",
+   "time": "17 Dec 15:59",
+   "url": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html"
+  },
+  {
+   "#": 18,
+   "impact": 0.844,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
-   "summary": "Robert Kiyosaki renewed his warning of a major market crash, saying it could bring a depression and wipe out unprepared investors.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk, momentum low).",
-   "sources": "Mint Markets",
-   "time": "17 Dec 12:29",
-   "url": "https://www.livemint.com/market/stock-market-news/biggest-stock-market-crash-in-history-rich-dad-poor-dad-author-robert-kiyosaki-says-his-warning-is-coming-true-11797489335267.html"
+   "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "ET Markets",
+   "time": "17 Dec 21:18",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
   },
   {
-   "#": 14,
-   "impact": 0.954,
+   "#": 19,
+   "impact": 0.754,
    "sentiment": "🟢 Bullish",
    "stocks": "BANKINDIA",
    "sectors": "—",
@@ -228,36 +295,36 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNem1yYWVZaHBoaDhZQUd6cVd1RU9BaHM3MHd0UEJPVmllQWtjNUdPMHl5cktQYmM2aWJFSjcyaXhQMUZvUmdDTXZ3NHl0UnJwQkdReEcxTmJ4dk05dGI4Z0ZzbWJwejlTaklfZDRJUS1RaE9YanN1VW41MnRORkh2V1BTZjRuRzNzLWZlb0NKa0kzMUtYd2xxUV9PRmI0ZW1xLVN0WWhIZzNVRmc2NThGZFpVUk5xSWJkall3MkVjS2J6Zw?oc=5"
   },
   {
-   "#": 15,
-   "impact": 0.948,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market, OMCs",
-   "type": "macro",
-   "headline": "Bessent warns Fed may over-tighten as markets slide",
-   "summary": "Bessent warns Fed may over-tighten as markets slide",
-   "why": "Bearish for IT, Metals, Broad market, OMCs (Fed hawkish, geopolitical risk); reported by 2 sources.",
-   "sources": "Investing.com (via Google News), PrimeXBT (via Google News)",
-   "time": "17 Dec 02:32",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnRxVnhXNElkNDdpTnplbWdWdng3LVVwOFdlbHMwQ1hFYWl3c2xJTU5DOElURXFQcVdyOGtnc2V4b0FSLUpsR0pETk1NcjQ3M18yS0ppcEFKY0czQVV3QWxtV29RLXM0eDBXSmVvdkpFRjZoX3haYmE5MmhIMDQ5d2czcGRmenl2VDJKakhUYVAybG5abWVfLUltX1Q2VkJSX3RnSg?oc=5"
-  },
-  {
-   "#": 16,
-   "impact": 0.92,
-   "sentiment": "🔴 Bearish",
-   "stocks": "RAYMOND, INCRDFIN, SANSERA",
+   "#": 20,
+   "impact": 0.722,
+   "sentiment": "🟢 Bullish",
+   "stocks": "HYUNDAI, MOTILALOFS",
    "sectors": "—",
    "type": "news",
-   "headline": "BlackRock, Claypond Capital, Raymond buy 2.4% stake in InCred; Sansera Engineering promoters sell shares...",
-   "summary": "BlackRock, Claypond Capital, Raymond buy 2.4% stake in InCred; Sansera Engineering promoters sell shares...",
-   "why": "Bearish for RAYMOND, INCRDFIN, SANSERA (promoter selling).",
-   "sources": "Moneycontrol.com (via Google News)",
-   "time": "16 Dec 21:56",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdi14TEhudjJIRmV2VEVkNHg5WENIaGg2SGU0cVZxU2xkT1NOMmRFMV80b25xVXZLbU1qeDRSUEhMR0ZKaVFXOFJrQUhGWWoyaFkzRGdqa0VsQnVWdmk0ZTdMc2dta0xob3RqYXZrUThJbGsySnJkV2ZUNHlvazlKdWFIdzh0cjViWXBzYXNQWGcyV1hjTE5YbExKZl94LUM3SjVKd2w0TkR4ell6bHozS0hGZUgxbENXZ2RldFZabi03eEFpVDlnNEk0cG56RjQyMXNXcTNpTVVJd2RCZFYzTFBkTFhYWk9qREdjQVphQ0laMFg0d3hkcTJySnVhZ01fYTIzN0RqaEphMjlJMzMtSTQ1RzVFVGIzU0HSAZoCQVVfeXFMT3YteExIbnYySEZldlRFZDR4OVhDSGhoNkhlNHFWcVNsZE9TTjJkRTFfNG9ucVV2S21Nang0UlBITEdGSmlRVzhSa0FIRllqMmhZM0RnamtFbEJ1VnZpNGU3THNnbWtMaG90amF2a1E4SWxrMkpyZFdmVDR5b2s5SnVhSHc4dHI1Yllwc2FzUFhnMldYY0xOWGxMSmZfeC1DN0o1SndsNE5EeHpZemx6M0tIRmVIMWxDV2dkZXRWWm4tN3hBaVQ5ZzRJNHBuekY0MjFzV3EzaU1VSXdkQmRWM0xQZExYWFpPakRHY0FaYUNJWjBYNHd4ZHEyckp1YWdNX2EyMzdEamhKYTI5STMzLUk0NUc1RVRiM1NB?oc=5"
+   "headline": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
+   "summary": "Hyundai Motor India faces intensifying competition and lost market share, but Motilal Oswal expects future launches to help turn performance around.",
+   "why": "Bullish for HYUNDAI, MOTILALOFS (expansion).",
+   "sources": "Mint Markets",
+   "time": "17 Dec 21:55",
+   "url": "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html"
   },
   {
-   "#": 17,
-   "impact": 0.786,
+   "#": 21,
+   "impact": 0.674,
+   "sentiment": "🟡 Two-way",
+   "stocks": "HONASA",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Honasa Consumer soars 8% on block deal buzz; hits new high, up 100% YTD",
+   "summary": "The average trading volumes at the Honasa Consumer counter jumped multiple-fold with a combined 7.01 million shares representing 2.15% of the company's total equity changing hands on the NSE and BSE.",
+   "why": "Two-way for HONASA (block/stake deal); reported by 2 sources.",
+   "sources": "Business Standard Markets, The Economic Times (via Google News)",
+   "time": "17 Dec 10:27",
+   "url": "https://www.business-standard.com/markets/news/honasa-consumer-soars-8-on-block-deal-buzz-hits-new-high-up-100-ytd-126121700219_1.html"
+  },
+  {
+   "#": 22,
+   "impact": 0.598,
    "sentiment": "🟢 Bullish",
    "stocks": "COFORGE",
    "sectors": "—",
@@ -270,8 +337,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html"
   },
   {
-   "#": 18,
-   "impact": 0.769,
+   "#": 23,
+   "impact": 0.597,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -284,36 +351,22 @@
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms"
   },
   {
-   "#": 19,
-   "impact": 0.736,
-   "sentiment": "🔴 Bearish",
-   "stocks": "AMBER",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Amber Enterprises Q2FY27 Results: Net loss widens to ₹66 cr; H1 PAT ₹69 cr",
-   "summary": "Amber Enterprises Q2FY27 Results: Net loss widens to ₹66 cr; H1 PAT ₹69 cr",
-   "why": "Bearish for AMBER (loss widens).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "17 Dec 00:43",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWhpSVExWUtlUGN1NkZtSy1OQjJ0RDk0ZDRTOEVab3QzWVVMamRucWI4akxkYVlqZy11X3ctZFFLbGhSRzRJdHM4Y0lSaDljdXBQa0hpYWQwWW5vckNRejlEM2RyaUlEZVVOZ2tFamZjc3RVMGdNTHVtOUllWWhPdzd5MVpodzVQQl9VQXl0SXM1Y2FSTzhVaUFBbW5BMjBfYVl1R0JWZTBXaUZhWG9ubG1wcE1ZOFpFZlYxWkFLcw?oc=5"
-  },
-  {
-   "#": 20,
-   "impact": 0.688,
+   "#": 24,
+   "impact": 0.561,
    "sentiment": "🟢 Bullish",
-   "stocks": "NBCC",
+   "stocks": "TCS, HDFCBANK, ITC, INFY",
    "sectors": "—",
    "type": "news",
-   "headline": "NBCC FY26 net profit rises 33% to ₹742.45 crore",
-   "summary": "NBCC FY26 net profit rises 33% to ₹742.45 crore",
-   "why": "Bullish for NBCC (strong results).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "16 Dec 21:46",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2hRR1BiZlhfOVVlNlRjNzROWG1lMndSajdCc3lXOWFFZVRzeERHRkdwZjdvMW9yd1gwQUJORjBfenF1alJIZFZzc1VKMjE0WUdSdG5ncm54LTBBbFVGN2xWNDhUanp2OENyZmhZQXU3YTFJTGdrU2FUZWhsLVdpUk90Vkt1cW9GcWlNVThyaDRrWTU5VlhtWW96Q2pkQU05OTk3UXVlZm1raThoRUJPZEtqRm1PcHZISG11TlNybDhMYWlhUUdvM1A1VVI5QVpw?oc=5"
+   "headline": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+   "summary": "TCS led the 2026 dividend rankings with ₹112 per share and an aggregate payout of ₹40,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies.",
+   "why": "Bullish for TCS, HDFCBANK, ITC, INFY (shareholder payout).",
+   "sources": "Mint Markets",
+   "time": "17 Dec 15:12",
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html"
   },
   {
-   "#": 21,
-   "impact": 0.665,
+   "#": 25,
+   "impact": 0.521,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -324,62 +377,6 @@
    "sources": "BusinessLine Markets",
    "time": "17 Dec 10:13",
    "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-tanker-attack-reports-lift-futures/article71825594.ece"
-  },
-  {
-   "#": 22,
-   "impact": 0.662,
-   "sentiment": "🟡 Two-way",
-   "stocks": "HONASA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Honasa Consumer soars 8% on block deal buzz; hits new high, up 100% YTD",
-   "summary": "The average trading volumes at the Honasa Consumer counter jumped multiple-fold with a combined 7.01 million shares representing 2.15% of the company's total equity changing hands on the NSE and BSE.",
-   "why": "Two-way for HONASA (block/stake deal).",
-   "sources": "Business Standard Markets",
-   "time": "17 Dec 10:27",
-   "url": "https://www.business-standard.com/markets/news/honasa-consumer-soars-8-on-block-deal-buzz-hits-new-high-up-100-ytd-126121700219_1.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.612,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
-   "type": "macro",
-   "headline": "India VIX Rises 1.03% to 14.71 as Sensex, Nifty Open Sharply Lower on Crude Oil Spike",
-   "summary": "India VIX Rises 1.03% to 14.71 as Sensex, Nifty Open Sharply Lower on Crude Oil Spike",
-   "why": "Bearish for OMCs, Paints, Aviation, Tyres (crude up).",
-   "sources": "HDFC Sky (via Google News)",
-   "time": "17 Dec 11:09",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUxEMHc4ZHNIN3JhTElzcWstUDdnRVNsaXA3OFVveVU0T2ZGWFZveWNzcW0wQVZJN1hpbHFjTnNnSkM5UVNhcXRLNWFNdmRKSGs5NVRHOFF3bHJ4QzVwT0ZyUTQwRGluLUwzRnl5MWtZdVdKdUZveHVRdVN1TkcyWmRBTlJxX1lEdDh4RXFacGFHVWRPZHdrclZtR2ZwbUNudkpDbnFxVzFld1lQNVBVYUNLb0JyTzJ5aDRmZnZDbTRIUlRwZFE?oc=5"
-  },
-  {
-   "#": 24,
-   "impact": 0.593,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "YEAR-ENDER - From Iran war to trillion-dollar AI sell-offs, trading days that defined global markets in 2026",
-   "summary": "YEAR-ENDER - From Iran war to trillion-dollar AI sell-offs, trading days that defined global markets in 2026",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Anadolu Ajansı (via Google News)",
-   "time": "17 Dec 13:43",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2VUZVNoVXVRVjBTX1o4MDhqOXcwYnZ4ZVp4Zl9FSjA3QUp6TGlsSXBtY1dXeDB3X1BXWmVuNjIzUUExS3FvMC1VSDdkR1ppYkUwM2c5Zm14QllZaDY0QTN0N3NmV284ZDBjZmtiTHpCU2h1bnNaWHFEa3VpS2RRbXVQTjc2aUgzcXJjV1R1YXJaTVRvQVZrdDBOampmaFNlNnY3MEJMRXRqSFdkLVNaeHRKemZWdG5XWFRqRTBZRmtqNGkwMzhIb1RHdDZHeUNjMDhxaTlpX1M0a2M?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.583,
-   "sentiment": "🟢 Bullish",
-   "stocks": "CANBK",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Interim dividend: Canara Bank is the promoter! Company to announce first cash reward of FY27 next week",
-   "summary": "Dividend stock: Can Fin Homes will announce the first interim dividend of FY27 next week. Canara Bank is the promoter of Can Fin Homes, holding 30 per cent stake.",
-   "why": "Bullish for CANBK (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "17 Dec 08:42",
-   "url": "https://www.livemint.com/market/stock-market-news/interim-dividend-canara-bank-is-the-promoter-company-to-announce-first-cash-reward-of-fy27-next-week-11797476577827.html"
   }
  ],
  "sources": [
@@ -400,18 +397,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 4
   },
   {
    "source": "Moneycontrol Business",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Moneycontrol Results",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Mint Markets",
@@ -451,7 +448,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 56
+   "items": 66
   },
   {
    "source": "Google News · Global cues",
@@ -461,7 +458,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 9
+   "items": 17
   },
   {
    "source": "BSE filings",
