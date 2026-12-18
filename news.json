@@ -1,22 +1,24 @@
 {
- "generated_at": "2026-12-18T12:42:07.441711+05:30",
- "generated_ist": "Fri 18 Dec 2026, 12:42 IST",
+ "generated_at": "2026-12-18T14:57:58.533213+05:30",
+ "generated_ist": "Fri 18 Dec 2026, 14:57 IST",
  "brief": {
-  "bullish": 22,
-  "bearish": 19,
-  "news_tone": 0.07,
+  "bullish": 29,
+  "bearish": 21,
+  "news_tone": 0.16,
   "top_positive": [
    "BBOX",
    "BSE",
-   "VEDL",
-   "MOTILALOFS",
-   "MCX",
-   "IOC"
+   "SHALPAINTS",
+   "SUDARCOLOR",
+   "CHALET",
+   "ITC"
   ],
   "top_negative": [
-   "GVKPIL",
-   "PAYTM",
-   "PERSISTENT"
+   "CREDITACC",
+   "MAHSEAMLES",
+   "PCJEWELLER",
+   "CIPLA",
+   "FIBE"
   ],
   "macro_themes": [
    "geopolitical risk",
@@ -30,35 +32,77 @@
  "news": [
   {
    "#": 1,
-   "impact": 3.282,
-   "sentiment": "🔴 Bearish",
-   "stocks": "GVKPIL",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "GVK Power & Infrastructure Limited: Corporate Insolvency Resolution Process",
-   "summary": "GVK Power & Infrastructure Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-   "why": "Bearish for GVKPIL (red flag).",
-   "sources": "NSE filing",
-   "time": "18 Dec 12:34",
-   "url": "https://nsearchives.nseindia.in/corporate/GVKPIL_18122026123324_Intimation_to_SEfinallist_of_PRAs18122026.pdf"
-  },
-  {
-   "#": 2,
-   "impact": 1.572,
+   "impact": 2.255,
    "sentiment": "🟢 Bullish",
    "stocks": "BBOX",
    "sectors": "—",
    "type": "news",
    "headline": "Black Box secures $140 million order for Texas data centre programme",
    "summary": "The additional order takes Black Box's total engagement with the existing US hyperscaler to $270 million, with the company expecting to hire around 400 professionals in Texas",
-   "why": "Bullish for BBOX (order win).",
-   "sources": "Business Standard Companies",
-   "time": "18 Dec 09:22",
+   "why": "Bullish for BBOX (order win); reported by 2 sources.",
+   "sources": "Business Standard Companies, Business Standard Markets",
+   "time": "18 Dec 14:05",
    "url": "https://www.business-standard.com/companies/news/black-box-additional-140-million-order-us-hyperscaler-texas-data-centre-126121800125_1.html"
   },
   {
+   "#": 2,
+   "impact": 1.372,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SHALPAINTS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Multibagger small-cap stock hits 52-week high, quadruples investor wealth in 8 months; up 144% in 2026 | Check target",
+   "summary": "Shalimar Paints hit a 52-week high ₹153.75 on Friday, rising more than 347% from its April low.",
+   "why": "Bullish for SHALPAINTS (momentum high, promoter buying).",
+   "sources": "Mint Markets",
+   "time": "18 Dec 12:48",
+   "url": "https://www.livemint.com/market/stock-market-news/multibagger-small-cap-stock-hits-52-week-high-quadruples-investor-wealth-in-8-months-up-144-in-2026-check-target-11797575025151.html"
+  },
+  {
    "#": 3,
-   "impact": 1.087,
+   "impact": 1.268,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE",
+   "sectors": "—",
+   "type": "news",
+   "headline": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
+   "summary": "NSE and BSE shares surged to record or near-record levels, buoyed by strong trading activity and optimism about India’s capital markets.",
+   "why": "Bullish for BSE (broker upgrade); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "18 Dec 14:22",
+   "url": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html"
+  },
+  {
+   "#": 4,
+   "impact": 1.176,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE",
+   "sectors": "Broad market",
+   "type": "news",
+   "headline": "BSE shares jump 7.6% as brokerages raise targets after pricing revision",
+   "summary": "BSE stock is up 4.24% in a week and 13.38% in a month, against Nifty 50 gains of -0.73% and 2.00%",
+   "why": "Bullish for BSE (broker upgrade, positive open cue); reported by 2 sources.",
+   "sources": "BusinessLine Markets, Moneycontrol.com (via Google News)",
+   "time": "18 Dec 13:27",
+   "url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece"
+  },
+  {
+   "#": 5,
+   "impact": 1.017,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SUDARCOLOR",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Sudarshan Colorants India: Promoter Buys 8.35% for ₹69.96 Crore",
+   "summary": "Sudarshan Colorants India: Promoter Buys 8.35% for ₹69.96 Crore",
+   "why": "Bullish for SUDARCOLOR (promoter buying).",
+   "sources": "Multibagg AI (via Google News)",
+   "time": "18 Dec 10:51",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3ZlZWNaaWJwNkl1UEVSeHM5SFRTdHFsSTd0Z25qMHdGUE1NVUdnajlTSFFheDE2akF5MEFHbHE1VmVXQjYtMFg3VXdSWU9WWWJuSDBTRlBTS2ZFVFhtLWxRbDl4UExET2l0VXZDXzJVLTVXM1dpeERuODFyWDFiXzB4eHZOZVNUajB3TUpzYllOSGgx?oc=5"
+  },
+  {
+   "#": 6,
+   "impact": 0.992,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market, OMCs",
@@ -71,8 +115,22 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQ0YxOXJBYlR1RDlMQmh3dGJ5ckdWOFB1WklhVVc2RzBEQWJzaEwyaE1WcW5qY1hBdHUyVTEtdW83TEhkbXpKLWNWYV9aLWVnRUFOM0c1V1dTcEpNU3plV1pBSVoybXVyV0JlNnpuN2xTMWlHN3I2YVVrRXVnR21yVGVhb1ZiUDRCaUs5X1RiVGgxQWFsaEJGTmtUMkhLc04wbTlad2hkcFdnS21PVVVPcDNvOFZkWm1CZHVrN01sZ1ZSUENERThITTJwZzRrUmsxOGlHckFlTDZnUUgtdkFTV0lqY1ZlUdIB7AFBVV95cUxOd0VhTm9qbUZDeXNPU3l0SnhUU2xzMXlCSU5FbGttOGE5U2RJb2VhVDRlcnNKSEQxRG5tMDZOdU9QSXZGMktFQW9CR0xLVE9oSHJhcjVSQTNsZmpWSkhjaEptazlDTzdjSGVlZVd4c1l6TnNCY0NubDgtRXNNRU12ZXBEU3k5Mnk0ckJGZzVHN0tRMnZwRGNqN2VFdkVHcENDSkhVcGZ5OXFTbEZVTjhxbFRwV0Vpd3JmNktKdzF4bDVNQXJiRnBzN1ZfUUxqVHl5ZVZyUVFTT2tKNjZjTmRoYWFHOWFtbUcyNDZBMA?oc=5"
   },
   {
-   "#": 4,
-   "impact": 0.905,
+   "#": 7,
+   "impact": 0.922,
+   "sentiment": "🟢 Bullish",
+   "stocks": "ITCHOTELS, ITC, CHALET",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
+   "summary": "Nomura raised price targets for IHCL, ITC Hotels, Leela Hotels and Chalet Hotels, upgrading Chalet to Buy. It expects limited room supply, strong occupancy, weddings and major events to support hotel rates.",
+   "why": "Bullish for ITCHOTELS, ITC, CHALET (broker upgrade).",
+   "sources": "Mint Markets",
+   "time": "18 Dec 13:01",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html"
+  },
+  {
+   "#": 8,
+   "impact": 0.838,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Importers (+IT, Pharma exporters)",
@@ -85,8 +143,8 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXhiRElpeC1oRVVhMUwxNHN1WXNqamZSR3JJY3JESzE1T20tV0Z1TGR1bGxLS3VDTlhlOThiX2kyZ1JYVzZ2bUNBR2hDenVXOHVaUm5MTXh3NV9WaXNlekxuYm9OeXZxUzZYRnZwMEJORjY0RmNhVFdsTFVhYkExNFAwVGhBcGxuUUpkVi1BSk8yLXhzaGNsdnZLSWtvXzFnVWc0ei11UWpUQU9sUjZ3LU5OWVFrNTJ2N0lWVVRaZF9rTWvSAcgBQVVfeXFMTnR3eFZ2OUFSQm5VM3pfRUNnUDZDYkowMnBqa3J1ZzllOEZ3a0VURHVDWTBfSkFldl9aQ1dNT0g0Wjh0V0F4b1BjZEZ3V3J1MWY5MXNFTG1xcmdzSUd4UnRkdTFmd19PRnJZbVlyTnJkb2ljNnd3dlNCMGdrUjcyUlpldVprMEl3cEFOQkc2cVVtV01wNFV4VzRERHBLM0tjWXlfU1lPVGZOSEo2NGUzRDJzVG5JeElncGRubGpXMXZja0tibllfdEg?oc=5"
   },
   {
-   "#": 5,
-   "impact": 0.873,
+   "#": 9,
+   "impact": 0.797,
    "sentiment": "🟢 Bullish",
    "stocks": "VEDL",
    "sectors": "—",
@@ -99,8 +157,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html"
   },
   {
-   "#": 6,
-   "impact": 0.774,
+   "#": 10,
+   "impact": 0.71,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Importers",
@@ -113,8 +171,36 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms"
   },
   {
-   "#": 7,
-   "impact": 0.702,
+   "#": 11,
+   "impact": 0.695,
+   "sentiment": "🟢 Bullish",
+   "stocks": "UNIMECH",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating",
+   "summary": "Unimech Aerospace has rallied nearly 15% in the last two trading sessions, after the company said it held the groundbreaking ceremony for its ₹320 crore semiconductor manufacturing plant in Bengaluru.",
+   "why": "Bullish for UNIMECH (ESG/cert, momentum high).",
+   "sources": "Business Standard Markets",
+   "time": "18 Dec 14:48",
+   "url": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html"
+  },
+  {
+   "#": 12,
+   "impact": 0.667,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Gold, silver prices fall again amid fears of further Fed rate hikes",
+   "summary": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "Business Standard Markets",
+   "time": "18 Dec 13:07",
+   "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+  },
+  {
+   "#": 13,
+   "impact": 0.645,
    "sentiment": "🟢 Bullish",
    "stocks": "BSE, MOTILALOFS",
    "sectors": "—",
@@ -127,22 +213,8 @@
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUlplMFp5V0oxRWRoUlJVV2FmcGZNQ0pFX19pQUFyQk9QV1JIM0V5NVJ3V1lXYm9LYVk2UlZKbTN0TWRNeGhzTDJxVk1DM0dzSS1QUjgtaUYzNHd4V3l1eVRvN19CRW5oZ2VnT2NGX0lPZ3VJa3VFcjUxWWt5WDIwdXJBSUVRZWI5Y3hreW5mWG5iY01OZVh2UW5kb0xRdXNiYlNzc0xsUXo5QnBqMlk1cVUyXzhLelpoU1B5d1h6aWYyZktqcGhrUnNKUl85cmlEZkN4NXUySFl6RVVMYnNBZGZaUzY0dUFnRDJ6dDkyX0RNRTdiVmpNWkF3VlNPVDJvRUNzN2ZodXVOaXFaQ0J5eNIBlgJBVV95cUxQbFYxTHdHeDNFSDlxM3B3TmdUbXBNNlluc1NjaEhMMHM1LWwyZ2Noa2lPLXJETlg0MEE1S1huZHNJM3FSVUV0cnFHbVpUb3VvTFFlbTZLNlRNQ3RMZXZGSG82WnhZVzdGRVhhLUtVWWhFOW1RcVRjX1RtS0k2YUhBcTBrVThCYUs5c1RvTk9aTVBzOEZZTXpSaVhVUHdodWdudi1pRDdxQm5hQnRpV080UGtxNmNqOVlvRHNYeHBGWWNwUGVUWlAxUUd5ellrOVdTOTRrd0s4bGJUM1VOQzhCbVd3eXJIYXVsNUNyanZCT0NtbjQtSHVoei0zbERBelpBYlB4M19OOU9JajF6X3JnMklUQzlodw?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.698,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BSE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "BSE shares jump 5.5% on higher options transaction charges; brokerages raise target prices, earnings estimates",
-   "summary": "BSE shares jump 5.5% on higher options transaction charges; brokerages raise target prices, earnings estimates",
-   "why": "Bullish for BSE (broker upgrade).",
-   "sources": "Moneycontrol.com (via Google News)",
-   "time": "18 Dec 09:22",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON2pqQ2c3V3BxTTY1cWRpU01Hc2FKSmFyUTZQOXh0SGxFc2JyekN6bmp0WFlpR2Nvd1JMbTB3Y2VfcTAyNzcxbGxEcXMtVnN4TnpqXzdlOXlHUkJnREZ6YWlNYzhLczZRWVI5Ymh5eVFnd0FJVUYtZGlLeFJfenlDTmRGd1k2SW9tUGNKcVM4MjZhYVB3cVhFMWR0SFFZNFJXZGRpaTBrREZkNGJkektNWS1ScURUTjEwUlBCMWNYdWhGNUJyajRJUTg5cGhvaU51Y1FERmhyYlJiMVJoYnpId2NBalY1OUhMeERQbkJUVQ?oc=5"
-  },
-  {
-   "#": 9,
-   "impact": 0.688,
+   "#": 14,
+   "impact": 0.63,
    "sentiment": "🟢 Bullish",
    "stocks": "MCX",
    "sectors": "—",
@@ -155,8 +227,8 @@
    "url": "https://www.livemint.com/market/commodities/gold-price-today-rs-55-000-below-record-high-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-down-to-rs-1-lakh-11797566234247.html"
   },
   {
-   "#": 10,
-   "impact": 0.672,
+   "#": 15,
+   "impact": 0.616,
    "sentiment": "🟢 Bullish",
    "stocks": "IOC",
    "sectors": "—",
@@ -169,8 +241,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-board-meeting-date-announced-check-yield-history-11797567910484.html"
   },
   {
-   "#": 11,
-   "impact": 0.652,
+   "#": 16,
+   "impact": 0.613,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Oil prices set for 5% weekly gain as Iran attacks raise supply concerns",
+   "summary": "Oil prices set for 5% weekly gain as Iran attacks raise supply concerns",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Businessamlive (via Google News)",
+   "time": "18 Dec 14:18",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGNmZ2g4TkU3Z0pVOWtUdUVZa2xSdE1xWWZKbG85anFnSExBUVZYemhjdV9NZ01mVzV6NFRQRTJLLUFGb1VkWWxkbl9kQm5TMFpUWWdjVWlUWkZtMFVIYUlkaUI2THpLLVZiRU14dDZCWWVhNWFYNTR6QlY1TGtzSTVjTnQ3SE9pNFlEcE9oTGdVa1JWeUdJc05WanAyN0k?oc=5"
+  },
+  {
+   "#": 17,
+   "impact": 0.598,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -183,22 +269,8 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5"
   },
   {
-   "#": 12,
-   "impact": 0.647,
-   "sentiment": "🔴 Bearish",
-   "stocks": "PAYTM",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Paytm shares in focus: Allahabad HC stays ₹704 crore GST demand against subsidiary; here's what investors should know",
-   "summary": "Paytm said the Allahabad High Court stayed a ₹703.66 crore GST demand against its joint venture, First Games Technology. The demand covered April 2018 to March 2023 and included an equivalent penalty and interest.",
-   "why": "Bearish for PAYTM (red flag).",
-   "sources": "Mint Markets",
-   "time": "18 Dec 00:14",
-   "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html"
-  },
-  {
-   "#": 13,
-   "impact": 0.626,
+   "#": 18,
+   "impact": 0.571,
    "sentiment": "🟢 Bullish",
    "stocks": "SUNPHARMA, HONASA",
    "sectors": "—",
@@ -211,8 +283,8 @@
    "url": "https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html"
   },
   {
-   "#": 14,
-   "impact": 0.611,
+   "#": 19,
+   "impact": 0.563,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -225,8 +297,8 @@
    "url": "https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-metal-will-outperform-in-2027-as-ubs-expects-two-more-fed-rate-hikes-in-q1-11797562622261.html"
   },
   {
-   "#": 15,
-   "impact": 0.595,
+   "#": 20,
+   "impact": 0.544,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -239,8 +311,22 @@
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPU0xqdERiajRHdkM2R0lDdEtXbnQzTHZBdWZaUWNmSko3elRUcldCeEFhX0NOTFpjOWs1aGRpZnlXSVdRTEJjeDVyc1A0ZFBTdVlDam53YWR2WDFOOVFNTEVwejFnYUp1LWRXdnNHZlk1SE5xRXdLVTR1Ny13SDU4TlVTdDhYWi1jME9yMEliOVNMZGZNTHU1V2Y5aEl0d0FxeUQwS0dGMV94ZFQ3UnhKOXlfaGRKSXQxQ0ZXdkt3aFNUYUwxTE1DeUIyalFLSXBjalpIeXNUdXA5cURwZTQ3cFg5MUJjVnRLRDFtWGlEQ0RTc3pZV1NlNnRka1RFaWlLeFJKTlRScjJESHpjT19fbWt2blBMdjhfUm5Za9IBogJBVV95cUxNM3RlbXgyajlCdWFVLTZKY3ctZ2J2em9Mb1pYS3BXdGgtUWhCZDN2Z2hBeERZYVBCSjFQbENfbzJxTGNNcUhzTHQ4ZVRNWF8yM3ZNSUUyT1NGdlRwRWJKVTRLZzBQdHN1My01VzVhZ0Q4ZHJDb2Fob0lCLXBVX0hXQjJfWjZDQ1ViVUMzUURqSXBHQmxMN1doRUhKLVdKTUg0VlA5b1RtZUEweFZoaXlNM3daMk9PUTNLRXYySjl2YjRnVEpBMDN1SGExNW5qMmJXME5DSDVDN3p4ZkNWUnhZZ3Z3YUd5YlNfUjduSnBfTFNGa3lqVUpoUDBxdERsWU5PZUpoNVdBc3NYb0s5MDJDQzA4c01ZaDdzbFZsY2dhXzY4QQ?oc=5"
   },
   {
-   "#": 16,
-   "impact": 0.54,
+   "#": 21,
+   "impact": 0.536,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SUDARSCHEM, SUDARCOLOR",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Sudarshan Chemical acquires 8.35% stake in Sudarshan Colorants for ₹69.96 crore",
+   "summary": "Sudarshan Chemical acquires 8.35% stake in Sudarshan Colorants for ₹69.96 crore",
+   "why": "Two-way for SUDARSCHEM, SUDARCOLOR (M&A).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "18 Dec 10:31",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZkllSnZyd3B2cGFtVlpPNExJOXRhX2JFR3doZ3FXM1JMT3l5NWlRVE9nTDdvWFE1dFNyaklmWF9nSmM5eDZvbXlJd3R5N3pCZkwxUGI0dmY5OTB1YjY1d3lvZ1kwaURDRHlLeUpvUUhMb0UtQzlwdnlNUURWSVd1cDh0X3RiUlBzYkRxbC02NWExdzlqdFg2cDNzaUROTjBOZGQ4VmRxc3N2WEhvempwbmY2MDQxb3dqWDdxZllFWllJZjBnVlE?oc=5"
+  },
+  {
+   "#": 22,
+   "impact": 0.513,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -253,8 +339,22 @@
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
   },
   {
-   "#": 17,
-   "impact": 0.457,
+   "#": 23,
+   "impact": 0.462,
+   "sentiment": "🔴 Bearish",
+   "stocks": "CREDITACC, MAHSEAMLES",
+   "sectors": "—",
+   "type": "news",
+   "headline": "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra",
+   "summary": "CreditAccess’ stock has declined 4% since its cautious December quarter update and has also seen earnings downgrades",
+   "why": "Bearish for CREDITACC, MAHSEAMLES (broker downgrade).",
+   "sources": "Mint Markets",
+   "time": "18 Dec 13:05",
+   "url": "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
+  },
+  {
+   "#": 24,
+   "impact": 0.432,
    "sentiment": "🟡 Two-way",
    "stocks": "BIRLACORPN",
    "sectors": "—",
@@ -267,8 +367,8 @@
    "url": "https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html"
   },
   {
-   "#": 18,
-   "impact": 0.454,
+   "#": 25,
+   "impact": 0.429,
    "sentiment": "🟡 Two-way",
    "stocks": "PAYTM",
    "sectors": "—",
@@ -279,104 +379,6 @@
    "sources": "Mint Companies",
    "time": "17 Dec 23:16",
    "url": "https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html"
-  },
-  {
-   "#": 19,
-   "impact": 0.437,
-   "sentiment": "🟢 Bullish",
-   "stocks": "SBIN",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Anjali Labtech IPO opens today: Why brokerages recommend subscribing",
-   "summary": "SBI Securities has recommended subscribing to the IPO at the cut-off price, citing Anjali Labtech's vertically integrated operations and presence across the LGD value chain.",
-   "why": "Bullish for SBIN (expansion).",
-   "sources": "Business Standard Markets",
-   "time": "18 Dec 09:23",
-   "url": "https://www.business-standard.com/markets/news/anjali-labtech-ipo-opens-today-why-brokerages-recommend-subscribing-126121800126_1.html"
-  },
-  {
-   "#": 20,
-   "impact": 0.435,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Oil bulls return as Iran attacks, US stock draw lift crude",
-   "summary": "Oil bulls return as Iran attacks, US stock draw lift crude",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Businessamlive (via Google News)",
-   "time": "18 Dec 02:31",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1ZIaVRLNjNrVzFPU2pvazhYZ253b3lEN19RcUdkQXFnZVZuZFhwUTM1dmVDNnRBVWZLZTAzdmMxTXFGb0RrdkVtekFnWEVZd2F2WkRreDNDZXVXd1FTU2xBNVpmSjFYOVUyX1pSejJWLVZ0MGgyb2h3SnljQWtsSWI0Uk5QSnlOZFZKMmV3?oc=5"
-  },
-  {
-   "#": 21,
-   "impact": 0.431,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "India bonds sink further on oil spike, supply glut",
-   "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "18 Dec 11:42",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
-  },
-  {
-   "#": 22,
-   "impact": 0.371,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "Broad market",
-   "type": "macro",
-   "headline": "Stock Market LIVE: Sensex swings between profit & loss in choppy trade; Nifty PSU Bank gains 2%",
-   "summary": "Sensex Today | Stock Market LIVE Updates Friday: In the broader markets, the Nifty MidCap 100 fell 0.03 per cent, while the Nifty SmallCap 100 rose 0.08 per cent",
-   "why": "Bullish for Broad market (positive open cue).",
-   "sources": "Business Standard Markets",
-   "time": "18 Dec 07:49",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.368,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
-   "type": "macro",
-   "headline": "Oil slips but Middle East tanker attacks reboot risk premium",
-   "summary": "Oil prices eased Friday but stayed on course for weekly gains as Iranian tanker attacks fueled supply concerns. Brent and US crude futures dipped after sharp increases over the prior two sessions.",
-   "why": "Bearish for OMCs, Paints, Aviation, Tyres, Broad market (crude down, geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "18 Dec 07:38",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
-  },
-  {
-   "#": 24,
-   "impact": 0.361,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "ECB raises interest rates again under ‘cloud of uncertainty’",
-   "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "ET Markets",
-   "time": "18 Dec 07:06",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms"
-  },
-  {
-   "#": 25,
-   "impact": 0.359,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BSE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "BSE shares rally 6%; MOFSL says transaction fee hike boosts outlook, tags 'Buy' rating | Check target price",
-   "summary": "BSE share price today: BSE has raised transaction charges on Sensex and Bankex options by around 9.2%, effective from January 1, 2027. After this, Motilal Oswal has reiterated buy rating for a target of ₹5,100.",
-   "why": "Bullish for BSE (ESG/cert); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "18 Dec 10:43",
-   "url": "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
   }
  ],
  "sources": [
@@ -448,7 +450,7 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 52
+   "items": 51
   },
   {
    "source": "Google News · Global cues",
@@ -458,7 +460,7 @@
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 9
+   "items": 8
   },
   {
    "source": "BSE filings",
