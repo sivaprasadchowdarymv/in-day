@@ -1,95 +1,81 @@
 {
- "generated_at": "2026-12-22T13:26:52.428456+05:30",
- "generated_ist": "Tue 22 Dec 2026, 13:26 IST",
+ "generated_at": "2026-12-22T15:33:41.303124+05:30",
+ "generated_ist": "Tue 22 Dec 2026, 15:33 IST",
  "brief": {
-  "bullish": 23,
-  "bearish": 18,
-  "news_tone": 0.12,
+  "bullish": 21,
+  "bearish": 20,
+  "news_tone": 0.02,
   "top_positive": [
    "RAILTEL",
-   "MARKOLINES",
    "ABB",
    "GODFRYPHLP",
-   "NETWEB",
-   "LAURUSLABS"
+   "KROSS",
+   "LAURUSLABS",
+   "AGARIND"
   ],
   "top_negative": [
-   "ZEEL",
-   "IIFL",
+   "WILLAMAGOR",
    "MPHASIS",
    "COFORGE",
    "WIPRO",
-   "INFY"
+   "INFY",
+   "AGIIL"
   ],
   "macro_themes": [
    "geopolitical risk",
+   "negative open cue",
+   "FII buying",
    "positive open cue",
    "Fed hawkish",
-   "rupee strong",
-   "FII buying",
-   "Fed dovish"
+   "rupee strong"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.539,
+   "impact": 1.921,
    "sentiment": "🟢 Bullish",
    "stocks": "RAILTEL",
    "sectors": "—",
    "type": "news",
-   "headline": "RailTel Wins ₹47.85 Crore Order from CONCOR for Smart Terminal",
-   "summary": "RailTel Wins ₹47.85 Crore Order from CONCOR for Smart Terminal",
-   "why": "Bullish for RAILTEL (order win).",
-   "sources": "PSU Connect (via Google News)",
-   "time": "22 Dec 12:32",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYTVoT1JXQS1fVHZpUUk0dDVkbXI1YW9DRlZ3UlNnYkVzcWVzQkUtb0NYYUpmSWc0WkFuRzlFM283by1xU0l5VlVPZ09EWXpqS3hxRFNLOVUwVjA4bmFRR1dVX0R4VFJXTGFYRXB0RzJTUnFGRGM5dXljNWNyVEVhLXVxVTc0TXhTbE9lY3FOaUEyTTFHT2xxOURWTUxzZDNSak5r?oc=5"
+   "headline": "RailTel Secures ₹47.85 Crore CONCOR Order; Shares Fall 2.52%",
+   "summary": "RailTel Secures ₹47.85 Crore CONCOR Order; Shares Fall 2.52%",
+   "why": "Bullish for RAILTEL (order win); reported by 2 sources.",
+   "sources": "HDFC Sky (via Google News), PSU Connect (via Google News)",
+   "time": "22 Dec 13:38",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzlCVm8xLTlocWhqajNFSjlwMlBpcmh1YmVTQmI3QnNzZHpLNTZWQUhUS3J4OUtDZ0ZSaU45Uk5SaUxTWXhUWjdlUmpnR0kxWndmYm8xSmlSM2lXQXI5U1NTN1NJUU4tV2FlVXpDeFRoQTVCblEwTGc4SUF3N3FRd01hOG9lZ2kyMld3ZUhiaWxuYmJmTVYyV3pBblRFdXNx?oc=5"
   },
   {
    "#": 2,
-   "impact": 1.204,
-   "sentiment": "🟢 Bullish",
-   "stocks": "MARKOLINES",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Markolines Expands into Marine Infrastructure Opportunities | LCC Projects Secures Major Cement Infrastructure Orders | Top Buzzing Stocks Today",
-   "summary": "Markolines Expands into Marine Infrastructure Opportunities | LCC Projects Secures Major Cement Infrastructure Orders | Top Buzzing Stocks Today",
-   "why": "Bullish for MARKOLINES (order win).",
-   "sources": "Equitymaster (via Google News)",
-   "time": "22 Dec 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQnI1UjRVMWhpcGxUVUFweEFsSGZ6VmlKMXRsaC1HMXN4RjhDX19FQjNJcUViWEJXNTVuc2ZCMlRqbXRaZEJ1TWllNDY3czlBODcySXcyVGVSNklCZjNnU0xTTkM1X2RZc1BwYmZIRHM1SXhyMWRsN3ZIazRNaTJYWGptSlgtTi1OQ3Q1LWJUSGg3amE1RVBNWHNYSFEtM003Ujk4eXcwU1VjNmpibzMya1pCWGhvajBDa3lJbEZTcVdKN3o4eVd3VEhBMThCdUtfTUEyYzFQVmhhM0FaQ0Z5TTNVeEpjdU1XZ05td0lEWmdKTWRxdzJjQkpmZGQ4WXdlUmsxcjlfLWw4UFpQRE0yWDVxYTloZUtWdTNvMUd0Q2ZoTnd1MGIxdU52aw?oc=5"
+   "impact": 1.018,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Affected financials",
+   "type": "macro",
+   "headline": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
+   "summary": "The Indian central bank has held discussions with large banks on how it should go about replenishing its FX reserves without unsettling the rupee's recent recovery, four people directly familiar with the talks said.",
+   "why": "Bearish for Affected financials (regulatory curb); reported by 2 sources.",
+   "sources": "ET Economy, BusinessLine Markets",
+   "time": "22 Dec 14:46",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-rbi-consults-banks-on-rebuilding-fx-reserves-without-hurting-rupee-sources-say/articleshow/136944532.cms"
   },
   {
    "#": 3,
-   "impact": 1.066,
-   "sentiment": "🔴 Bearish",
-   "stocks": "IIFL",
+   "impact": 0.954,
+   "sentiment": "🟡 Two-way",
+   "stocks": "ADANIENT",
    "sectors": "—",
-   "type": "filing",
-   "headline": "IIFL Finance Limited: News Verification",
-   "summary": "The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned I-T department questions IIFL Finance over Rs 9,292-crore cash splitting, initiates penalty proceedings.",
-   "why": "Bearish for IIFL (red flag).",
-   "sources": "NSE filing",
-   "time": "22 Dec 12:42",
-   "url": "https://nsearchives.nseindia.in/corporate/IIFL_22122026124140_Clarification.pdf"
+   "type": "news",
+   "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore",
+   "summary": "The latest transaction adds to a series of high-value stake sales by the US-based investment firm across major Indian companies",
+   "why": "Two-way for ADANIENT (block/stake deal); reported by 3 sources.",
+   "sources": "BusinessLine Markets, Kotak Neo (via Google News), The Economic Times (via Google News)",
+   "time": "22 Dec 10:50",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
   },
   {
    "#": 4,
-   "impact": 1.035,
-   "sentiment": "🔴 Bearish",
-   "stocks": "ZEEL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "ED searches Zee Entertainment's registered office in promoter-linked probe",
-   "summary": "Zee Entertainment said the search proceedings concluded on December 19 and clarified that there was no impact on the company's financial, operational or other activities",
-   "why": "Bearish for ZEEL (red flag).",
-   "sources": "Business Standard Companies",
-   "time": "21 Dec 20:11",
-   "url": "https://www.business-standard.com/companies/news/ed-searches-zee-entertainment-s-registered-office-in-promoter-linked-probe-126122101182_1.html"
-  },
-  {
-   "#": 5,
-   "impact": 1.021,
+   "impact": 0.942,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market, OMCs",
@@ -102,22 +88,22 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbHlJQUZ4MHdNb1FvM0w0UFJDRmUwcVZCN0tYckVNXzU3LWJyMk5LaXQ2NmpHa1FlWkd4cXlpTWtuSWdlc3prSEFWdGdNQ3YxcHVyZmZXdXI2b1BZQUliSnNOZVZqRXh1Mi1ONmRqYmtVRHM3Qi1mUHl4YVJvMlpodWNNSld6S1ZXSF92N1MxbGo4dkJFaVJkYUE4a2I1RDN3dFpNdlpjOTNZTVZweExrWmV6MGFMTnlKWVhWU0JrNGgtRWduc0FxQnl0MXJ6X2E1bFhvUEhTMEE1U3c?oc=5"
   },
   {
-   "#": 6,
-   "impact": 0.988,
-   "sentiment": "🟡 Two-way",
-   "stocks": "BANDHANBNK",
+   "#": 5,
+   "impact": 0.938,
+   "sentiment": "🟢 Bullish",
+   "stocks": "KROSS",
    "sectors": "—",
    "type": "news",
-   "headline": "GIC-backed Bandhan Financial Services explores 2027 IPO after shelving stake sale",
-   "summary": "The proposed offering could provide an exit route for longstanding foreign shareholders as the holding company evaluates fundraising options from market investors",
-   "why": "Two-way for BANDHANBNK (block/stake deal, equity dilution); reported by 2 sources.",
-   "sources": "BusinessLine Markets, Business Standard Companies",
-   "time": "22 Dec 10:34",
-   "url": "https://www.thehindubusinessline.com/markets/gic-backed-bandhan-financial-services-explores-2027-ipo-after-shelving-stake-sale/article71842048.ece"
+   "headline": "Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?",
+   "summary": "Kross shares surged 19% to ₹284.30 on Tuesday, backed by trading volumes 26.8 times the weekly average. The rally followed strong Q2FY27 results: revenue rose 79.6%, EBITDA 107.4%, and profit after tax 143.5% year on year.",
+   "why": "Bullish for KROSS (sales growth).",
+   "sources": "Mint Markets",
+   "time": "22 Dec 14:02",
+   "url": "https://www.livemint.com/market/stock-market-news/kross-shares-jump-19-in-biggest-rally-since-ipo-trading-volumes-surge-what-triggered-the-sudden-buying-interest-11797926786541.html"
   },
   {
-   "#": 7,
-   "impact": 0.975,
+   "#": 6,
+   "impact": 0.928,
    "sentiment": "🟢 Bullish",
    "stocks": "ABB",
    "sectors": "—",
@@ -130,8 +116,8 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zQ3JiRXhvTkZoYlJFeVAyUE1Vd1BvWktFR3cwSnlQZW1jYmptX0U3UXpVc3FnOENlTVlR?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.888,
+   "#": 7,
+   "impact": 0.82,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters), Importers, Broad market, OMCs",
@@ -144,8 +130,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"
   },
   {
-   "#": 9,
-   "impact": 0.871,
+   "#": 8,
+   "impact": 0.805,
    "sentiment": "🟢 Bullish",
    "stocks": "LAURUSLABS",
    "sectors": "—",
@@ -158,22 +144,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-jump-5-as-jefferies-upgrades-pharma-stock-to-buy-calls-it-the-capex-king-check-target-price-11797912596603.html"
   },
   {
-   "#": 10,
-   "impact": 0.848,
-   "sentiment": "🟡 Two-way",
-   "stocks": "M&M",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Mahindra & Mahindra Limited: Acquisition",
-   "summary": "Mahindra & Mahindra Limited has informed the Exchange about Acquisition",
-   "why": "Two-way for M&M (M&A).",
-   "sources": "NSE filing",
-   "time": "22 Dec 12:33",
-   "url": "https://nsearchives.nseindia.in/corporate/AmitDodani_22122026123137_SEIntimationMBODLIncorporation.pdf"
+   "#": 9,
+   "impact": 0.792,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Exporters, Metals, Auto parts",
+   "type": "macro",
+   "headline": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
+   "summary": "A proposed India-US trade agreement would lower additional tariffs to 17% for covered Indian goods, but, about 53% of exports may face these duties, while 40% would remain exempt.",
+   "why": "Bearish for Exporters, Metals, Auto parts (tariff / sanctions risk).",
+   "sources": "ET Economy",
+   "time": "22 Dec 15:01",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms"
   },
   {
-   "#": 11,
-   "impact": 0.831,
+   "#": 10,
+   "impact": 0.769,
    "sentiment": "🟢 Bullish",
    "stocks": "HDFCBANK",
    "sectors": "—",
@@ -186,8 +172,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-q3-results-date-2026-check-earnings-schedule-share-price-history-dividend-news-more-up-17-in-3-months-11797911201461.html"
   },
   {
-   "#": 12,
-   "impact": 0.776,
+   "#": 11,
+   "impact": 0.734,
    "sentiment": "🟢 Bullish",
    "stocks": "GODFRYPHLP",
    "sectors": "—",
@@ -200,22 +186,22 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ1BubF9BMkFZdHlwTUdsaEFuNFpsMjJ5d2ttR2JMeGR5U1pNRkRTbWVFTjBGOExLbzB5Sk5wUXZsR0VHS3AxWThPeVFpakdIUnhxWEhIbWNNRzBqM3NoTzlwZ2Rfal9BaTlETkFBMVJuZTlxcEtmaE9ZV3BZUjQ5a1NMczdjMUlCUENzY2VaRHhELXhJYTVOM1F0RE9xdFd4cy1wMEoxT2JJQ1pRWGJFX2NQYldCYUFOVFNUcGlkLVh2ejVoVzhUTTc2a1R6QjVLNmdiNGVn?oc=5"
   },
   {
-   "#": 13,
-   "impact": 0.775,
+   "#": 12,
+   "impact": 0.708,
    "sentiment": "🟢 Bullish",
-   "stocks": "NETWEB",
+   "stocks": "HCLTECH",
    "sectors": "—",
    "type": "news",
-   "headline": "Netweb Technologies Q1 FY27: PAT Surges 179.94%, AI Segment Drives Record Revenue",
-   "summary": "Netweb Technologies Q1 FY27: PAT Surges 179.94%, AI Segment Drives Record Revenue",
-   "why": "Bullish for NETWEB (strong results).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "22 Dec 00:58",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZllVeHdXSGJLWDg5QmlBc3FOazVGdlB5RlpvbTFmc2ZtRjgyejRUNmtBeUV2aUo1WWJpVm9rNzJvREVTWFk5a0N0aVc0ZkQtbkhpeV9MQ1VneHRyT0RsQUxwbk5KLTNtdGt5T0g0WmdfZGZLMTNMZGdEOEpqQkNDRnFPVFhGV1NpRnQ1bUxXNlc1dGk0b3B6YW5XZnRpRTdFRHdMdDViUEROREJQYUxka0Q5UEJQWnh5TG9IMHBB?oc=5"
+   "headline": "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",
+   "summary": "HCLTech will announce its Q3 FY27 results on January 12, 2027, when its board will also consider a fourth interim dividend. The trading window is closed from December 25 until 48 hours after the results.",
+   "why": "Bullish for HCLTECH (shareholder payout).",
+   "sources": "Mint Markets",
+   "time": "22 Dec 14:12",
+   "url": "https://www.livemint.com/market/hcl-tech-q3-results-dividend-2026-announcement-news-check-earnings-schedule-share-price-history-yield-for-it-major-11797925723015.html"
   },
   {
-   "#": 14,
-   "impact": 0.748,
+   "#": 13,
+   "impact": 0.694,
    "sentiment": "🟢 Bullish",
    "stocks": "VAML, AGARIND",
    "sectors": "—",
@@ -228,8 +214,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-anil-agarwals-company-to-announce-first-ever-repurchase-after-demerger-today-11797909231756.html"
   },
   {
-   "#": 15,
-   "impact": 0.743,
+   "#": 14,
+   "impact": 0.681,
    "sentiment": "🟢 Bullish",
    "stocks": "RVNL",
    "sectors": "—",
@@ -242,8 +228,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html"
   },
   {
+   "#": 15,
+   "impact": 0.675,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Large caps, Banks",
+   "type": "macro",
+   "headline": "FPIs buy Financial Services shares worth ₹1.06 lakh crore since November 2026; will this inflow sustain?",
+   "summary": "FPIs have pumped over ₹1 lakh crore in financial services stocks since November 2026. Experts said that the buying activity could continue for some time, albeit with less intensity.",
+   "why": "Bullish for Large caps, Banks (FII buying).",
+   "sources": "Mint Markets",
+   "time": "22 Dec 14:00",
+   "url": "https://www.livemint.com/market/stock-market-news/fpis-buy-financial-services-shares-worth-rs-1-06-lakh-crore-since-november-2026-will-this-inflow-sustain-11797927569393.html"
+  },
+  {
    "#": 16,
-   "impact": 0.713,
+   "impact": 0.659,
+   "sentiment": "🔴 Bearish",
+   "stocks": "WILLAMAGOR",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Williamson Magor & Company Limited: Resignation of Director/KMP/SMP",
+   "summary": "Williamson Magor & Company Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "why": "Bearish for WILLAMAGOR (board change).",
+   "sources": "NSE filing",
+   "time": "22 Dec 15:32",
+   "url": "https://nsearchives.nseindia.in/corporate/WILLAMAGOR_ROID_106189_KMP_Doc.zip"
+  },
+  {
+   "#": 17,
+   "impact": 0.658,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -256,8 +270,36 @@
    "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-despite-rising-tensions-in-strait-of-hormuz/article71843824.ece"
   },
   {
-   "#": 17,
-   "impact": 0.628,
+   "#": 18,
+   "impact": 0.591,
+   "sentiment": "🟡 Two-way",
+   "stocks": "BANDHANBNK",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
+   "summary": "The IPO could be among India's biggest financial services ‌listings next year",
+   "why": "Two-way for BANDHANBNK (block/stake deal).",
+   "sources": "Business Standard Companies",
+   "time": "22 Dec 10:34",
+   "url": "https://www.business-standard.com/companies/news/bandhan-financial-services-eyes-ipo-in-2027-after-shelving-stake-sale-plans-126122200088_1.html"
+  },
+  {
+   "#": 19,
+   "impact": 0.59,
+   "sentiment": "🟡 Two-way",
+   "stocks": "BSE",
+   "sectors": "—",
+   "type": "news",
+   "headline": "StarlinePS Enterprises (BSE:540492) Completes 38.46% Equity Stake Acquisition",
+   "summary": "StarlinePS Enterprises (BSE:540492) Completes 38.46% Equity Stake Acquisition",
+   "why": "Two-way for BSE (M&A).",
+   "sources": "Kalkine India (via Google News)",
+   "time": "22 Dec 13:37",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTVJNZ0FsMGRmVkpDZjJIamF5MVpaU0JtcHU2MlZmeldjRWZLUXVqSm81cWRQdllJTlVFYkd6N2QtdWFZa2RHOFdPdEtIY1l3UDhMVzI1ZUdDeXI4THRHVjF1WnNqWldnTVdWczdqMllUbTNiSTFIaEVGLXFDTkVDbG1BNFhwbHU0YjFqeEtQVFpVZVR0bF9RUGN2M1JFNGs1NXRNNG9ER1p3bWQtTHhrbUJ5TWpoRWZtMlZhem01bEtFRkg4cjM0eFB4NHp3YUlESXFTeTFuekVvY2JTck5yakU5SE16YTE2RUdiLQ?oc=5"
+  },
+  {
+   "#": 20,
+   "impact": 0.582,
    "sentiment": "🟢 Bullish",
    "stocks": "IRCON",
    "sectors": "—",
@@ -270,8 +312,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/ircon-dividend-railway-psu-to-announce-1st-interim-cash-reward-of-fy27-soon-check-meeting-date-11797908887852.html"
   },
   {
-   "#": 18,
-   "impact": 0.564,
+   "#": 21,
+   "impact": 0.522,
    "sentiment": "🔴 Bearish",
    "stocks": "MPHASIS, COFORGE, WIPRO, INFY",
    "sectors": "—",
@@ -284,8 +326,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html"
   },
   {
-   "#": 19,
-   "impact": 0.552,
+   "#": 22,
+   "impact": 0.508,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -298,8 +340,22 @@
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms"
   },
   {
-   "#": 20,
-   "impact": 0.526,
+   "#": 23,
+   "impact": 0.489,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market",
+   "type": "macro",
+   "headline": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump",
+   "summary": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump",
+   "why": "Bearish for Broad market (negative open cue, momentum low).",
+   "sources": "CNBC TV18 (via Google News)",
+   "time": "22 Dec 13:09",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmFXZGxiQllhajdDX0hDbGxhd1pDLWQwUDUwbUpVRV9HSFdvbXNqR1FvWDRTeUphb082blZtWEx0ZmxhRnY0SFlHUWI0U0J0dmtiMUVhYXV3emd3VWVjaEJmSWQzQXB2eG1IeldVMWt0Yk50OVBVZVp0SU91QUVfRmt2eWFCVnNuSEkyZGVOWUg1dElmUGpBTHNpTEhkeEU3TktnNGc4SXdsSkZtb25MN3lWZEhmMnBBaERJVktHUVlHbzIzc3E5ZUtqSWZkeVZPTkNfeEtfVUHSAd4BQVVfeXFMT2hZelVaSk5iUTBYUzB2SW45TVhpQk9rcU5UYy1Eclp5M0lkRV9rdmhiUW5IYVI2aGlQeHNwVXpzNXFabTRRZS1Va0lOUlBPM29WSGxJNEQzVFBxNHU4WW44bmVDR3hfZmxXcUFkTkhZYm5aZ2xLNmQ0RnFFNkJrR0ZqUXE5NTl6a25xaUJid2E3SHVzUXIzb2kyMlpnV0FPeXcwNGY2bkxyVzhRN1VyQVNNUDkxV2FvM1hldi1Nb2NhVUx6bUU4WXBYR203UTJ0M3Uyanl4TDl2REZnRmln?oc=5"
+  },
+  {
+   "#": 24,
+   "impact": 0.488,
    "sentiment": "🟡 Two-way",
    "stocks": "IIFL, BEML",
    "sectors": "—",
@@ -312,74 +368,18 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbkk0dWptM24zT3dSb0Jra0FNbWt3TkZ0em5HanFMb2FTZV9RZUFRd21qakxQcGZEbktHcWs2XzdxZTlJcXp5bVVpTE1JSWpzYTk0MVBGcWxHZUVGdWJ1QVFZRHFKQmNOdmVCWmlpUUlsNHdjeEE1RVRhdEx0WThPQk9B?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.508,
+   "#": 25,
+   "impact": 0.477,
    "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher",
-   "summary": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "The Economic Times (via Google News)",
-   "time": "22 Dec 07:58",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5"
-  },
-  {
-   "#": 22,
-   "impact": 0.465,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Affected financials",
-   "type": "macro",
-   "headline": "RBI tightens rules for government securities trading, mandates T+1 settlement",
-   "summary": "The new framework covers outright trades, short sales and when-issued transactions, while introducing reporting requirements and limits for market participants",
-   "why": "Bearish for Affected financials (regulatory curb).",
-   "sources": "BusinessLine Markets",
-   "time": "21 Dec 20:06",
-   "url": "https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece"
-  },
-  {
-   "#": 23,
-   "impact": 0.461,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Refinery attacks force Russia to cut oil output to 23-year low",
-   "summary": "Refining rates collapsed to post-Soviet era lows last month and led to fuel shortages across the country, according to the International Energy Agency",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "BusinessLine Markets",
-   "time": "21 Dec 19:41",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low/article71841140.ece"
-  },
-  {
-   "#": 24,
-   "impact": 0.459,
-   "sentiment": "🔴 Bearish",
-   "stocks": "SJVN",
+   "stocks": "AGIIL, AGI",
    "sectors": "—",
    "type": "news",
-   "headline": "PSU stock under ₹100 jumps 13%: SJVN share price surges on heavy volumes; Navratna stock falls 23% in 2026 | Buy?",
-   "summary": "SJVN shares rose 13% on heavy trading, supported by developments in renewable energy and battery storage.",
-   "why": "Bearish for SJVN (sales decline, power-cost saving).",
+   "headline": "AGI Infra share price crashes 20% to lower circuit, biggest fall since mainboard listing: Here's why",
+   "summary": "AGI Infra share price hit a 20 per cent lower circuit on Tuesday amid reports of ED raids at multiple locations in Punjab, including the premises of its managing director.",
+   "why": "Bearish for AGIIL, AGI (momentum low).",
    "sources": "Mint Markets",
-   "time": "22 Dec 11:22",
-   "url": "https://www.livemint.com/market/stock-market-news/psu-stock-under-rs-100-jumps-13-sjvn-share-price-surges-on-heavy-volumes-navratna-stock-falls-23-in-2026-buy-11797917947408.html"
-  },
-  {
-   "#": 25,
-   "impact": 0.451,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "Large caps, Banks",
-   "type": "macro",
-   "headline": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 22",
-   "summary": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 22",
-   "why": "Bullish for Large caps, Banks (FII buying).",
-   "sources": "NDTV Profit (via Google News)",
-   "time": "22 Dec 07:08",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLUdfNG05VFdBUXl0UWd1RE05RVg5aG05LTBTMkh5NTd4VkNLSnlOMEtyNV9SVnZObkw0dDc0Y0syX0d3cmpQNl91MnZyd09yOTQ4ZTNFWE1keUhDRlJUdFBDUkdwUDZ6SGpPdjhmYkMza0c5anVGMmotSjNhc3MtM2dPbUxvMHNnLUsyRXh0QVRiZHBXUk1IRnVEUDlBTWRYaFlhSzNjNG8wd2drdV85dURrYjNRN0c3eDU0VzRYUUhINEg2UGVQeE9fQ0k5Tm1DakFHZDdwSEI5Tl9mMmZwYXFPZkRyQzF1QUN3V3p30gH2AUFVX3lxTE1xcXhXNDBxQUdZc0g1NWtoTzB6anRpbjhzSzFQU003ZEpBWFU0cl92aGZrQ3pwZGIwaDhwRGx3T0JSNWZ5WGdwNVpHTGozM2lkckhzc2xmWENaTE1EcmR2d2EzcTN5M0tkWnJNanlERkpHLV9qY1ZZN3htVkU0N3o2Y2p6RS1VZ0p0OURvNmFjaGZJd0JQQV9LdU1aUS1SX2t2c0x3QXoxNHNoTV9mVG9nVzI5RFptbVJtVTRZUXgwcHpiLVNqWVBWVV82UldMVHlzSHdWQklMY0FjVzBfUU1JZUNiN0FpbVA3MExITE8zV2plZUJvdw?oc=5"
+   "time": "22 Dec 14:27",
+   "url": "https://www.livemint.com/market/stock-market-news/agi-infra-share-price-crashes-20-to-lower-circuit-biggest-fall-since-mainboard-listing-heres-why-11797928486584.html"
   }
  ],
  "sources": [
@@ -451,17 +451,17 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 55
+   "items": 56
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 95
+   "items": 92
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 8
+   "items": 9
   },
   {
    "source": "BSE filings",
