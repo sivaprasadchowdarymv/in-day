@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-12-23T13:20:36.770769+05:30",
- "generated_ist": "Wed 23 Dec 2026, 13:20 IST",
+ "generated_at": "2026-12-23T15:21:53.331882+05:30",
+ "generated_ist": "Wed 23 Dec 2026, 15:21 IST",
  "brief": {
-  "bullish": 16,
+  "bullish": 14,
   "bearish": 33,
-  "news_tone": -0.35,
+  "news_tone": -0.4,
   "top_positive": [
-   "ZEEL",
+   "CUPID",
    "VAML",
    "MOTILALOFS",
    "POLYMED",
-   "BOSCHLTD",
-   "AGARIND"
+   "IOC",
+   "BOSCHLTD"
   ],
   "top_negative": [
-   "IIFL",
-   "RATNAVEER",
-   "HUBTOWN",
    "AGIIL",
    "AGI",
-   "ADVENZYMES"
+   "RATNAVEER",
+   "HUBTOWN",
+   "SUZLON",
+   "JIOFIN"
   ],
   "macro_themes": [
    "geopolitical risk",
    "crude up",
+   "Fed hawkish",
    "FII selling",
    "strike",
-   "crude down",
-   "Fed hawkish"
+   "negative open cue"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.364,
-   "sentiment": "🔴 Bearish",
-   "stocks": "IIFL",
+   "impact": 2.208,
+   "sentiment": "🟢 Bullish",
+   "stocks": "CUPID",
    "sectors": "—",
    "type": "news",
-   "headline": "No income-tax order imposing any penalty, clarifies IIFL Finance",
-   "summary": "Shares shed 15% in two days; JPMorgan downgrades stock",
-   "why": "Bearish for IIFL (clarification, red flag, broker downgrade).",
-   "sources": "Business Standard Markets",
-   "time": "22 Dec 19:32",
-   "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-shed-15-in-two-days-jpmorgan-downgrades-the-stock-126122201198_1.html"
+   "headline": "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares",
+   "summary": "Cupid shares rebounded 4% after promoter Aditya Kumar Halwasiya bought 9.2 lakh additional shares, raising his stake from 34.71% to 34.78%. The company’s stock has surged 296% in 2026, following a 584% gain in 2025.",
+   "why": "Bullish for CUPID (promoter buying).",
+   "sources": "Mint Markets",
+   "time": "23 Dec 14:55",
+   "url": "https://www.livemint.com/market/stock-market-news/up-115-in-6-months-multibagger-stock-cupid-jumps-as-promoter-aditya-kumar-halwasiya-buys-9-20-000-fresh-shares-11798014575325.html"
   },
   {
    "#": 2,
-   "impact": 1.314,
+   "impact": 1.216,
    "sentiment": "🟢 Bullish",
    "stocks": "POLYMED, MOTILALOFS",
    "sectors": "—",
@@ -61,21 +61,21 @@
   },
   {
    "#": 3,
-   "impact": 1.246,
+   "impact": 1.134,
    "sentiment": "🟢 Bullish",
-   "stocks": "ZEEL",
+   "stocks": "IOC",
    "sectors": "—",
    "type": "news",
-   "headline": "Zee promoter stake rises to 4.28% from 3.99% after ₹600 crore share buyback",
-   "summary": "Zee Entertainment extinguished 6.59 crore equity shares bought back at ₹91 apiece, reducing its outstanding equity capital by 6.86 per cent to 89.46 crore shares",
-   "why": "Bullish for ZEEL (promoter buying, stake up, buyback).",
-   "sources": "Business Standard Companies",
-   "time": "22 Dec 20:14",
-   "url": "https://www.business-standard.com/companies/news/zee-promoter-stake-rises-to-4-28-from-3-99-after-600-crore-share-buyback-126122201281_1.html"
+   "headline": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares ₹3/share payout | Check record date",
+   "summary": "Indian Oil Corporation has declared an interim dividend of ₹3 per share for FY27, equal to 30% of its ₹10 face value. December 30, 2026, is the record date.",
+   "why": "Bullish for IOC (shareholder payout); reported by 3 sources.",
+   "sources": "Mint Markets, Upstox (via Google News), NDTV Profit (via Google News)",
+   "time": "23 Dec 14:01",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html"
   },
   {
    "#": 4,
-   "impact": 1.146,
+   "impact": 1.061,
    "sentiment": "🔴 Bearish",
    "stocks": "RATNAVEER, HUBTOWN, AGIIL, AGI",
    "sectors": "—",
@@ -89,7 +89,7 @@
   },
   {
    "#": 5,
-   "impact": 1.132,
+   "impact": 1.044,
    "sentiment": "🟢 Bullish",
    "stocks": "BOSCHLTD",
    "sectors": "—",
@@ -103,7 +103,7 @@
   },
   {
    "#": 6,
-   "impact": 1.071,
+   "impact": 0.989,
    "sentiment": "🟢 Bullish",
    "stocks": "VAML",
    "sectors": "—",
@@ -117,21 +117,35 @@
   },
   {
    "#": 7,
-   "impact": 1.006,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
+   "impact": 0.876,
+   "sentiment": "🟡 Two-way",
+   "stocks": "GODREJIND",
    "sectors": "—",
-   "type": "news",
-   "headline": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-   "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence.",
-   "why": "Bearish for broad market (red flag, top-level exit, board change); reported by 3 sources.",
-   "sources": "ET Markets, ET Stocks, Business Standard Companies",
-   "time": "23 Dec 09:48",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms"
+   "type": "filing",
+   "headline": "Godrej Industries Limited: Acquisition",
+   "summary": "Godrej Industries Limited has informed the Exchange about Acquisition",
+   "why": "Two-way for GODREJIND (M&A).",
+   "sources": "NSE filing",
+   "time": "23 Dec 15:15",
+   "url": "https://nsearchives.nseindia.in/corporate/Anupama_23122026151351_GILFURTHERINVESTMENT23122026.pdf"
   },
   {
    "#": 8,
-   "impact": 0.786,
+   "impact": 0.836,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "ASX bounces higher in broad advance; oil prices jump",
+   "summary": "ASX bounces higher in broad advance; oil prices jump",
+   "why": "Bearish for OMCs, Paints, Aviation, Tyres (crude up); reported by 4 sources.",
+   "sources": "The Age (via Google News), WAtoday (via Google News), SMH.com.au (via Google News), Brisbane Times (via Google News)",
+   "time": "23 Dec 05:34",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFNwd0ktSTVINGlVRzU2MGhXRVc1UjM0WlVwcW1Pb3c5TjlRMmtiVm5WWG1aRS1Ld0lHdEpBbjcxdklHRktuTGMxQnBqT3dOSVo5XzR0OFhyV3pfb2dMaFdlTENpOXExc0NiZF9KalpaMnQwci1zclF5WEFFVWRBbUczbFNiMzZfRElaUFM0MXJtVlliQTkxZjBUYkpwc29UdE96QzJiNVg3Mk1KdU9UVlM1UmxLSWJjRXlxWURtQ0gwc0VO?oc=5"
+  },
+  {
+   "#": 9,
+   "impact": 0.729,
    "sentiment": "🟢 Bullish",
    "stocks": "VAML, AGARIND",
    "sectors": "—",
@@ -144,8 +158,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html"
   },
   {
-   "#": 9,
-   "impact": 0.75,
+   "#": 10,
+   "impact": 0.693,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -158,22 +172,8 @@
    "url": "https://www.thehindubusinessline.com/markets/indian-bonds-stuck-in-narrow-range-as-oil-prices-rise-above-93/article71847774.ece"
   },
   {
-   "#": 10,
-   "impact": 0.75,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
-   "type": "macro",
-   "headline": "ASX bounces higher in broad advance; oil prices jump",
-   "summary": "ASX bounces higher in broad advance; oil prices jump",
-   "why": "Bearish for OMCs, Paints, Aviation, Tyres (crude up); reported by 3 sources.",
-   "sources": "The Age (via Google News), SMH.com.au (via Google News), Brisbane Times (via Google News)",
-   "time": "23 Dec 05:34",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFNwd0ktSTVINGlVRzU2MGhXRVc1UjM0WlVwcW1Pb3c5TjlRMmtiVm5WWG1aRS1Ld0lHdEpBbjcxdklHRktuTGMxQnBqT3dOSVo5XzR0OFhyV3pfb2dMaFdlTENpOXExc0NiZF9KalpaMnQwci1zclF5WEFFVWRBbUczbFNiMzZfRElaUFM0MXJtVlliQTkxZjBUYkpwc29UdE96QzJiNVg3Mk1KdU9UVlM1UmxLSWJjRXlxWURtQ0gwc0VO?oc=5"
-  },
-  {
    "#": 11,
-   "impact": 0.641,
+   "impact": 0.598,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -187,21 +187,7 @@
   },
   {
    "#": 12,
-   "impact": 0.626,
-   "sentiment": "🟢 Bullish",
-   "stocks": "CANFINHOME, CANBK",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Can Fin Homes dividend 2026: Canara Bank-backed firm declares 2nd interim dividend | Check payout, record date, yield",
-   "summary": "Can Fin Homes dividend 2026: The company's board approved the interim dividend at its meeting on Tuesday, December 22, 2026. It has set December 29, 2026, as the record date to determine eligible shareholders entitled to receive the payout.",
-   "why": "Bullish for CANFINHOME, CANBK (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "23 Dec 08:49",
-   "url": "https://www.livemint.com/market/stock-market-news/can-fin-homes-dividend-2026-canara-bank-backed-firm-declares-2nd-interim-dividend-check-payout-record-date-yield-11797994325939.html"
-  },
-  {
-   "#": 13,
-   "impact": 0.618,
+   "impact": 0.574,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -214,36 +200,8 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXhjUkZVczJwNDFTcUM1RVNVb1haUkhESGlpWXd0WjhsQU9telFvZmowWWxYM2RoeG1XRUdGcXlEMWktcmtJbjdVNzV1X3Mxdm5ETFFtLTZwbUhYX1JfaFd0XzV1SXFWbkphWmRtOVdTRy1VMDBDTU1LbWVQU2ZkTUpZSmxvMFdKS0ZkNDA5bHU0Y1hZNUVRcGtRRVR3N0VNNUxraWxMU1lGbG14NEhMZE9nQkRnRUtackxEcG5VRXdHTnUwVk11OVdab3VwRzNBUlp2SFdfcw?oc=5"
   },
   {
-   "#": 14,
-   "impact": 0.616,
-   "sentiment": "🟢 Bullish",
-   "stocks": "IOC",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Indian Oil dividend 2026: IOC board meeting today to announce amount per share, record date",
-   "summary": "Indian Oil dividend 2026: Indian Oil board meeting is scheduled to take place to announce dividend per share amount. IOC board could also announce the dividend record date and payment date.&nbsp;",
-   "why": "Bullish for IOC (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "23 Dec 08:24",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-board-meeting-today-to-announce-amount-per-share-record-date-11797993582483.html"
-  },
-  {
-   "#": 15,
-   "impact": 0.576,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market",
-   "type": "macro",
-   "headline": "Up 10% in a month! Why small-cap energy stock is rising 13% today despite Sensex, Nifty fall? Do you own? Check returns",
-   "summary": "The small-cap energy stock jumped 13.62% to ₹549.50 in late-morning trade on the NSE, after touching an intraday high of ₹554.75. It had closed at ₹483.65 in the previous trading session.",
-   "why": "Bearish for Broad market (negative open cue); reported by 2 sources.",
-   "sources": "Mint Markets, Livemint (via Google News)",
-   "time": "23 Dec 12:59",
-   "url": "https://www.livemint.com/market/stock-market-news/up-10-in-a-month-why-small-cap-energy-stock-jindal-drilling-and-industries-is-rising-13-despite-sensex-nifty-fall-11798008759309.html"
-  },
-  {
-   "#": 16,
-   "impact": 0.569,
+   "#": 13,
+   "impact": 0.537,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -256,8 +214,36 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.554,
+   "#": 14,
+   "impact": 0.53,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market",
+   "type": "macro",
+   "headline": "Up 10% in a month! Why small-cap energy stock is rising 13% today despite Sensex, Nifty fall? Do you own? Check returns",
+   "summary": "The small-cap energy stock jumped 13.62% to ₹549.50 in late-morning trade on the NSE, after touching an intraday high of ₹554.75. It had closed at ₹483.65 in the previous trading session.",
+   "why": "Bearish for Broad market (negative open cue); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "23 Dec 12:59",
+   "url": "https://www.livemint.com/market/stock-market-news/up-10-in-a-month-why-small-cap-energy-stock-jindal-drilling-and-industries-is-rising-13-despite-sensex-nifty-fall-11798008759309.html"
+  },
+  {
+   "#": 15,
+   "impact": 0.525,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Sebi to probe SpiceJet auditors resignation: Chairman Tuhin Kanta Pandey",
+   "summary": "The airline's auditor resigned in early December, citing a persistent inability ​to obtain sufficient audit evidence",
+   "why": "Bearish for broad market (red flag, top-level exit, board change).",
+   "sources": "Business Standard Companies",
+   "time": "23 Dec 09:48",
+   "url": "https://www.business-standard.com/companies/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-126122300142_1.html"
+  },
+  {
+   "#": 16,
+   "impact": 0.512,
    "sentiment": "🟢 Bullish",
    "stocks": "VEDL, VOGL, HINDZINC, VAML",
    "sectors": "—",
@@ -270,8 +256,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-oil-gas-vs-hindustan-zinc-vs-vedanta-aluminium-metal-best-vedanta-stock-to-buy-amid-share-buyb-11797998340044.html"
   },
   {
-   "#": 18,
-   "impact": 0.53,
+   "#": 17,
+   "impact": 0.498,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -284,8 +270,64 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa2Z4Q2VxbHhlcEtKZ1gtNmhPZDdITkoyTnhFZGdXX0hvbzR0YW1VLTVvWnF2d1E1dzZlUGlGc25BSXJrZnEtTXNDVzlleG5fMks1MnBBWWtmUnh4RldkNmNRMU1ZUUluNzhpc1VDN2VFNlZjSzh3QkZEQ0FlYTNmaDVvN3B6OEQ0R1daa1JWb3hOQm04NDduWjVhM2VHNTJMV29mT3Y4bmM1bVNkZ0RQQjdEaW93YUZ5RkxwTU5seGJGWTRacWZHZjZTeXFCMFA4RnJ4ZHlYNjh4VHfSAeIBQVVfeXFMUGlNeVg0WlFPT05oXzJUZEZwWXUzZmFQeDRfRE1aOVJCYkswdVZ1UEtNQWNBTlM1c2JfYXM4MGRCUlNNbWYyNG5FLWpEQ3E5Z2xNdmNxMUdjaHNJM2stNjk5U3llb0xKNGR6dDlSZ2Vac2xzT2NtNEpNWkI2cDIzellmV2xGQzBncVItOXJudU93WHZBclZNWGk5N0FhTEU2U3hiT0J5Tzd1V21fQ0g4dlVkVndqSVZQNlQ0YTY2aEx3a2xzZGZCRU84a1FZMF84SHpWTkhKX3d1TmxJUmYtN0Vsdw?oc=5"
   },
   {
+   "#": 18,
+   "impact": 0.49,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Gold, silver steady as markets await US PCE data and possible Fed rate hike",
+   "summary": "Gold, silver steady as markets await US PCE data and possible Fed rate hike",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "FlipItMoney (via Google News)",
+   "time": "23 Dec 14:41",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlF5T1ZSeE1DWTRocWpybGwzOVc5QWhZbkpZaDBFX3J1czhXZnlsQWhQSm5UYWdKTTJ0YXhVek1aVXYxNmtYM096RzBsWFhEX0JjUC1RZklvcjB0OEZsN1g3R0NOWHYzWUppSEdIc2U4UlhZcG1sSFBpRExka01FYm1wYjAteWgwRjhEWDlGZUstYzY0SHB6N0NtLXY5VDFiRHM4?oc=5"
+  },
+  {
    "#": 19,
-   "impact": 0.509,
+   "impact": 0.488,
+   "sentiment": "🔴 Bearish",
+   "stocks": "AGI, AGIIL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained",
+   "summary": "Small-cap stock AGI Infra Ltd plunged 20% on Wednesday, extending its losses to 40% over two trading sessions.",
+   "why": "Bearish for AGI, AGIIL (momentum low).",
+   "sources": "Mint Markets",
+   "time": "23 Dec 14:47",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-agi-infra-hits-20-lower-circuit-today-crashes-40-in-two-days-whats-behind-the-plunge-explained-11798016164955.html"
+  },
+  {
+   "#": 20,
+   "impact": 0.488,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "US dollar’s rally may continue into 2027 as Fed stays hawkish",
+   "summary": "US dollar’s rally may continue into 2027 as Fed stays hawkish",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "The Economic Times (via Google News)",
+   "time": "23 Dec 14:36",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT0VJS1pkRG8tSTZLRUJkZVRzcEJ4emZKLW9YTThCaVBGUTYwOUhJNlU5eDliT1V5NnNMbVg5cVZBeEkxbEJoVEhsc2JEVUxGd2dIU2Ixd0ZLVnZHNWRJOGpITWk3bmxPVmZBZVEzTWZrOFFiT2JMMWVULVBoam9aV2EzWTNRbHU0U3RUcjYxOEJSUnVzVTVOaUd5ZUI4MHZFSDluX3NzWkxObUFCT2NXeHdfTmdUWFRUOXB5QkVTaVdNWjY2N2FSa0gxaDBLYl9yNGlxbkNSdjJ2VEU1MGNyV0RyRHPSAeoBQVVfeXFMUDN1Yzh4ZmNfMXVpTVo1NjdSZVlxci1qVW1rSHRMT1QtMGFTdDNwbnZZUFRNYTNsSjdWRWFoeHd3OWxWQVdOejRjekJ0N2FwMjgyZTh6OEg2Mk0yRW9lR3lDdC1KWGRSQ19nVG5xdnFxMHU0UnZuVWN3TGdjd29wRWpRbFM1dEFINEFMMmdCU053a1pMQTFhc2NzcDFSbG8zYWhydXp1Z1A0VkxxU2xxWFZiUmREOWFQbHBaNldmX01xanJ0a2NNbG95YUVFMjczaDI2bjNldENGYXNWMjluRVpnRVpwanA1dW1B?oc=5"
+  },
+  {
+   "#": 21,
+   "impact": 0.482,
+   "sentiment": "🔴 Bearish",
+   "stocks": "SUZLON",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
+   "summary": "Suzlon Energy share price opened at ₹31 on NSE today, as compared to previous close of ₹31.02 on Tuesday and touched an intraday high of ₹31.86 on December 23.",
+   "why": "Bearish for SUZLON (momentum low).",
+   "sources": "Mint Markets",
+   "time": "23 Dec 14:29",
+   "url": "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html"
+  },
+  {
+   "#": 22,
+   "impact": 0.474,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -298,22 +340,36 @@
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOT20zVHpGRWJWX3FtU0lCWlZkWDU5VnlGVkpZMlRaaGFKYldNLWRSMVlnd2gtU0V3QlZRV3oxNlFwa3puY25FZTdQaDNndnJmN1hSWDVPRV9sQzgwS25EMUZtNXh3V2x3OHdTT2R6Ylc2MnBfaTVZVW1XNEJDQjlTWDFiZWZzeE4wZGpZcnQ0VUVlVzBEcGxrc3VPRjRPZGVjbllBVG9mUU9jZm11TFBqaEUwaUhOY1BCdmo0R0drTlktcHZTNjFqSzFoamFPZWtOSjd5czFfODFhUWVCdGJ0Y3hkX3lhdEZON1NPTURlOUZtMFQtT25pTUFqVEJKMDhFRjQ2UmRGUEhHWmZEaHRBV0doUEpaclJsSF96cXFrdXfSAaYCQVVfeXFMT0YyTnVMd2Jsd2xTbzg1cGdmZjJSc1h1LW5FcDNGWTNwNjJwOWhCMHhGckU3WWxjRklmb2xXdDBXNzRsczk2eUpiUTZDa2dFeHRGVzlwQ3RYQmpZY2UxaUdVZkdRNlpVVjc2Q0hjMmVHa2g3blVMNFVPa3IxWVJNVVQyWGtmMkdOSkM2M1NSamRSYS0yMWVzbTZORmJyUlpDUk1RNzRQUXNGYUlZVjBhNnVkODZUdjlyV1N6d0JOdmJhSGoyTU5nSEprc2ZIcEtJWXFzUElYOTNES0ZPMm50SkRXLXJObjFHcEpjQ2tUWThKX0dGTjg1cS1WVlgxWWVWbkZ6c0ZpQzZ6TW16bGh1THFvNlZRSGlFWGNpT3dTUmVsOFZObm13?oc=5"
   },
   {
-   "#": 20,
-   "impact": 0.468,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Exporters, Metals, Auto parts",
-   "type": "macro",
-   "headline": "A tariff reset for Bharat’s farms: Turning relief into export opportunity",
-   "summary": "The trade agreements offer relief from tariff-related uncertainty, restore a measure of competitiveness for Indian exporters",
-   "why": "Bearish for Exporters, Metals, Auto parts (tariff / sanctions risk).",
-   "sources": "ET Economy",
-   "time": "22 Dec 20:16",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/a-tariff-reset-for-bharats-farms-turning-relief-into-export-opportunity/articleshow/136955105.cms"
+   "#": 23,
+   "impact": 0.465,
+   "sentiment": "🟡 Two-way",
+   "stocks": "MARICO",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Marico stock completes 51% Bonorizon stake acquisition",
+   "summary": "Marico stock completes 51% Bonorizon stake acquisition",
+   "why": "Two-way for MARICO (M&A).",
+   "sources": "AD HOC NEWS (via Google News)",
+   "time": "23 Dec 06:51",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0ZQYmhpekoyZVJmRDY0RXVDMlZmb1ZqVlJuclpvbk93QUxYM0preHlQdEZKaVplaGFsXzFzOUFVckNtY2lhV01vdUlPM1VqTFIzeTR5TnlHaFR2ZEVScjdXU1pmMzdpYWg3UmV1WXQ0RXpLYmJHWXplei1CMDh4OXdZbkUzemZ3OXNIaW1uLUpBZG14UnFONXZ0VC1URjNCTElucmNRX2tKZ0dYMjcxV05sdm5raFBRZ2JLeA?oc=5"
   },
   {
-   "#": 21,
-   "impact": 0.444,
+   "#": 24,
+   "impact": 0.425,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "Large caps, Banks",
+   "type": "macro",
+   "headline": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 23",
+   "summary": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 23",
+   "why": "Bullish for Large caps, Banks (FII buying).",
+   "sources": "NDTV Profit (via Google News)",
+   "time": "23 Dec 07:18",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeWdkZGhCYTJyM1hoUWxjMGRFNWF5bUNQQ3l2NjF6NGs3d1czY0dsdWxzUlpVUnhpLXlPMVBRMWVFOTBLWldmNlhVLVJ6WnNpVU5zTEhmcDZnVVptZHpFMmgxUmg3Wmd1dl9ZUUQ2dTQwdW94N1phTmhleUpjMGxVc3JQQVJ3SzZVaFo4by1WSHA4U1pVbmR3ZlJ4dUtpLTl6ajQxbDk0dWFoTUVWNjc1NmJoWFRTZWUwMlNfcDFNbVZhTWxVWVBxRFZTSEFJYnQ4cTZ2aU5kT2s5ZjEtaTB0MklDUHRrWVRDbkg3MG1n0gH2AUFVX3lxTE1QOFdHNTZ2MzAxT0ZwWC14ZmZHRkp3VmN5X2xHZ2gtWTNJa0k5cmZxZnpKM2lmSTRIN3JqZE5qYU1iOVZ2RzdKTmJuOXF6RHNvNDQ5MDQ3NkFKS0o4enh2NmpPNWlxZTlqZHRTZUVfSy1JcThVYjZRc29oazJjN1dsVE02cHlqd19DNS1oREcxOHFTck5oWHVpZVY4UmQzTGtmZEdJSHdQYURjUUJHaDhMMTJGSFdfbXZXUzdiTDJRMTM3ZC1tWXc3MHRMODF4RTBUNjI0Ums5SUZNUjlKci1wUGJtOHdRWGFXUldoZWJxeGpPbjRWUQ?oc=5"
+  },
+  {
+   "#": 25,
+   "impact": 0.418,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -324,62 +380,6 @@
    "sources": "CEO Economy (via Google News)",
    "time": "23 Dec 03:51",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BajNjSGozcXA5SzBqc3A4RXp1bkVGMWVBSklZRWZYZjRGMm5MMFBJMmxzcFVaejhsODJtTFZMU05fbVR4cDlrM2syRHBjTW5sajl3a2k4M09sNXlwbXF6YkdXMkM?oc=5"
-  },
-  {
-   "#": 22,
-   "impact": 0.431,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Large caps, Banks",
-   "type": "macro",
-   "headline": "Crude Above $90, FII Selling Keeps Stock Markets In Red",
-   "summary": "Crude Above $90, FII Selling Keeps Stock Markets In Red",
-   "why": "Bearish for Large caps, Banks (FII selling).",
-   "sources": "Times Now (via Google News)",
-   "time": "23 Dec 09:30",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajlUczZHTEl0RVNVWDRrYmkyZ0lLZllZYnhieE8yVzF3bFZXalcyQ1J2ZE5zNExNOGsyZ3M4RW5Jdy15UG1DV1NDbGZ0ZXdwOUxmNDI1Vm14M25yT01kTC1LRXNlZFdqUjV5Wmp1dnU2XzBtQjViNWp5UFlfaWcyc1IzY0VOdXRTdTR1U0tmX2x3bmJFeC1UcGZxQm5JdVFNZkNsNWV5NW9RcFFnWElQV0R3ZTFzSHRxSHhXeW9oMEJRWFXSAcgBQVVfeXFMTXd3LTc2XzlGRlVpSVNqYUNRV3BqUGk0WGxtSXBQa3lRU3hsaWFlV0NJdHQ1UGUyajV4eUh1SVN2YmQzM1BGbndLbHJGWHhYRlVIR2ZuSEFkMHpxMUs1T01zUHVrWUZURUt1NEhNU2ZTb0JzNTVHS1ZHQkpveGNOeWpDdGdnUWNtdklNMjBzR1E2aGE0cnQxX3pkN1padGp0M3Z5d245SDhpakZzbU0tMDFNcUF0RTJJZ3RQMjFSUjV6d2NOZE5wbXk?oc=5"
-  },
-  {
-   "#": 23,
-   "impact": 0.426,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Affected sector",
-   "type": "macro",
-   "headline": "Oil Declines After Trump Says No Immediate Plan to Strike Iran",
-   "summary": "Oil dropped as President Donald Trump signaled he had no near-term plan to resume strikes against Iran, reducing the odds of re-escalation.",
-   "why": "Bearish for Affected sector (strike, strike).",
-   "sources": "Mint Markets",
-   "time": "23 Dec 09:38",
-   "url": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html"
-  },
-  {
-   "#": 24,
-   "impact": 0.426,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "OPEC Loses Its Grip on Oil Markets After Iran War",
-   "summary": "OPEC Loses Its Grip on Oil Markets After Iran War",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Crude Oil Prices Today | OilPrice.com (via Google News)",
-   "time": "23 Dec 02:30",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.417,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "S J Logistics (India) Limited Allots Shares, 9.7 Lakh Warrants",
-   "summary": "S J Logistics (India) Limited Allots Shares, 9.7 Lakh Warrants",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk, equity infusion).",
-   "sources": "Multibagg AI (via Google News)",
-   "time": "23 Dec 04:42",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUJXeWZCYi1SVk96Ui1pUGlEYmtsNVVMVmtZYUVDdHVvcGhGdm52WTFXZjFSQmwxTVpxWW9EWDRBQm1weEJTNGNwbllNZllaZjdvWDhYLUtlNkNWR1Rudm9VLUo2Y0xGX1U3WEdrT2FrYlBqQUJmaGJ4OE5Od29jSFBfWEcwRHpyOUE?oc=5"
   }
  ],
  "sources": [
@@ -451,17 +451,17 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 60
+   "items": 53
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 85
+   "items": 92
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 4
+   "items": 8
   },
   {
    "source": "BSE filings",
