@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T13:22:22.064407+05:30",
- "generated_ist": "Thu 24 Dec 2026, 13:22 IST",
+ "generated_at": "2026-12-24T15:41:13.503025+05:30",
+ "generated_ist": "Thu 24 Dec 2026, 15:41 IST",
  "brief": {
-  "bullish": 17,
-  "bearish": 25,
-  "news_tone": -0.19,
+  "bullish": 15,
+  "bearish": 17,
+  "news_tone": -0.06,
   "top_positive": [
    "SWARA",
-   "HFCL",
-   "LEMONTREE",
    "KEC",
    "SUDARSCHEM",
-   "SYMBIOTEC"
+   "SYMBIOTEC",
+   "CANFINHOME",
+   "IRCON"
   ],
   "top_negative": [
    "PAYTM",
@@ -23,17 +23,17 @@
   ],
   "macro_themes": [
    "Fed hawkish",
-   "negative open cue",
    "crude down",
    "rupee strong",
    "geopolitical risk",
-   "Fed dovish"
+   "sales growth",
+   "inflation easing"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 3.142,
+   "impact": 2.881,
    "sentiment": "🔴 Bearish",
    "stocks": "PAYTM, PINELABS",
    "sectors": "—",
@@ -47,7 +47,7 @@
   },
   {
    "#": 2,
-   "impact": 2.699,
+   "impact": 2.466,
    "sentiment": "🟢 Bullish",
    "stocks": "SWARA",
    "sectors": "—",
@@ -61,35 +61,7 @@
   },
   {
    "#": 3,
-   "impact": 1.905,
-   "sentiment": "🟢 Bullish",
-   "stocks": "HFCL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "HFCL demerger news: Promoter group entity buys more shares ahead of spin-off, check latest shareholding",
-   "summary": "HFCL demerger news: HFCL shares are in focus after a promoter group entity bought more shares following the demerger announcement. MNV Alliances has raised its stake in the company through six open market buying this month",
-   "why": "Bullish for HFCL (promoter buying).",
-   "sources": "Mint Markets",
-   "time": "24 Dec 09:14",
-   "url": "https://www.livemint.com/market/stock-market-news/hfcl-demerger-news-promoter-group-entity-buys-more-shares-ahead-of-spin-off-check-latest-shareholding-11798083227627.html"
-  },
-  {
-   "#": 4,
-   "impact": 1.559,
-   "sentiment": "🟢 Bullish",
-   "stocks": "LEMONTREE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Lemon Tree Shares Traded Lower After Its Subsidiary Fleur Hotels Receives ₹5.59 Crore GST Demand Order",
-   "summary": "Lemon Tree Shares Traded Lower After Its Subsidiary Fleur Hotels Receives ₹5.59 Crore GST Demand Order",
-   "why": "Bullish for LEMONTREE (order win).",
-   "sources": "Kotak Neo (via Google News)",
-   "time": "24 Dec 12:45",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcWFCOVVoMm9zNTVCVFFkekt4dVkyUTNCSEdRSy1JSEVxSkp5eHV6RU5jZGVDZThQajB3dXRDZ0xLUmlubHdLSXZPdHk2NmxZS2dlSGpNOFpLeUh4a0poOFc0QVlrR3pBQkN1VW9GZlhWVlliQVBXTWlqY2FFX2JMNGF6NElSNG1WbG15MGxLbkp0QXRnZk9MWi1BTDlBdmU3V1NtTmFkV1FzRnA0QWt3dWZROEVqb2k1aHB0VEFWZkhnNkpjUW9oOEg1RXhwQ25QVWZR?oc=5"
-  },
-  {
-   "#": 5,
-   "impact": 1.432,
+   "impact": 1.311,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Importers",
@@ -102,8 +74,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms"
   },
   {
-   "#": 6,
-   "impact": 1.245,
+   "#": 4,
+   "impact": 1.134,
    "sentiment": "🟡 Two-way",
    "stocks": "SYMBIOTEC",
    "sectors": "—",
@@ -116,8 +88,8 @@
    "url": "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
   },
   {
-   "#": 7,
-   "impact": 1.029,
+   "#": 5,
+   "impact": 0.97,
    "sentiment": "🟢 Bullish",
    "stocks": "KEC",
    "sectors": "—",
@@ -130,8 +102,8 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG9MWExTN1dzaXE5MWU0Wm93NHl2QjlOTWlBaXJsbVdvUGoyY2pyTmFwMzdnRXVUb081TzBfWDNsNXhWTS1WNVpmeEtseTRLRFF2cXpzOXZqUGVjZDJublI5aDBMbUUxVEoyMHFJLWdrLWVLRXFvNFBCa0dWd2dKSzZiTjVZTHBveFoxbnVIN2tRc0lSemc2VzFiUU9aSkR6LTBnNkRlVEFqdXRrUVJPMVRlazlfYnFVU2FfM1VaeDRYSE56?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.98,
+   "#": 6,
+   "impact": 0.891,
    "sentiment": "🔴 Bearish",
    "stocks": "SHALPAINTS, HUBTOWN, RATNAVEER, AGIIL",
    "sectors": "—",
@@ -144,22 +116,8 @@
    "url": "https://www.business-standard.com/markets/news/shalimar-paints-hubtown-ratnaveer-agi-infra-tank-up-to-42-in-3-days-126122400375_1.html"
   },
   {
-   "#": 9,
-   "impact": 0.868,
-   "sentiment": "🟢 Bullish",
-   "stocks": "SUDARSCHEM",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
-   "summary": "Sudarshan Chemical buyback: The board of the specialty chemicals company has announced a ₹210 crore share buyback at a premium to the current market price. The stock has rallied 29% in six months. Check key details",
-   "why": "Bullish for SUDARSCHEM (buyback).",
-   "sources": "Mint Markets",
-   "time": "24 Dec 12:30",
-   "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html"
-  },
-  {
-   "#": 10,
-   "impact": 0.85,
+   "#": 7,
+   "impact": 0.794,
    "sentiment": "🔴 Bearish",
    "stocks": "AMBER",
    "sectors": "—",
@@ -172,22 +130,92 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWhpSVExWUtlUGN1NkZtSy1OQjJ0RDk0ZDRTOEVab3QzWVVMamRucWI4akxkYVlqZy11X3ctZFFLbGhSRzRJdHM4Y0lSaDljdXBQa0hpYWQwWW5vckNRejlEM2RyaUlEZVVOZ2tFamZjc3RVMGdNTHVtOUllWWhPdzd5MVpodzVQQl9VQXl0SXM1Y2FSTzhVaUFBbW5BMjBfYVl1R0JWZTBXaUZhWG9ubG1wcE1ZOFpFZlYxWkFLcw?oc=5"
   },
   {
+   "#": 8,
+   "impact": 0.79,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SUDARSCHEM",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
+   "summary": "Sudarshan Chemical buyback: The board of the specialty chemicals company has announced a ₹210 crore share buyback at a premium to the current market price. The stock has rallied 29% in six months. Check key details",
+   "why": "Bullish for SUDARSCHEM (buyback).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 12:30",
+   "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html"
+  },
+  {
+   "#": 9,
+   "impact": 0.718,
+   "sentiment": "🔴 Bearish",
+   "stocks": "ELITECON",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Penny stock under ₹10 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
+   "summary": "Going by exchange data, Elitecon International shares have crashed 56% in the past three months and nosedived 85% in six months. In one year, the stock has tumbled 95.95%.",
+   "why": "Bearish for ELITECON (momentum low).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 14:38",
+   "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-crashes-95-in-2026-do-you-own-hint-it-is-a-tobacco-company-11798103091402.html"
+  },
+  {
+   "#": 10,
+   "impact": 0.716,
+   "sentiment": "🟢 Bullish",
+   "stocks": "CANFINHOME",
+   "sectors": "—",
+   "type": "news",
+   "headline": "₹8.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
+   "summary": "Can Fin Homes declared an interim dividend of ₹8.50 per share for FY27, with December 29, 2026, set as the record date and payment due by January 20, 2027.",
+   "why": "Bullish for CANFINHOME (shareholder payout).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 14:35",
+   "url": "https://www.livemint.com/market/stock-market-news/rs-8-5-per-share-dividend-do-you-own-can-fin-homes-shares-check-record-date-to-qualify-for-cash-reward-yield-history-11798100389197.html"
+  },
+  {
    "#": 11,
-   "impact": 0.821,
+   "impact": 0.714,
    "sentiment": "🟢 Bullish",
    "stocks": "IRCON",
    "sectors": "—",
-   "type": "filing",
-   "headline": "Ircon International Limited: Dividend",
-   "summary": "Ircon International Limited has informed the Exchange that Board of Directors at its meeting held on December 24, 2026, declared Interim Dividend of Rs. 2 per equity share.",
+   "type": "news",
+   "headline": "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
+   "summary": "IRCON International approved an interim dividend of ₹2 per share, equal to 100% of its face value, for FY2026-27. December 31 is the record date, and payment is due within 30 days of declaration.",
    "why": "Bullish for IRCON (shareholder payout).",
-   "sources": "NSE filing",
-   "time": "24 Dec 13:15",
-   "url": "https://nsearchives.nseindia.in/corporate/IRCON_24122026131406_STXBODOUTCOME.pdf"
+   "sources": "Mint Markets",
+   "time": "24 Dec 14:30",
+   "url": "https://www.livemint.com/market/stock-market-news/ircon-dividend-out-navratna-railway-psu-declares-payout-check-record-date-amount-stock-return-and-other-details-11798101860310.html"
   },
   {
    "#": 12,
-   "impact": 0.746,
+   "impact": 0.701,
+   "sentiment": "🟢 Bullish",
+   "stocks": "IOC",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
+   "summary": "Indian Oil Corporation dividend 2026: Indian Oil Corporation has fixed Wednesday, December 30, 2026, as the record date for its interim dividend of ₹3 per equity share for FY27.",
+   "why": "Bullish for IOC (shareholder payout).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 14:04",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html"
+  },
+  {
+   "#": 13,
+   "impact": 0.699,
+   "sentiment": "🟡 Two-way",
+   "stocks": "CHALET",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Chalet Hotels to acquire Six Senses Vana in Dehradun for ₹479 crore",
+   "summary": "The proposed acquisition of the 86-key wellness retreat in Dehradun marks Chalet Hotels' entry into ultra-luxury wellness hospitality and its first association with InterContinental Hotels Group",
+   "why": "Two-way for CHALET (M&A).",
+   "sources": "Business Standard Companies",
+   "time": "24 Dec 14:59",
+   "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+  },
+  {
+   "#": 14,
+   "impact": 0.678,
    "sentiment": "🟢 Bullish",
    "stocks": "IRCTC",
    "sectors": "—",
@@ -200,64 +228,50 @@
    "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html"
   },
   {
-   "#": 13,
+   "#": 15,
    "impact": 0.659,
    "sentiment": "🔴 Bearish",
-   "stocks": "ADVAIT",
+   "stocks": "AQYLON",
    "sectors": "—",
    "type": "filing",
-   "headline": "Advait Energy Transitions Limited: Resignation of Director/KMP/SMP",
-   "summary": "Advait Energy Transitions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "why": "Bearish for ADVAIT (board change).",
+   "headline": "Aqylon Nexus Limited: Resignation of Director/KMP/SMP",
+   "summary": "Aqylon Nexus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "why": "Bearish for AQYLON (board change).",
    "sources": "NSE filing",
-   "time": "24 Dec 13:19",
-   "url": "https://nsearchives.nseindia.in/corporate/ADVAIT_ROID_106277_KMP_Doc.zip"
-  },
-  {
-   "#": 14,
-   "impact": 0.614,
-   "sentiment": "🟢 Bullish",
-   "stocks": "RVNL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "RVNL dividend 2026: Railway PSU board meeting today to announce amount, fix record date",
-   "summary": "RVNL Dividend 2026: Rail Vikas Nigam Ltd board meeting is scheduled to take place today to announce dividend amount per share and the record date. RVNL dividend yield is nearly 1%.",
-   "why": "Bullish for RVNL (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "24 Dec 08:19",
-   "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-railway-psu-board-meeting-today-to-announce-amount-fix-record-date-11798079817945.html"
-  },
-  {
-   "#": 15,
-   "impact": 0.59,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-   "summary": "The GIFT Nifty futures traded at 25,472.5 points at 7:51&nbsp;a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday.",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "Mint Markets",
-   "time": "24 Dec 08:20",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+   "time": "24 Dec 15:39",
+   "url": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106285_KMP_Doc.zip"
   },
   {
    "#": 16,
-   "impact": 0.548,
+   "impact": 0.47,
    "sentiment": "🟢 Bullish",
-   "stocks": "SDBL",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Som Distilleries & Breweries Limited: Updates",
-   "summary": "Som Distilleries & Breweries Limited has informed the Exchange regarding 'UPDATES ON BUSINESS OPERATIONS ROBUST SALES VOLUME GROWTH IN KARNATAKA'.",
-   "why": "Bullish for SDBL (sales growth).",
-   "sources": "NSE filing",
-   "time": "24 Dec 13:18",
-   "url": "https://nsearchives.nseindia.in/corporate/SDBL_24122026131323_operations.pdf"
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "Markets breathe easy as crude falls towards $90",
+   "summary": "Markets breathe easy as crude falls towards $90",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "DhanamOnline (via Google News)",
+   "time": "24 Dec 07:57",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUhXLWJXbHVXZDF3WDVEb1c1c2lKcF9NZkltME41TEtqdmlZTGpOT1d0Xzc1QTc2X195NGRwNWJrUnpIY1lfNENfUnNMUmRkTTRTMDVVcllaLThIaVJxMFBvMGZYMXdFMmtUVG5kXy0tWnFqWDA3SWlfQnpUMmNWRTcySDZNM25ZRW9LS2dVU0s3enlZV0hncGhDWdIBqAFBVV95cUxQcks3YUhJanJmVXkzZnJ2Q01YS0RBOERYSTlYcFM2S3NTWU1ucWpobnU4LXdBSHljZVBGMzhicHY0S2VIRnp3VWVyYndyT2lOa2VvRkw1QkktcERJODliRjViSXV6WWU3bUlyNjM5UlVSaVBJV0lBNm9GN1ZJNzVFeGhaN1A4dmpuQzZ0b1Utd2JZNDJ0TnJ1VDRkU2ttSjRySF84cHBjYlo?oc=5"
   },
   {
    "#": 17,
-   "impact": 0.493,
+   "impact": 0.462,
+   "sentiment": "🟢 Bullish",
+   "stocks": "YESBANK",
+   "sectors": "—",
+   "type": "news",
+   "headline": "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross ₹20: What's behind the rally?",
+   "summary": "YES Bank shares rose 9.5% on Thursday, topping ₹20 for the first time in over two months as trading volumes surged.",
+   "why": "Bullish for YESBANK (sales growth).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 13:48",
+   "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html"
+  },
+  {
+   "#": 18,
+   "impact": 0.453,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
@@ -270,27 +284,13 @@
    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
   },
   {
-   "#": 18,
-   "impact": 0.484,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-   "summary": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
-   "why": "Bullish for IT, Metals, Broad market (Fed dovish).",
-   "sources": "Mint Markets",
-   "time": "24 Dec 02:16",
-   "url": "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html"
-  },
-  {
    "#": 19,
-   "impact": 0.478,
+   "impact": 0.436,
    "sentiment": "🔴 Bearish",
    "stocks": "TVSSCS",
    "sectors": "—",
    "type": "news",
-   "headline": "Why is TVS Supply Chains share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
+   "headline": "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
    "summary": "TVS Supply Chain Solutions shares fell nearly 7% in Thursday trading amid unusually high volumes and reported block deals, for which exchanges had yet to release details.",
    "why": "Bearish for TVSSCS (momentum low, block/stake deal).",
    "sources": "Mint Markets",
@@ -299,7 +299,7 @@
   },
   {
    "#": 20,
-   "impact": 0.456,
+   "impact": 0.43,
    "sentiment": "🟢 Bullish",
    "stocks": "DOLLAR, CONTROLPR",
    "sectors": "—",
@@ -313,7 +313,7 @@
   },
   {
    "#": 21,
-   "impact": 0.455,
+   "impact": 0.416,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -327,21 +327,21 @@
   },
   {
    "#": 22,
-   "impact": 0.454,
+   "impact": 0.411,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
+   "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "summary": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "Business Recorder (via Google News)",
-   "time": "24 Dec 10:51",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwOEUtT2xFaUFwN3RWdFJuaDNHb2dNajlsX0MtSzBVdEI2eUo5T2hncWhBS1ladU1wdWJLWGx3SE1pRDB5eDY0V1VnRTVfcjJLWkdvQ2xn0gFWQVVfeXFMUDA4RS1PbEVpQXA3dFZ0Um5oM0dvZ01qOWxfQy1LMFV0QjZ5SjlPaGdxaEFLWVp1TXB1YktYbHdITWlEMHl4NjRXVWdFNV9yMktaR29DbGc?oc=5"
+   "headline": "Index funds suffer worst year in seven as subdued equity returns, redemptions weigh on flows",
+   "summary": "Geopolitical uncertainties and global economic concerns also encouraged investors to diversify towards gold and silver, leading to some capital rotation away from equities.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Mint Markets",
+   "time": "24 Dec 13:29",
+   "url": "https://www.livemint.com/market/stock-market-news/india-index-funds-outflows-2026-weak-equity-market-returns-11798092859730.html"
   },
   {
    "#": 23,
-   "impact": 0.447,
+   "impact": 0.409,
    "sentiment": "🔴 Bearish",
    "stocks": "UNITDSPR",
    "sectors": "—",
@@ -355,7 +355,7 @@
   },
   {
    "#": 24,
-   "impact": 0.436,
+   "impact": 0.4,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -369,17 +369,17 @@
   },
   {
    "#": 25,
-   "impact": 0.433,
-   "sentiment": "🟡 Two-way",
-   "stocks": "EIEL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Enviro Infra Engineers Subsidiary EIE Renewables Acquires 49% Stake in PRA Bihar BESS for ₹15.51 Crore",
-   "summary": "Enviro Infra Engineers Subsidiary EIE Renewables Acquires 49% Stake in PRA Bihar BESS for ₹15.51 Crore",
-   "why": "Two-way for EIEL (M&A).",
-   "sources": "scanx.trade (via Google News)",
-   "time": "24 Dec 02:31",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLV96UDBjNDIwQ0N3NnBDN3NhM0lzeGs2cTg4RVRUakFwQTg2eGRwb3FOXzhOaWdqczQ5VWJ0dWt4MUphTnVhWDNSZ2RIRWJPcUwwMWJwc19VaHJhbjdqTkpFWlJvYUNLU0oxb0dETkVvVDVCM3Vfa3lpUE00Q2t3VTRuWVlnTHFCTElRUDZsRDhWc21UY0FvTFlvZzlXeEhMZ0FwR19USXRQbzIwT3MzUTdDb1hmT3pBWGVHeHNXRnlaRVpWZ2NuSWNGQVZBeUlwejQ1ejJVNnJlSFd6REE?oc=5"
+   "impact": 0.346,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Markets Expect Fed To Hike Again On Jan 28",
+   "summary": "Markets Expect Fed To Hike Again On Jan 28",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "Forbes (via Google News)",
+   "time": "24 Dec 05:18",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDZVRS1zanBVOFBLWGZTamlsTHFRWWdoM3liTnVvejctekRvRlkxNGx4czg3ZjJZNXMtTEVydHcwalV3ZHBDVmNla2VpRW9pbm5RcVFDY01BbDctOFJ1VTdqbnpVRHpPNmtjZnk3ekdCMURIcmhwaktlLWx1eTl1N0d2Wm5Lc3hYWFFnRnljZ2d2SkZEOE1aRmFn?oc=5"
   }
  ],
  "sources": [
@@ -445,23 +445,23 @@
   },
   {
    "source": "Google News · Indian stocks",
-   "status": "ok",
-   "items": 100
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 52
+   "items": 48
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 89
+   "items": 82
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 8
+   "items": 9
   },
   {
    "source": "BSE filings",
