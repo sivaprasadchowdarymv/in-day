@@ -1,53 +1,67 @@
 {
- "generated_at": "2026-12-25T13:35:45.431540+05:30",
- "generated_ist": "Fri 25 Dec 2026, 13:35 IST",
+ "generated_at": "2026-12-25T15:50:23.317072+05:30",
+ "generated_ist": "Fri 25 Dec 2026, 15:50 IST",
  "brief": {
-  "bullish": 7,
-  "bearish": 16,
-  "news_tone": -0.39,
+  "bullish": 8,
+  "bearish": 14,
+  "news_tone": -0.27,
   "top_positive": [
    "RVNL",
    "RAILTEL",
    "IOC",
    "VAML",
-   "SWANDEF",
-   "BEL"
+   "IRCTC",
+   "IRFC"
   ],
   "top_negative": [
+   "TVVISION",
    "MARUTI",
    "ULTRACEMCO",
    "RAMCOCEM",
-   "THOMASCOOK",
-   "HORIZONIND",
-   "SOMANYCERA"
+   "SUNCLAY",
+   "ICRA"
   ],
   "macro_themes": [
-   "regulatory curb",
-   "equity dilution",
-   "crude up",
    "Fed hawkish",
-   "tariff / sanctions risk",
-   "geopolitical risk"
+   "negative open cue",
+   "geopolitical risk",
+   "crude up",
+   "momentum low",
+   "tariff / sanctions risk"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.744,
+   "impact": 3.275,
+   "sentiment": "🔴 Bearish",
+   "stocks": "TVVISION",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+   "summary": "TV Vision Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+   "why": "Bearish for TVVISION (red flag).",
+   "sources": "NSE filing",
+   "time": "25 Dec 15:39",
+   "url": "https://nsearchives.nseindia.in/corporate/TVVISION_25122026153920_Prior_Intimation_6th_COC_sd.pdf"
+  },
+  {
+   "#": 2,
+   "impact": 2.134,
    "sentiment": "🔴 Bearish",
    "stocks": "MARUTI",
    "sectors": "—",
    "type": "news",
    "headline": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
    "summary": "In a regulatory filing on December 22, Maruti Suzuki India said, “Based on the current assessment, the impact on Company's production volume for FY 2026-27 is estimated to be a maximum of approximately 35,000 units.”",
-   "why": "Bearish for MARUTI (red flag).",
-   "sources": "Mint Companies",
-   "time": "25 Dec 12:51",
+   "why": "Bearish for MARUTI (red flag); reported by 2 sources.",
+   "sources": "Mint Companies, Upstox (via Google News)",
+   "time": "25 Dec 13:37",
    "url": "https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html"
   },
   {
-   "#": 2,
-   "impact": 1.393,
+   "#": 3,
+   "impact": 1.284,
    "sentiment": "🟢 Bullish",
    "stocks": "VAML, IOC, RVNL",
    "sectors": "—",
@@ -60,8 +74,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html"
   },
   {
-   "#": 3,
-   "impact": 1.223,
+   "#": 4,
+   "impact": 1.136,
    "sentiment": "🔴 Bearish",
    "stocks": "ULTRACEMCO",
    "sectors": "—",
@@ -74,22 +88,22 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalNQTGhwNGREV1ozZUlRSWZhcEZrYk5nVFpQZW1Rd3dnM25rcnI4dWhMbnQ3eDNmVUdtN1B6VlZHUkVraEZ5SFlfcTk2aGZQaWhzYXFIODFfQUVfWGZhdXhndWhDaEpUNjhmTEwwN2JYei1iMU5lQ3RhUzhlVkdKUGIwLTVCc0JMY1NiYjNEY0YxZ3h2b0N2aXFaaTRKWThJWlFnbjV0bklzWlBQQ3VNOWtiby1NdTF6eTZuZ195akl4QVZvUXRVWkhn?oc=5"
   },
   {
-   "#": 4,
-   "impact": 1.054,
-   "sentiment": "🟢 Bullish",
-   "stocks": "SWANDEF",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Swan Defence bags ₹750 crore order to build four ships for Wilson ASA",
-   "summary": "The Pipavav-based shipyard will construct four 9,000-DWT dry cargo vessels using Conoship International's design, with the first delivery scheduled within 27 months",
-   "why": "Bullish for SWANDEF (order win).",
-   "sources": "Business Standard Companies",
-   "time": "24 Dec 21:10",
-   "url": "https://www.business-standard.com/companies/news/swan-defence-bags-750-crore-order-to-build-four-ships-for-wilson-asa-126122401285_1.html"
+   "#": 5,
+   "impact": 1.009,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market",
+   "type": "macro",
+   "headline": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+   "summary": "Bank Nifty prediction for Monday by experts: Bank Nifty index crashed 1,000 points or 1.5% in the week. Experts said that Bank Nifty has slipped below 20-DMA and trend remains sideways.",
+   "why": "Bearish for Broad market (negative open cue, momentum low); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "25 Dec 15:22",
+   "url": "https://www.livemint.com/market/stock-market-news/bank-nifty-prediction-index-crashes-1-000-points-this-week-falls-below-20-dma-check-support-resistance-levels-11798191506579.html"
   },
   {
-   "#": 5,
-   "impact": 0.989,
+   "#": 6,
+   "impact": 0.937,
    "sentiment": "🟢 Bullish",
    "stocks": "RAILTEL",
    "sectors": "—",
@@ -102,22 +116,22 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PMjdzYnptdURBV3dDeGRiUjZoQjJiUFdxVGtDM2pNX0M2bmk3UFMxRnJrcmRGUXQ2ZUkw?oc=5"
   },
   {
-   "#": 6,
-   "impact": 0.915,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BEL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
-   "summary": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
-   "why": "Bullish for BEL (order win).",
-   "sources": "IndiaIPO (via Google News)",
-   "time": "24 Dec 20:06",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbmFFaWpObzVwbEF2RUFPakJmTGtxcjNDaHZLU0E0VGdPWURaOFVtNHVfRV81ay1wY0dPUkxteWNIRjFRSVl4RTNTbkIzZE1wazNRNXNLSEh0U2tPMEpwSGhBQ2NIWng2REtDY1JZYm1LWVI2N2pLa1ViY2Q2bjJNcXl4STlMUmxtSU1SWWllYXc4cDdPU1pab1hFR2llampqNTlBV1lhSkpSZW1fUThjaE93b0dpVW5VYjBSbjRVZ055SzRCNnBkaGVabDY4LWZmR19WR051a0hjdkVFc2dkbW9n?oc=5"
+   "#": 7,
+   "impact": 0.89,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Sensex, Nifty fall nearly 2 percent amid US–Iran war",
+   "summary": "Sensex, Nifty fall nearly 2 percent amid US–Iran war",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk, negative open cue).",
+   "sources": "DD News (via Google News)",
+   "time": "25 Dec 10:58",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5"
   },
   {
-   "#": 7,
-   "impact": 0.695,
+   "#": 8,
+   "impact": 0.636,
    "sentiment": "🔴 Bearish",
    "stocks": "RAMCOCEM",
    "sectors": "—",
@@ -130,8 +144,8 @@
    "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
   },
   {
-   "#": 8,
-   "impact": 0.662,
+   "#": 9,
+   "impact": 0.608,
    "sentiment": "🟢 Bullish",
    "stocks": "RVNL, IRFC, RAILTEL, IRCTC",
    "sectors": "—",
@@ -144,22 +158,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html"
   },
   {
-   "#": 9,
-   "impact": 0.643,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Affected financials",
-   "type": "macro",
-   "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
-   "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including…",
-   "why": "Bearish for Affected financials (regulatory curb, equity dilution, shareholder payout); reported by 2 sources.",
-   "sources": "ET Markets, ET Stocks",
-   "time": "24 Dec 20:38",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
-  },
-  {
    "#": 10,
-   "impact": 0.639,
+   "impact": 0.593,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -173,35 +173,21 @@
   },
   {
    "#": 11,
-   "impact": 0.53,
+   "impact": 0.456,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
-   "sectors": "Affected financials",
+   "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
-   "summary": "The proposed framework would extend pre-trade restrictions to more employees, with phased implementation based on companies’ market capitalisation",
-   "why": "Bearish for Affected financials (regulatory curb, equity dilution).",
-   "sources": "BusinessLine Markets",
-   "time": "24 Dec 19:51",
-   "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-trading-restrictions-ahead-of-mergers-acquisitions-fundraising/article71853024.ece"
+   "headline": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
+   "summary": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "The Financial Express (via Google News)",
+   "time": "25 Dec 13:24",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5"
   },
   {
    "#": 12,
-   "impact": 0.496,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Affected financials",
-   "type": "macro",
-   "headline": "SEBI proposes wider automated trading curbs to prevent insider trading",
-   "summary": "PAN-based restrictions to cover mergers, acquisitions, fundraisings and other price-sensitive events beyond financial results.",
-   "why": "Bearish for Affected financials (regulatory curb, equity dilution).",
-   "sources": "BusinessLine Markets",
-   "time": "24 Dec 20:04",
-   "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece"
-  },
-  {
-   "#": 13,
-   "impact": 0.493,
+   "impact": 0.45,
    "sentiment": "🟢 Bullish",
    "stocks": "RVNL, IRCON",
    "sectors": "—",
@@ -214,8 +200,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html"
   },
   {
-   "#": 14,
-   "impact": 0.461,
+   "#": 13,
+   "impact": 0.435,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -228,22 +214,22 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVM1aWJzd1VMZHJSMWdzRG5PUVZidU1iX0NMaVZyc3lKRGZDYjk4SnBPb2N1cDdBYXd6US05c2tKeE0wMjRlMjRaVjV5MWlDQjktNzFmMDdrTm9XdlFVMWRrSnJKVGxQYzVmeHh2MzB3ZmJNcGp2QzBMUk0zbHlIWFdISmRzWTRPMU1BNlBZcGRKU0NodDhlZ25KUTdwT2FfQWM2dw?oc=5"
   },
   {
-   "#": 15,
-   "impact": 0.414,
+   "#": 14,
+   "impact": 0.4,
    "sentiment": "🟡 Two-way",
-   "stocks": "TVSSCS",
+   "stocks": "COALINDIA, GANDHAR",
    "sectors": "—",
    "type": "news",
-   "headline": "Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal",
-   "summary": "Pelican Portfolio Services Pvt Ltd acquired 29.01 lakh shares of TVS SCS worth nearly ₹30 crore",
-   "why": "Two-way for TVSSCS (block/stake deal).",
-   "sources": "BusinessLine Markets",
-   "time": "24 Dec 20:19",
-   "url": "https://www.thehindubusinessline.com/markets/mahogany-singapore-sells-186-crore-stake-in-tvs-supply-chain-solutions-through-bulk-deal/article71853158.ece"
+   "headline": "Gandhar Coal acquires 1 lakh shares in Gandhar Oil on Nov 18",
+   "summary": "Gandhar Coal acquires 1 lakh shares in Gandhar Oil on Nov 18",
+   "why": "Two-way for COALINDIA, GANDHAR (M&A).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "25 Dec 02:03",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQko3Yl85VDFYazJuMmdIR2s1VGVJQVg4YjIwR3pXMEpJa20ySTFvdFRTUmt1eEN1R1JuYng2VDBQZXdVY2h1aDcteWN2QzVYZnpId2dCcU1LLV9PRUpMNjF5UHNfMzRpaDhIQUxBcDlJNHRtQjlZVzZBdHlPMFZuOHpGRDJmS29PUGt3WWxWdVpPZGpZZVhlMHBVclNKNkE1YXY0X21ZMHBBVU5PSkt6NzBtU1VVMEI0OUFr?oc=5"
   },
   {
-   "#": 16,
-   "impact": 0.393,
+   "#": 15,
+   "impact": 0.372,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -256,8 +242,8 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNXVlamhLeXJhcW0wdXNlb0tRM0JoUklBSE83c25rWW1KZkFCRExTNmJXSkZFWFVITlUwN1NpemhfczlkLVFiRmFCaWdkVHd1MTBUMUtrOVk2cGc?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.364,
+   "#": 16,
+   "impact": 0.344,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -270,8 +256,8 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5"
   },
   {
-   "#": 18,
-   "impact": 0.305,
+   "#": 17,
+   "impact": 0.289,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -284,8 +270,22 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzRuY2VYcE5WQTJFX2hmZ09kZmpaR0JhdllSRXZ0N0xaUHlCSTVLSTJ4VjBHZkJxSEZaOFpiWEFaQU81SXJKUGZROENCYkRHX1cxRWFuVWcxQ29UVjJGd2JVVlVaUVN6aG93NjVRUjFMSkdLY2hQTjk2X1ppQlVfN041ZVQ?oc=5"
   },
   {
+   "#": 18,
+   "impact": 0.281,
+   "sentiment": "⚪ Neutral",
+   "stocks": "BSE",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
+   "summary": "Stock market holiday: The Indian stock market will remain closed today, Friday, December 25, in observance of Christmas, marking the final trading holiday of 2026",
+   "why": "Watch for BSE (newsflow); reported by 13 sources.",
+   "sources": "Mint Markets, Business Standard Markets, Kotak Neo (via Google News), Business Standard (via Google News), The Economic Times (via Google News), Moneycontrol.com (via Google News), Business Today (via Google News), Livemint (via Google News), The Times of India (via Google News), Jagran Josh (via Google News), India Today (via Google News), HDFC Sky (via Google News), News18 (via Google News)",
+   "time": "25 Dec 14:16",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html"
+  },
+  {
    "#": 19,
-   "impact": 0.294,
+   "impact": 0.277,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
@@ -299,21 +299,21 @@
   },
   {
    "#": 20,
-   "impact": 0.27,
-   "sentiment": "⚪ Neutral",
-   "stocks": "BSE",
+   "impact": 0.267,
+   "sentiment": "🟢 Bullish",
+   "stocks": "ETERNAL, SWIGGY",
    "sectors": "—",
    "type": "news",
-   "headline": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
-   "summary": "Stock market holiday: The Indian stock market will remain closed today, Friday, December 25, in observance of Christmas, marking the final trading holiday of 2026",
-   "why": "Watch for BSE (newsflow); reported by 13 sources.",
-   "sources": "Mint Markets, Business Standard Markets, Business Standard (via Google News), Moneycontrol.com (via Google News), Business Today (via Google News), Kotak Neo (via Google News), The Economic Times (via Google News), Livemint (via Google News), The Times of India (via Google News), Jagran Josh (via Google News), India Today (via Google News), HDFC Sky (via Google News), News18 (via Google News)",
-   "time": "25 Dec 11:03",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html"
+   "headline": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
+   "summary": "Flipkart’s expansion in quick commerce comes as it battles entrenched rivals Eternal and Swiggy in India’s crowded 10-minute delivery market",
+   "why": "Bullish for ETERNAL, SWIGGY (retail expansion).",
+   "sources": "Mint Companies",
+   "time": "25 Dec 15:36",
+   "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html"
   },
   {
    "#": 21,
-   "impact": 0.23,
+   "impact": 0.217,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Broad market",
@@ -327,21 +327,35 @@
   },
   {
    "#": 22,
-   "impact": 0.224,
+   "impact": 0.198,
+   "sentiment": "🟡 Two-way",
+   "stocks": "—",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Straive files draft papers for ₹3,000-cr IPO",
+   "summary": "The proposed IPO is entirely an OFS by EQT, with no fresh issue component, according to the draft red herring prospectus filed with SEBI.",
+   "why": "Two-way for broad market (block/stake deal).",
+   "sources": "BusinessLine Markets",
+   "time": "25 Dec 13:47",
+   "url": "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece"
+  },
+  {
+   "#": 23,
+   "impact": 0.19,
    "sentiment": "⚪ Neutral",
    "stocks": "YESBANK",
    "sectors": "—",
    "type": "news",
-   "headline": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
-   "summary": "Yes Bank shares outperformed a weak broader market after Japan's Sumitomo Mitsui Financial Group indicated it was open to raising its current 25 per cent stake in the lender.",
+   "headline": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+   "summary": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
    "why": "Watch for YESBANK (newsflow); reported by 3 sources.",
-   "sources": "Business Standard Markets, Business Standard (via Google News), Firstpost (via Google News)",
-   "time": "25 Dec 11:58",
-   "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
+   "sources": "The Economic Times (via Google News), Firstpost (via Google News), MLQ.ai (via Google News)",
+   "time": "25 Dec 15:37",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0xYLVBBS2ZmSkEwRUxFMURzMTREejczcnQ5LXVNOFVyLW4tVHd2dzR4MG9JTnR5bjZUenRWZG5NTHdqTC1XUy1aazRaVm5jMkxLTGFHVDNCbzZNWEhEYnAxM1FFcVFmSzdNN1VRVGpLYmUyZ3l3RGt5NUVETS1mZFJaUG1UbHI2ak52SmFBc0E0VkdpNFVER2dfZ2lFYjRsVlRCTVlyVTVKTG9FR3M1LVVUQklyakU0TWZqZFVhdkRRYW41LUdnNVBPdThJcWM3a1dEV2x2YzVfZnBl0gHiAUFVX3lxTFB0V0k5MFFUR2pwSWxmSkotNTBieDRfMEJBVHVsaXd6YXZhdjhRRUNWRWF5RDc3dU9NMXppWE1ha3FOejhva3ZwTnZZRzNyYTBZNFJYNE5jSXAtT0otMzFTazBEcVdDQlZsZlZGMzZIM0xTX21TRnhFRmFjbENJSEdXLXNMSGgxYi1fTTRIQkhrdjNZSFBtTjVXUjFjQUY1UjItYXBFaW5jV0tvR09NUzVldG04RHAzbkw2b3REVHVBYUFkX0VZR3hrRW9oQjk3Vy1kNUJRRDNMc1Rndk43VXJwU1E?oc=5"
   },
   {
-   "#": 23,
-   "impact": 0.193,
+   "#": 24,
+   "impact": 0.176,
    "sentiment": "⚪ Neutral",
    "stocks": "TATASTEEL, TATACHEM, TMPV, TATAPOWER",
    "sectors": "—",
@@ -354,8 +368,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
   },
   {
-   "#": 24,
-   "impact": 0.188,
+   "#": 25,
+   "impact": 0.174,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "—",
@@ -366,20 +380,6 @@
    "sources": "AD HOC NEWS (via Google News)",
    "time": "25 Dec 07:19",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1VPOTY4V2Y5aEx3YWphbnMzMDl1YlE4YTJiMjRSMlRkOUlwWFFoZnJXanFzeXpzZDNURXF6ZExlWTZ1M3NjVjZqckZTU19wUUM1YlUxUlVYWGExQ2NBSkZtSXZFT2NRTVllRF9TVHljYURwQlZsZ204ZWx0UWFPWE5qMTNCalZrRk9QYWpLWFpwc2UzSGxONXNBR3NXNEVnY2k5ZklZVy1rdHBFNEtWMXlfUGtKYVVqWXl3TWdrQQ?oc=5"
-  },
-  {
-   "#": 25,
-   "impact": 0.178,
-   "sentiment": "⚪ Neutral",
-   "stocks": "DOLLAR",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-   "summary": "GLOBAL-FOREX/ (UPDATE 1, GRAPHIC):FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-   "why": "Watch for DOLLAR (newsflow); reported by 3 sources.",
-   "sources": "Mint Markets, Reuters (via Google News), Business Recorder (via Google News)",
-   "time": "25 Dec 05:42",
-   "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html"
   }
  ],
  "sources": [
@@ -451,17 +451,17 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 55
+   "items": 54
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 65
+   "items": 60
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 8
+   "items": 12
   },
   {
    "source": "BSE filings",
