@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-28T14:21:17.058561+05:30",
- "generated_ist": "Mon 28 Dec 2026, 14:21 IST",
+ "generated_at": "2026-12-28T16:45:21.238993+05:30",
+ "generated_ist": "Mon 28 Dec 2026, 16:45 IST",
  "brief": {
-  "bullish": 12,
-  "bearish": 19,
-  "news_tone": -0.23,
+  "bullish": 16,
+  "bearish": 23,
+  "news_tone": -0.18,
   "top_positive": [
    "OLECTRA",
    "LUMAXTECH",
    "NTPCGREEN",
    "VAML",
    "IRCTC",
-   "LT"
+   "TNPL"
   ],
   "top_negative": [
-   "RPEL",
+   "EMIL",
    "BANKINDIA",
    "MAHSEAMLES",
-   "SBIN",
-   "HUBTOWN",
-   "SVATANTRA"
+   "CUPID",
+   "DOLLAR",
+   "SBIN"
   ],
   "macro_themes": [
    "Fed hawkish",
    "geopolitical risk",
    "positive open cue",
+   "crude down",
    "negative open cue",
-   "rupee weak",
-   "crude down"
+   "rupee weak"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.638,
+   "impact": 1.5,
    "sentiment": "🟢 Bullish",
    "stocks": "OLECTRA",
    "sectors": "—",
@@ -47,35 +47,35 @@
   },
   {
    "#": 2,
-   "impact": 1.376,
-   "sentiment": "🔴 Bearish",
-   "stocks": "RPEL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Raghav Productivity Enhancers Limited promoters sell 3.24% stake",
-   "summary": "Raghav Productivity Enhancers Limited promoters sell 3.24% stake",
-   "why": "Bearish for RPEL (promoter selling).",
-   "sources": "Multibagg AI (via Google News)",
-   "time": "28 Dec 10:37",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjZrdzFuOGpEQlp5dGE0YVNzTEl6LXpVRUNFTU5YT2lDc3g3U2V2b3dWM0ZKM3Rac21mcURwUEVDQ3BybTRnMnc5SjZOcmpHLWJBZlhsLV9uNDU5dzVEZnZWNUh6NnoyelFLT3RsLVhsNmtHWV9sWERjd3R5anV6ZVhmeUlSbVN6X2JpM2RBWUExdEd1dFgtRWJsVVR4cDBuY3RiM25LLXc2dlE?oc=5"
-  },
-  {
-   "#": 3,
-   "impact": 1.354,
+   "impact": 1.405,
    "sentiment": "🟡 Two-way",
    "stocks": "YESBANK",
    "sectors": "—",
    "type": "news",
    "headline": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
    "summary": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders.",
-   "why": "Two-way for YESBANK (M&A); reported by 17 sources.",
-   "sources": "Mint Companies, Mint Markets, BusinessLine Markets, Business Standard Companies, Business Standard Markets, Reuters (via Google News), bfsi.economictimes.indiatimes.com (via Google News), India Today (via Google News), Moneycontrol.com (via Google News), Livemint (via Google News), Business Recorder (via Google News), The Times of India (via Google News), The Hans India (via Google News), Business Standard (via Google News), The Economic Times (via Google News), Investify (via Google News), Times Now (via Google News)",
-   "time": "28 Dec 12:53",
+   "why": "Two-way for YESBANK (M&A); reported by 18 sources.",
+   "sources": "Mint Companies, Mint Markets, BusinessLine Markets, Business Standard Companies, Business Standard Markets, Reuters (via Google News), bfsi.economictimes.indiatimes.com (via Google News), Nikkei Asia (via Google News), India Today (via Google News), Moneycontrol.com (via Google News), Livemint (via Google News), Business Recorder (via Google News), The Times of India (via Google News), The Economic Times (via Google News), Investify (via Google News), ET BrandEquity (via Google News), Business Standard (via Google News), Times Now (via Google News)",
+   "time": "28 Dec 16:10",
    "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html"
   },
   {
+   "#": 3,
+   "impact": 1.338,
+   "sentiment": "🔴 Bearish",
+   "stocks": "EMIL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe",
+   "summary": "Samsung Electronics has reported a data breach after hackers used a stolen security certificate from an outside vendor to access its cloud systems. The incident exposed 1,625 employee records, including phone numbers and names.",
+   "why": "Bearish for EMIL (expansion, red flag).",
+   "sources": "Mint Companies",
+   "time": "28 Dec 16:32",
+   "url": "https://www.livemint.com/companies/news/samsung-hit-by-data-breach-hackers-steal-1-625-employee-records-through-vendor-south-korea-launches-probe-11798455243380.html"
+  },
+  {
    "#": 4,
-   "impact": 1.117,
+   "impact": 1.023,
    "sentiment": "🟢 Bullish",
    "stocks": "LUMAXTECH",
    "sectors": "—",
@@ -89,7 +89,7 @@
   },
   {
    "#": 5,
-   "impact": 0.932,
+   "impact": 0.858,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -103,7 +103,7 @@
   },
   {
    "#": 6,
-   "impact": 0.889,
+   "impact": 0.806,
    "sentiment": "🟡 Two-way",
    "stocks": "AJAXENGG",
    "sectors": "—",
@@ -117,21 +117,35 @@
   },
   {
    "#": 7,
-   "impact": 0.803,
-   "sentiment": "🟡 Two-way",
-   "stocks": "CEIGALL",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Ceigall India shareholders approve ₹1,000 crore capital raise and road project stake sale",
-   "summary": "Ceigall India shareholders approve ₹1,000 crore capital raise and road project stake sale",
-   "why": "Two-way for CEIGALL (block/stake deal); reported by 2 sources.",
-   "sources": "scanx.trade (via Google News), Sahi (via Google News)",
-   "time": "28 Dec 13:30",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQllPUFZfdl9FdWN6d2dlM1hfQlpxRXQ3TUprNTBnbWR5YTI0dHBOVE02cE9MQllZR0plem5PdnhIaVdhVWtHdHhmdHU0VXZUUmxYMVpzTzNKTjlPMk5pR1hZNEZIMDFleHRTN2YtQU9aM2xycmN4bGxHY2pzMXlxekM1TG82Y0JfZU1vMVZwdjlfX0Z4ekN3WDBFeWtDaTBhT2dDUW1yRVNaSGlWTkRRNGUzb1ZhZXdPZWhDLWtEYw?oc=5"
+   "impact": 0.777,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+   "summary": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
+   "sources": "Reuters (via Google News), London South East (via Google News)",
+   "time": "28 Dec 15:31",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
   },
   {
    "#": 8,
-   "impact": 0.781,
+   "impact": 0.732,
+   "sentiment": "🟡 Two-way",
+   "stocks": "SUMICHEM, YESBANK",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Sumitomo Mitsui Set To Acquire Controlling Stake in Yes Bank",
+   "summary": "Sumitomo Mitsui Set To Acquire Controlling Stake in Yes Bank",
+   "why": "Two-way for SUMICHEM, YESBANK (M&A); reported by 2 sources.",
+   "sources": "Bloomberg.com (via Google News), Nasdaq (via Google News)",
+   "time": "28 Dec 13:38",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2pYckZqWjBNbTlmQnFyRFB4V0JjdU1reER0TUI0cWJYa3VkaHJ5NUhDeWw3dTIzU2tNNEZRcmlORzRKRklpQUl2eTl4ZFZCZW1YUEZNeURyMG9KSE1pNEhQUDVhb1dlT1EweXQxZk5oSTY3RkNyOC1NdG93Nm5iVmRwYnlfNXhwQXJhcHdycm96cE13UjlmdEVkUHktQ2xtNmxFUVprN205UDJqOGJTNA?oc=5"
+  },
+  {
+   "#": 9,
+   "impact": 0.715,
    "sentiment": "🟢 Bullish",
    "stocks": "NTPCGREEN",
    "sectors": "—",
@@ -144,8 +158,8 @@
    "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece"
   },
   {
-   "#": 9,
-   "impact": 0.74,
+   "#": 10,
+   "impact": 0.683,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres, Broad market",
@@ -158,8 +172,8 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5"
   },
   {
-   "#": 10,
-   "impact": 0.739,
+   "#": 11,
+   "impact": 0.674,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Exporters, Metals, Auto parts",
@@ -172,8 +186,8 @@
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms"
   },
   {
-   "#": 11,
-   "impact": 0.725,
+   "#": 12,
+   "impact": 0.668,
    "sentiment": "🟢 Bullish",
    "stocks": "VAML",
    "sectors": "—",
@@ -186,22 +200,64 @@
    "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-share-buyback-last-day-to-buy-for-eligibility-today-record-date-on-december-29-11798427329716.html"
   },
   {
-   "#": 12,
-   "impact": 0.707,
+   "#": 13,
+   "impact": 0.599,
+   "sentiment": "🟡 Two-way",
+   "stocks": "DALBHARAT, DALMIASUG",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Dalmia Bharat Sugar DALMIASUG Promoter Stake Sale Dec 2026",
+   "summary": "Dalmia Bharat Sugar DALMIASUG Promoter Stake Sale Dec 2026",
+   "why": "Two-way for DALBHARAT, DALMIASUG (block/stake deal).",
+   "sources": "Kalkine India (via Google News)",
+   "time": "28 Dec 15:10",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEpNMk0zV1J2dkZrdmxtd1E1ZXowaHVfWDUxUi1laEN0NHdQMWtTcVNWTXBJMk8wNkl3Z0ozaHB3c0U3T1hiME9udm9PU2JrX0dYcWljM09laFkzUWpoRHBNendJNEhIWVp5ckg0MGRwQ29abWNlM2hqc3VFa1ppRDRuMW9lMHBGZkFTbmpQRHd0aHZ2VzRZNzNvSFFTYmZySlVZTVJoNTJmNkowUHFVQVo5eTJ3RUM2RDhZTA?oc=5"
+  },
+  {
+   "#": 14,
+   "impact": 0.597,
+   "sentiment": "🟢 Bullish",
+   "stocks": "HAZOOR, TNPL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Small-cap stock under ₹50 with 1:10 stock split history jumps 10% following Sensex, Nifty rebound; do you own?",
+   "summary": "Hazoor Multi Projects shares surged over 14% after the company secured a one-year, ₹132.75 crore NHAI contract to collect tolls and maintain facilities at a Tamil Nadu plaza.",
+   "why": "Bullish for HAZOOR, TNPL (shareholder payout); reported by 2 sources.",
+   "sources": "Mint Markets, Livemint (via Google News)",
+   "time": "28 Dec 14:42",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-50-with-1-10-stock-split-history-jumps-10-following-sensex-nifty-rebound-do-you-own-11798445844385.html"
+  },
+  {
+   "#": 15,
+   "impact": 0.592,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "US markets today: Lockheed Martin, Boeing, RTX Corp and other defence stocks in focus amid ease in US-Iran war",
-   "summary": "US markets today: On Thursday, Lockheed Martin gained 0.68% to close at $624.79, while Northrop Grumman advanced 0.63% to $582.24.",
+   "headline": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
+   "summary": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
    "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "28 Dec 08:10",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-lockheed-martin-boeing-rtx-corp-and-other-defence-stocks-in-focus-after-trump-pauses-attack-on-iran-11798424229119.html"
+   "sources": "News18 (via Google News)",
+   "time": "28 Dec 15:15",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5"
   },
   {
-   "#": 13,
-   "impact": 0.609,
+   "#": 16,
+   "impact": 0.579,
+   "sentiment": "🟡 Two-way",
+   "stocks": "DATAPATTNS, BHARATFORG, BEML",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Data Patterns, Bharat Forge, BEML: Defence stocks gain after securing lowest bid for AMCA stealth fighter jet",
+   "summary": "Data Patterns, Bharat Forge, BEML: Defence stocks gain after securing lowest bid for AMCA stealth fighter jet",
+   "why": "Two-way for DATAPATTNS, BHARATFORG, BEML (pending bid).",
+   "sources": "Upstox (via Google News)",
+   "time": "28 Dec 08:08",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMUJDNE5Ga1NJZ0sxN1FTek5mME02ZVNNcXN0VnZDY0RjUkxsZHJyblNxWnZDbW9kY1FncUt2ZVdod1VBTjQwUWg2anRuOERvTXpBSHhaNkVELWpEZC1mUWdTQXRSeU9ZRUxnamlHeG9NQlV6d012OHdBOEVqMzlsdWZFeUN0UFhSWThSTVhOWFl3cEdXS1dDUy1ucWNCb1FXWTUtVmNYZkpVbld2d0NsUGJtWFZWMHZES2pUazgyOVY3UHM0UG03R29BMFV5SUhkSVJCSXE4MGd0T0kxc0dybGh0bmI4VVNwbEk1enZCdzYwRTk0QTNJUVVLWVl4UQ?oc=5"
+  },
+  {
+   "#": 17,
+   "impact": 0.56,
    "sentiment": "🟢 Bullish",
    "stocks": "IRCTC",
    "sectors": "—",
@@ -214,8 +270,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-to-meet-today-to-announce-cash-reward-for-shareholders-record-date-this-week-11798427169302.html"
   },
   {
-   "#": 14,
-   "impact": 0.54,
+   "#": 18,
+   "impact": 0.492,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market",
@@ -228,8 +284,36 @@
    "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-greenply-industries-rises-9-today-despite-sensex-nifty-50-fall-should-you-add-in-your-portfolio-11798438522074.html"
   },
   {
-   "#": 15,
-   "impact": 0.505,
+   "#": 19,
+   "impact": 0.482,
+   "sentiment": "🔴 Bearish",
+   "stocks": "CUPID",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
+   "summary": "Cupid shares fell over 8% on 28 December amid recent profit-taking, despite approval for futures and options trading from 30 December 2026 and a proposed increase in promoter holding.",
+   "why": "Bearish for CUPID (momentum low).",
+   "sources": "Mint Markets",
+   "time": "28 Dec 15:52",
+   "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-8-multibagger-stock-still-up-260-in-2026-key-support-resistance-levels-to-watch-outlook-ahead-11798450835991.html"
+  },
+  {
+   "#": 20,
+   "impact": 0.474,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market",
+   "type": "macro",
+   "headline": "Gold slips below $3,600 as markets price in further Fed tightening",
+   "summary": "Gold slips below $3,600 as markets price in further Fed tightening",
+   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
+   "sources": "VT Markets (via Google News)",
+   "time": "28 Dec 15:17",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSE9BdkIwdGxkVk53STRGekpUSU9kTWp3eENvcjR5M2x6cXZ3dWZrbHlQTTctM2NMYUZTWlNzaWcxN0NUT2dyRTA2SG5LVTZ2V1ZxWHVMOGwwengzdnVQMUM3S1VBQ2VuZWhzc2RHLUlUUWFGR1NyVVN5N1VvbmNabW16ZWhVYnZUbGoya1BPb0c3c0RJbk11Wm9JVEpscWFBMHJ6dTFjNmpxTGpacTBZ?oc=5"
+  },
+  {
+   "#": 21,
+   "impact": 0.462,
    "sentiment": "🔴 Bearish",
    "stocks": "BANKINDIA, MAHSEAMLES, SBIN",
    "sectors": "Affected sector",
@@ -242,8 +326,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html"
   },
   {
-   "#": 16,
-   "impact": 0.492,
+   "#": 22,
+   "impact": 0.451,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Large caps, Banks",
@@ -256,50 +340,36 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGwzdzBlbHJGSTFyeWhyRVZlNktWR3AzT0FuSVNXVUpISk1CV0Y3SkN1Ty1iOWdoNVFKT1NiSmdaYnBqY081cVp5OHFqaVFPNmxodUN5MzZiRUp1eHR1a2k3NlJNdHg3NTBsb1NXUDJuNV9YS21lZnB6YnhVamV2dUx6VkNiaExYcFJuT0ljWjhJdjZvb0Roc0QzTzZnTWhtQmFrbmlYeXAwZHlzZ2IzOWZjd1cybmV0UGdON0NEUE9SZ2NZR0taTDdUQUFodHFfcHU2bNIB2gFBVV95cUxNWDRsVktVTy1Lc2w0Yk81bW5XX0hvM0w3ZDh2eEZrMllHMmptSGR6YnUwc3gzSzRmbHlIVzdaT2x1LWROLUVwVmprMzA2NDVSdXZ1MVNkS2VyM21TMThJS1JjYkNhWTVqQkZJVDZ3eFpIMzJON1FhaVBFS2hGcEk0ckY0UTdhSi1KeThLRDRJMm9NRmRHZlktWnRlMFdRcXpnTktmOTNjVXlyUlZxMnhhcjdMMlcyZ1ctNkZfSURlbFI2Ry1LVXJ0ekZCOF9Hem5nbDdqdTQ3dVkzQQ?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.471,
-   "sentiment": "🔴 Bearish",
-   "stocks": "HUBTOWN",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
-   "summary": "Hubtown in a BSE filing said it received a notice from an Investigating Officer under Section 212(4) of the Companies Act, 2013.",
-   "why": "Bearish for HUBTOWN (momentum low).",
-   "sources": "Business Standard Markets",
-   "time": "28 Dec 12:55",
-   "url": "https://www.business-standard.com/markets/news/hubtown-stock-tanks-51-in-four-days-nears-52-week-low-here-s-why-126122800369_1.html"
+   "#": 23,
+   "impact": 0.441,
+   "sentiment": "🟢 Bullish",
+   "stocks": "—",
+   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "type": "macro",
+   "headline": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again",
+   "summary": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again",
+   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
+   "sources": "TradingKey (via Google News)",
+   "time": "28 Dec 07:01",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkJYd1JkQXpUOFBBTVF6U195ZVlsV1RmY3djR2RWWmlYMVh5eDZKV1B2UTEtejBlTmV2amNDTjBGWWVpMHlOTmxZcEdWSXpCWmVsUFE4eVc3dUlYLU1pYUlrNVYzcEd1Zk44WFFWSmZXamw2T3ZJcmhEVTJQamR0Qy0zcVNCQ01UWFN1bEIybDZoQnBMdkF2ZFJYSy1TX0NxZWh4Zg?oc=5"
   },
   {
-   "#": 18,
-   "impact": 0.455,
+   "#": 24,
+   "impact": 0.44,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
    "type": "macro",
-   "headline": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
-   "summary": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
+   "headline": "Trump escalates criticism of Fed as markets price in more rate hikes",
+   "summary": "Trump escalates criticism of Fed as markets price in more rate hikes",
    "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "Business Recorder (via Google News)",
-   "time": "28 Dec 11:54",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlRvTnlvNkI4cnJrbmJlRUtvUTlKNXZwdE9DdTJuVHc5T0R4VUp0WHdodlJERGJpVmlhRnE5TnozdDNvSzFQcHB2VDBDSlg3dWZqTWVINVFUaWQ0YnZsYXhKMWVMenZUTU9jNGx3TFF1eTQ3ckVNV085X01hbFh6b0JteDBJS3lTSDNvNFpFb2VCbXZiQ0xN0gFWQVVfeXFMTzZVTVB3LXlWSUY0SGhEdml5Z3lPR0k3RzZkOUY4OS1PUEdvczA5RXh1WldoVUR0cGR4RkpOeFBnNDJodFhyVktuSHRrUHFKa3pxUmgyaUE?oc=5"
+   "sources": "Traders Union (via Google News)",
+   "time": "28 Dec 13:25",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVh2X182WW5VMDFvd0RxVXBqLXpRVzdndl9yOGNtbXRCRlJURlN4WTVnR0lqSVNfWlBnQi0yRHhTSDlvcUZIeXljdUFMQkZwZDZSeWFVMGpScDc4QkE0dXBFM0JpQWpobnk3TGNwZzlxWEloRy1OWTF1VWp5Zk9ieVZCSXJ5aEZjQU1j?oc=5"
   },
   {
-   "#": 19,
-   "impact": 0.428,
-   "sentiment": "🔴 Bearish",
-   "stocks": "SVATANTRA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?",
-   "summary": "Svatantra Microfin share price fell 10% to crack below the IPO level of ₹100 and also breacked the ₹100-mark. The Ananya Birla-owned Svatantra Microfin made a flat Dalal Street listing last week at ₹112.&nbsp;",
-   "why": "Bearish for SVATANTRA (momentum low).",
-   "sources": "Mint Markets",
-   "time": "28 Dec 10:30",
-   "url": "https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html"
-  },
-  {
-   "#": 20,
-   "impact": 0.414,
+   "#": 25,
+   "impact": 0.44,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "IT, Metals, Broad market",
@@ -308,78 +378,8 @@
    "summary": "What Signals Will Fed Minutes Send as Markets Bet on Consecutive Rate Hikes in 1Q 2027?",
    "why": "Bullish for IT, Metals, Broad market (Fed dovish).",
    "sources": "TradingKey (via Google News)",
-   "time": "28 Dec 09:26",
+   "time": "28 Dec 13:26",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3l4WEZiVnVFbHVnZldmZWxUZkt0dV93NDRId09NVjZSaEZnTVI2ZWN2SFI1ZFhtRGFtR25COG9fUnM0c0J4WUtGY083Uzhnb3ZrazFTbEVWTjRXZ2taTkZJanJEQ2tXbTR6YUsxdlJRcTktemwxdHhzbzhXZVRUMTFuYWVXN2ZCQnIxVlctOUZTRTY2eFU0NEdVN1RLeFBIOVNyQnJ0aW9xSnU4VHpZNGRuYUphQUxEc2J6Mi1Ocw?oc=5"
-  },
-  {
-   "#": 21,
-   "impact": 0.389,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion",
-   "summary": "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "EnergyNow.com (via Google News)",
-   "time": "28 Dec 00:11",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5"
-  },
-  {
-   "#": 22,
-   "impact": 0.387,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
-   "summary": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "EnergyNow.com (via Google News)",
-   "time": "27 Dec 23:57",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5"
-  },
-  {
-   "#": 23,
-   "impact": 0.381,
-   "sentiment": "🟢 Bullish",
-   "stocks": "LT",
-   "sectors": "—",
-   "type": "news",
-   "headline": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
-   "summary": "L&T's Vyoma.AI has unveiled LTN Compute, with Nvidia as a founding investor, to establish a gigawatt-scale AI factory in India and serve global demand",
-   "why": "Bullish for LT (expansion).",
-   "sources": "Business Standard Companies",
-   "time": "28 Dec 10:14",
-   "url": "https://www.business-standard.com/companies/news/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-scale-ai-factory-india-126122800204_1.html"
-  },
-  {
-   "#": 24,
-   "impact": 0.364,
-   "sentiment": "🔴 Bearish",
-   "stocks": "BANKINDIA",
-   "sectors": "Broad market, OMCs",
-   "type": "news",
-   "headline": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
-   "summary": "Bank of India shares have fallen nearly 10% in 10 days amid three cyber incident disclosures. The PSU lender has temporarily suspended fund transfers and beneficiary additions across digital banking platforms.",
-   "why": "Bearish for BANKINDIA (geopolitical risk); reported by 2 sources.",
-   "sources": "Mint Markets, Univest (via Google News)",
-   "time": "28 Dec 12:40",
-   "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html"
-  },
-  {
-   "#": 25,
-   "impact": 0.339,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "US markets eye Fed minutes as rate hike clues sought",
-   "summary": "US markets eye Fed minutes as rate hike clues sought",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "China Labour Bulletin (via Google News)",
-   "time": "28 Dec 03:18",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1hkOTVralg3Um8yUWJwYWZGVFpnSlJKMGstYWN4YnlMaFVld0NMUTBBRjVwX0tWdnJwY1FqRC1JNTdQRGw2YWpKalFSR2hWLXV4akVFSlZ0SFVSOHctcU9pbXVocXFPanhYLUNhSGYwVUJaSmNxVml3WlExdnRWUlYwSGpSVGRtNmxkX0FMakZNWVVs?oc=5"
   }
  ],
  "sources": [
@@ -400,18 +400,18 @@
   },
   {
    "source": "Moneycontrol Markets",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 4
   },
   {
    "source": "Moneycontrol Business",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Moneycontrol Results",
-   "status": "failed: ParseError",
-   "items": 0
+   "status": "ok",
+   "items": 15
   },
   {
    "source": "Mint Markets",
@@ -456,12 +456,12 @@
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 45
+   "items": 62
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 7
+   "items": 2
   },
   {
    "source": "BSE filings",
