@@ -1,53 +1,67 @@
 {
- "generated_at": "2026-12-29T14:20:21.378334+05:30",
- "generated_ist": "Tue 29 Dec 2026, 14:20 IST",
+ "generated_at": "2026-12-29T16:18:34.115281+05:30",
+ "generated_ist": "Tue 29 Dec 2026, 16:18 IST",
  "brief": {
   "bullish": 18,
   "bearish": 36,
   "news_tone": -0.33,
   "top_positive": [
-   "HCC",
+   "SOLARINDS",
    "SPMLINFRA",
-   "CANFINHOME",
-   "PREMEXPLN",
-   "DBOL",
-   "DIVISLAB"
+   "MOTILALOFS",
+   "ANGELONE",
+   "BSE",
+   "PREMEXPLN"
   ],
   "top_negative": [
-   "VOGL",
-   "ASTRON",
-   "VEDL",
    "VAML",
-   "ASIANPAINT",
+   "VOGL",
+   "VEDL",
+   "AMBER",
+   "KIRLFER",
    "CYIENTDLM"
   ],
   "macro_themes": [
    "strike",
    "geopolitical risk",
    "Fed hawkish",
-   "positive open cue",
-   "tariff / sanctions risk",
-   "rupee weak"
+   "rupee weak",
+   "rupee strong",
+   "positive open cue"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 2.128,
-   "sentiment": "🔴 Bearish",
-   "stocks": "ASTRON",
+   "impact": 1.551,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SOLARINDS",
    "sectors": "—",
-   "type": "filing",
-   "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-   "summary": "Notice of Ninth Meeting of Committee of Creditors scheduled on 29 December 2026",
-   "why": "Bearish for ASTRON (red flag).",
-   "sources": "NSE filing",
-   "time": "29 Dec 13:33",
-   "url": "https://nsearchives.nseindia.in/corporate/ASTRON_29122026133002_Intimation.pdf"
+   "type": "news",
+   "headline": "Solar Industries Secures ₹3,400 Crore Defence Export Orders; Shares Rise 0.66% to ₹19,810",
+   "summary": "Solar Industries Secures ₹3,400 Crore Defence Export Orders; Shares Rise 0.66% to ₹19,810",
+   "why": "Bullish for SOLARINDS (order win).",
+   "sources": "HDFC Sky (via Google News)",
+   "time": "29 Dec 15:34",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT28yUE9oVGpUV0U3WWc2M3pNV3UwRHVHVFhKWUxzR0tGM3pFRnlpQTVyeHB6Xy1pM2lwdjJESjYxOFBBWlFLdkMyRms1RjItMjdDdlNtQkRQNm5iVVotTnh3TlY3aXpJZUpFaGNTOHVOTlhUMjRyMVpEeUlPeHNKaVN2U0tuemxSR2dTZWdmVFVqUnJPeU9XLXpBMjE0Q1hsem9tcWhSb2lUa0hqcG53ekdPT0h1aXo2dG9J?oc=5"
   },
   {
    "#": 2,
-   "impact": 1.56,
+   "impact": 1.54,
+   "sentiment": "🟢 Bullish",
+   "stocks": "BSE, ANGELONE, MOTILALOFS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
+   "summary": "Capital market stocks: Motilal Oswal has shared a positive outlook on capital market stocks, including BSE, NSE, Groww and Angel One. The brokerage has raised its earnings estimates and shared revised target prices for each stock.",
+   "why": "Bullish for BSE, ANGELONE, MOTILALOFS (broker upgrade); reported by 3 sources.",
+   "sources": "Mint Markets, Livemint (via Google News), NDTV Profit (via Google News)",
+   "time": "29 Dec 15:24",
+   "url": "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
+  },
+  {
+   "#": 3,
+   "impact": 1.455,
    "sentiment": "🔴 Bearish",
    "stocks": "VEDL, VAML, VOGL",
    "sectors": "—",
@@ -60,22 +74,8 @@
    "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html"
   },
   {
-   "#": 3,
-   "impact": 1.415,
-   "sentiment": "🟢 Bullish",
-   "stocks": "HCC",
-   "sectors": "—",
-   "type": "news",
-   "headline": "HCC Secures ₹375 Crore Order from Adani Group; Shares Rise 1.82% to ₹14.53",
-   "summary": "HCC Secures ₹375 Crore Order from Adani Group; Shares Rise 1.82% to ₹14.53",
-   "why": "Bullish for HCC (order win).",
-   "sources": "HDFC Sky (via Google News)",
-   "time": "29 Dec 11:20",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUxZNGxkYjFtUDBocklaVWJtNFJCWkNpckdPZjBPS2xENEpZVTZORmRZWU9uSnIzcEFBekd5Mk9ZczNIWUlEakR6ZzlEcm5xX1RBSS1Fa1JpUVdMNGM1ZnR6anNWRjlFc1NPMDlPZFRLMnZBMkliS25oeG14VVFiSmtLS2c4aVNwZlcySFVyVktTR0VTaGNVUmViTW9fV2xycU5TdkcxZVNiQQ?oc=5"
-  },
-  {
    "#": 4,
-   "impact": 1.41,
+   "impact": 1.309,
    "sentiment": "🟢 Bullish",
    "stocks": "SPMLINFRA",
    "sectors": "—",
@@ -89,49 +89,7 @@
   },
   {
    "#": 5,
-   "impact": 1.408,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Exporters, Metals, Auto parts, Broad market, OMCs",
-   "type": "macro",
-   "headline": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-   "summary": "US markets today: USA Rare Earth shares jumped 13.13% to close at $6.89, while Critical Metals surged 19.39% to $3.51.",
-   "why": "Bearish for Exporters, Metals, Auto parts, Broad market, OMCs (tariff / sanctions risk, geopolitical risk).",
-   "sources": "Mint Markets",
-   "time": "29 Dec 08:01",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-mp-materials-and-other-rare-earth-stocks-jump-after-escalation-in-us-china-trade-war-11798510455088.html"
-  },
-  {
-   "#": 6,
-   "impact": 1.33,
-   "sentiment": "🟢 Bullish",
-   "stocks": "CANFINHOME, VAML",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
-   "summary": "Dividend, buyback record date today: December 29 is the record date for Can Fin Homes’ ₹8.50 interim dividend and Vedanta Aluminium Metal’s first-ever ₹3,400 crore buyback",
-   "why": "Bullish for CANFINHOME, VAML (buyback, shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "29 Dec 08:51",
-   "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html"
-  },
-  {
-   "#": 7,
-   "impact": 1.07,
-   "sentiment": "🔴 Bearish",
-   "stocks": "ASIANPAINT",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Asian Paints Limited: Action(s) taken or orders passed",
-   "summary": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
-   "why": "Bearish for ASIANPAINT (red flag).",
-   "sources": "NSE filing",
-   "time": "29 Dec 13:41",
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
-  },
-  {
-   "#": 8,
-   "impact": 1.023,
+   "impact": 0.952,
    "sentiment": "🔴 Bearish",
    "stocks": "VOGL",
    "sectors": "—",
@@ -144,22 +102,8 @@
    "url": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html"
   },
   {
-   "#": 9,
-   "impact": 0.979,
-   "sentiment": "🟢 Bullish",
-   "stocks": "DBOL",
-   "sectors": "—",
-   "type": "filing",
-   "headline": "Dhampur Bio Organics Limited: Public Announcement - Buyback of Shares",
-   "summary": "Dhampur Bio Organics Limited has informed the Exchange about public Announcement - Buyback of Shares along with the certified true copy of special resolution passed by the shareholders of the Company via Postal Ballot.",
-   "why": "Bullish for DBOL (buyback).",
-   "sources": "NSE filing",
-   "time": "29 Dec 14:04",
-   "url": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026135631_PublicAnnouncement_DBOtoSE.pdf"
-  },
-  {
-   "#": 10,
-   "impact": 0.925,
+   "#": 6,
+   "impact": 0.856,
    "sentiment": "🟢 Bullish",
    "stocks": "PREMEXPLN",
    "sectors": "—",
@@ -172,36 +116,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/premier-explosives-shares-rally-13-on-new-order-from-defence-ministry-multibagger-stock-up-1-150-in-5-years-buy-11798518790375.html"
   },
   {
-   "#": 11,
-   "impact": 0.903,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "Oil edges up as Hormuz attacks stoke supply concern",
-   "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop.",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
-   "sources": "ET Markets, Business Standard Markets",
-   "time": "29 Dec 07:37",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
-  },
-  {
-   "#": 12,
-   "impact": 0.896,
-   "sentiment": "🟢 Bullish",
-   "stocks": "INDIGOPNTS",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Emkay upgrades IndiGo to Buy, raises December 2027 target price by 30%",
-   "summary": "The brokerage cited higher airfares, capacity constraints across the industry and a shrinking presence of competitors as key factors supporting its outlook.",
-   "why": "Bullish for INDIGOPNTS (broker upgrade).",
-   "sources": "Business Standard Markets",
-   "time": "29 Dec 11:39",
-   "url": "https://www.business-standard.com/markets/news/emkay-upgrades-indigo-to-buy-raises-december-2027-target-price-by-30-126122900296_1.html"
-  },
-  {
-   "#": 13,
-   "impact": 0.877,
+   "#": 7,
+   "impact": 0.815,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters), Importers, Broad market, OMCs",
@@ -214,8 +130,36 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms"
   },
   {
-   "#": 14,
-   "impact": 0.839,
+   "#": 8,
+   "impact": 0.81,
+   "sentiment": "🔴 Bearish",
+   "stocks": "AMBER",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Amber Enterprises Q2FY27 Results: Net loss widens to ₹66 cr; H1 PAT ₹69 cr",
+   "summary": "Amber Enterprises Q2FY27 Results: Net loss widens to ₹66 cr; H1 PAT ₹69 cr",
+   "why": "Bearish for AMBER (loss widens).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "29 Dec 05:23",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWhpSVExWUtlUGN1NkZtSy1OQjJ0RDk0ZDRTOEVab3QzWVVMamRucWI4akxkYVlqZy11X3ctZFFLbGhSRzRJdHM4Y0lSaDljdXBQa0hpYWQwWW5vckNRejlEM2RyaUlEZVVOZ2tFamZjc3RVMGdNTHVtOUllWWhPdzd5MVpodzVQQl9VQXl0SXM1Y2FSTzhVaUFBbW5BMjBfYVl1R0JWZTBXaUZhWG9ubG1wcE1ZOFpFZlYxWkFLcw?oc=5"
+  },
+  {
+   "#": 9,
+   "impact": 0.807,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Importers (+IT, Pharma exporters), Broad market",
+   "type": "macro",
+   "headline": "Sensex closes 337 points down, Nifty falls 0.46% as rising crude and rupee depreciation drag markets",
+   "summary": "Sensex closes 337 points down, Nifty falls 0.46% as rising crude and rupee depreciation drag markets",
+   "why": "Bearish for Importers (+IT, Pharma exporters), Broad market (rupee weak, negative open cue).",
+   "sources": "The Tribune (via Google News)",
+   "time": "29 Dec 15:57",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUldjbUIyeG9Ba3JtQ1ZMX050MExMcGdUbVN4S0JoS1RKQWtmaGdCRjBDaW9IYktiNXpvRVg5QVptM1l5MXZjVTlad2F5NEt2UFdjekdlRVdzYnpZX2JYLWxFeGpxQ3JxSmVuNnR0T21xUUVWbkI4UGJUSjlsRGhoT3RJVVBHeUlvOHFLZ1R0RUQ0dkdnX3BNVng4V2MxanBvd2phMHNpSjNjcUFodHBTV0xOTklKVzVSWklYWjY4MlpWbm1xOVVibEh2SmFwLWl3M3otWTJrMVdTa1RocEJKUlBPTFhhWUZQT1lKZ0hmMjBOR05vSkdtclpB0gH6AUFVX3lxTE1SV2NtQjJ4b0Frcm1DVkxfTnQwTExwZ1RtU3hLQmhLVEpBa2ZoZ0JGMENpb0hiS2I1em9FWDlBWm0zWXkxdmNVOVp3YXk0S3ZQV2N6R2VFV3NiellfYlgtbEV4anFDcnFKZW42dHRPbXFRRVZuQjhQYlRKOWxEaGhPdElVUEd5SW84cUtnVHRFRDR2R2dfcE1WeDhXYzFqcG93amEwc2lKM2NxQWh0cFNXTE5OSUpXNVJaSVhaNjgyWlZubXE5VWJsSHZKYXAtaXczei1ZMmsxV1NrVGhwQkpSUE9MWGFZRlBPWUpnSGYyME5HTm9KR21yWkE?oc=5"
+  },
+  {
+   "#": 10,
+   "impact": 0.776,
    "sentiment": "🔴 Bearish",
    "stocks": "KIRLFER",
    "sectors": "Broad market, OMCs",
@@ -228,8 +172,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html"
   },
   {
-   "#": 15,
-   "impact": 0.825,
+   "#": 11,
+   "impact": 0.772,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Large caps, Banks, Broad market, OMCs",
@@ -242,22 +186,22 @@
    "url": "https://www.thehindubusinessline.com/markets/markets-likely-to-open-flat-as-hormuz-tanker-attacks-lift-crude-above-91/article71867316.ece"
   },
   {
-   "#": 16,
-   "impact": 0.794,
-   "sentiment": "🟢 Bullish",
-   "stocks": "—",
-   "sectors": "OMCs, Paints, Aviation, Tyres",
+   "#": 12,
+   "impact": 0.768,
+   "sentiment": "🔴 Bearish",
+   "stocks": "DOLLAR",
+   "sectors": "Affected sector",
    "type": "macro",
-   "headline": "Crude oil prices fall as prospects of US-Iran talks offset supply risks",
-   "summary": "Expectations of possible US-Iran negotiations could exert further downward pressure on oil prices, says Praveen Singh, Head of Commodities, Mirae Asset Sharekhan.",
-   "why": "Bullish for OMCs, Paints, Aviation, Tyres (crude down).",
-   "sources": "Business Standard Markets",
-   "time": "29 Dec 11:15",
-   "url": "https://www.business-standard.com/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html"
+   "headline": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+   "summary": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+   "why": "Bearish for DOLLAR (strike); reported by 4 sources.",
+   "sources": "Bloomberg (via Google News), Investing.com South Africa (via Google News), The Economic Times (via Google News), BigGo Finance (via Google News)",
+   "time": "29 Dec 15:48",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5"
   },
   {
-   "#": 17,
-   "impact": 0.785,
+   "#": 13,
+   "impact": 0.727,
    "sentiment": "🔴 Bearish",
    "stocks": "VAML",
    "sectors": "—",
@@ -270,22 +214,8 @@
    "url": "https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html"
   },
   {
-   "#": 18,
-   "impact": 0.772,
-   "sentiment": "🔴 Bearish",
-   "stocks": "DOLLAR",
-   "sectors": "Affected sector",
-   "type": "macro",
-   "headline": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-   "summary": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-   "why": "Bearish for DOLLAR (strike); reported by 4 sources.",
-   "sources": "Bloomberg.com (via Google News), The Economic Times (via Google News), BigGo Finance (via Google News), www.tmgm.com (via Google News)",
-   "time": "29 Dec 13:57",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5"
-  },
-  {
-   "#": 19,
-   "impact": 0.734,
+   "#": 14,
+   "impact": 0.683,
    "sentiment": "🔴 Bearish",
    "stocks": "AGARIND, VAML",
    "sectors": "—",
@@ -298,22 +228,8 @@
    "url": "https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html"
   },
   {
-   "#": 20,
-   "impact": 0.733,
-   "sentiment": "🟢 Bullish",
-   "stocks": "IRCON",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history",
-   "summary": "Ircon International declared an interim dividend of ₹2 per equity share for FY27, payable within 30 days. December 30 is the last day to buy shares for eligibility ahead of the December 31 record date.",
-   "why": "Bullish for IRCON (shareholder payout).",
-   "sources": "Mint Markets",
-   "time": "29 Dec 13:48",
-   "url": "https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html"
-  },
-  {
-   "#": 21,
-   "impact": 0.732,
+   "#": 15,
+   "impact": 0.678,
    "sentiment": "🟡 Two-way",
    "stocks": "YESBANK",
    "sectors": "—",
@@ -326,36 +242,22 @@
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece"
   },
   {
-   "#": 22,
-   "impact": 0.729,
+   "#": 16,
+   "impact": 0.676,
    "sentiment": "🟢 Bullish",
-   "stocks": "RVNL",
+   "stocks": "IRCON",
    "sectors": "—",
    "type": "news",
-   "headline": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
-   "summary": "RVNL dividend 2026 record date: RVNL shares are in focus as the last date to buy the stock to qualify for the ₹1 interim dividend is approaching. The railway PSU has fixed December 31 as the record date for the dividend",
-   "why": "Bullish for RVNL (shareholder payout).",
+   "headline": "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history",
+   "summary": "Ircon International declared an interim dividend of ₹2 per equity share for FY27, payable within 30 days. December 30 is the last day to buy shares for eligibility ahead of the December 31 record date.",
+   "why": "Bullish for IRCON (shareholder payout).",
    "sources": "Mint Markets",
-   "time": "29 Dec 13:40",
-   "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html"
+   "time": "29 Dec 13:48",
+   "url": "https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html"
   },
   {
-   "#": 23,
-   "impact": 0.723,
-   "sentiment": "🟢 Bullish",
-   "stocks": "BAJAJHCARE",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
-   "summary": "Bajaj Healthcare shares surged 10 per cent to a fresh 52-week high, driven by strong volumes and Vijay Kedia's recent 2.9 per cent stake purchase.",
-   "why": "Bullish for BAJAJHCARE (momentum high).",
-   "sources": "Business Standard Markets",
-   "time": "29 Dec 13:29",
-   "url": "https://www.business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html"
-  },
-  {
-   "#": 24,
-   "impact": 0.718,
+   "#": 17,
+   "impact": 0.675,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs, Affected sector",
@@ -368,8 +270,36 @@
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRWkxTWJDazZiLW1XdnBXY21kdjkzS1FBRWlOOGtHa1NqdTBfZjdZbk9Lc0llQ3I1eUJqRExMRndSMEFlUmhyR1l5dU9sU3R6OW5LeDFMMEMwUGJXYktkY21Pb3NoREZFY3ZtZ2VGcHhhcjZzNUhFMk0zcDA2U09IYThxVXpIenhRWEc2T2J3ZzJUNFdZeU5NQU5IRGo5alktTUlmRzVva1BrMmphZVhUY2FmdTBsdEpLQk5KLTNIRDRNWkVHSE5xQThwSFV5d1p6b0p6RDJRTlMzZ2l1Y0J2S2xPazdRUDBYQ2c0TXl5SXdJd0w3UnY2YVp1eWJFV3ZoMWhTTVNoN3hRWWU1bmh3RVd2X2NvNU1MQU5nNHlR0gGmAkFVX3lxTFBoV2Z6RzN2ejBmcTE1YTNha3IwS1R4emk3Q2toYk95Z0E0VHk2czg4X0xEZjRleGRWTlZ1Mkd4bldhOEZSZWVmcDdEZWprLTloLWdUaHJ2Ul9nUWVLYThaMnNOaDdCalpiQkVNX200b2Fic1RoS29pN3hqRWhoVll5MTFnNW9pb190ckwyOS0zOGVnRFE4bjdpVkRhZFdUdVVNT0NFQjJOQ2tUUzkzMjBaZk9SUmMzV2ItS0NDWWN5eUwtWTJ4Z2FOZHhiNWhrSk1xZkFiR0pQUjQ5XzQzTWE2aDN0eXBzZ2VNdXVHZkxja1pveml3WDFiamhFSFhuRjZMZld1Q2M0YmcwQ1k1S2JjRzVKTkhEdW5WU1prTDVRaWlWUEpQZw?oc=5"
   },
   {
-   "#": 25,
-   "impact": 0.671,
+   "#": 18,
+   "impact": 0.673,
+   "sentiment": "🟢 Bullish",
+   "stocks": "RVNL",
+   "sectors": "—",
+   "type": "news",
+   "headline": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
+   "summary": "RVNL dividend 2026 record date: RVNL shares are in focus as the last date to buy the stock to qualify for the ₹1 interim dividend is approaching. The railway PSU has fixed December 31 as the record date for the dividend",
+   "why": "Bullish for RVNL (shareholder payout).",
+   "sources": "Mint Markets",
+   "time": "29 Dec 13:40",
+   "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html"
+  },
+  {
+   "#": 19,
+   "impact": 0.651,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Oil edges up as Hormuz attacks stoke supply concern",
+   "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop.",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "ET Markets",
+   "time": "29 Dec 07:37",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+  },
+  {
+   "#": 20,
+   "impact": 0.623,
    "sentiment": "🟢 Bullish",
    "stocks": "DIVISLAB",
    "sectors": "—",
@@ -380,6 +310,76 @@
    "sources": "Mint Markets",
    "time": "29 Dec 11:39",
    "url": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html"
+  },
+  {
+   "#": 21,
+   "impact": 0.59,
+   "sentiment": "🔴 Bearish",
+   "stocks": "CYIENTDLM",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
+   "summary": "Why Cyient DLM is down today: Cyient DLM shares have crashed 42% in just three days, erasing ₹1,790 crore in its market cap. Notably, Cyient DLM has cut its revenue guidance, triggering a sell-off in the stoc.",
+   "why": "Bearish for CYIENTDLM (momentum low).",
+   "sources": "Mint Markets",
+   "time": "29 Dec 10:09",
+   "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html"
+  },
+  {
+   "#": 22,
+   "impact": 0.59,
+   "sentiment": "🔴 Bearish",
+   "stocks": "INDIGOPNTS",
+   "sectors": "—",
+   "type": "news",
+   "headline": "IndiGo shares edge up amid weather disruption, tax order",
+   "summary": "Fog in Delhi forced several flight cancellations and delays on Tuesday morning, while IndiGo cautioned Dharamshala and Leh passengers about snow-related disruption",
+   "why": "Bearish for INDIGOPNTS (project delay).",
+   "sources": "BusinessLine Markets",
+   "time": "29 Dec 13:01",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-edge-up-amid-weather-disruption-tax-order/article71867848.ece"
+  },
+  {
+   "#": 23,
+   "impact": 0.587,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Cuba strikes, tankers ablaze, yet oil slips: Strong dollar trumps war fears",
+   "summary": "Cuba strikes, tankers ablaze, yet oil slips: Strong dollar trumps war fears",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
+   "sources": "Dailyhunt (via Google News)",
+   "time": "29 Dec 14:37",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR19mV2hCV3ZLNk1QemJKbjl5WU9tOWRtQk82Vzk5OUpMNHN2M3NINmM1b3BoX1JicmtWaEVXekE4bzdubWpYQ1lySW96alVYejJsWXpVaXU3ZDVkaktkdHJPeHAwdnIzaHN5eXBYbk5yZ2dGVTYzUHA0clNSaXFxZmZWTGV1S1JlZXFmNGZtUjZ5NzYyU0RHbUVpTkVkcXhJRGJCS085dnNROXc4MHpqcVhLSDNqMWk2VG5kWVFjREdFdUpYMVRLb3pLOXRRM0szeHI0NUtOMHJGaU5zQUlqWDBzOVJwZFByekFXczBaSUF4R2trUzRhdkd6OURXUlU?oc=5"
+  },
+  {
+   "#": 24,
+   "impact": 0.585,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "Broad market, OMCs",
+   "type": "macro",
+   "headline": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "summary": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "why": "Bearish for Broad market, OMCs (geopolitical risk); reported by 2 sources.",
+   "sources": "Reuters (via Google News), Yahoo Finance (via Google News)",
+   "time": "29 Dec 07:16",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+  },
+  {
+   "#": 25,
+   "impact": 0.585,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
+   "sectors": "IT, Metals, Broad market, Affected sector",
+   "type": "macro",
+   "headline": "Wall Street Slips as Cuba Strike, Fed Hikes Pressure Markets",
+   "summary": "Wall Street Slips as Cuba Strike, Fed Hikes Pressure Markets",
+   "why": "Bearish for IT, Metals, Broad market, Affected sector (Fed hawkish, strike, strike).",
+   "sources": "Eurasia Business News (via Google News)",
+   "time": "29 Dec 06:02",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWRmMTZKeE1kaktnMW5wd0RHTjZDbXZTeUNiNy1yUFJNMWwtbm5vV0FfZXh2UVVsR0VwS0dVSGJfTEVBUUFXZkhfeFlQaXlSeWI5SmJjQ2ZieEpIQzhmTjhEaENya2Z6SzFCOHFfa0wyVEhZYzNySXRNR1U3aEN5YTl6S2R1M0xLZHc0Vlo2Q2VYaG96UjRqbWJEM3Z5eWlESlNKZVhoSW91YVktUUJ1ejdmdU10am9NTmFIc2F4VXFjWWZ1ZHpBZFRSaw?oc=5"
   }
  ],
  "sources": [
@@ -425,13 +425,13 @@
   },
   {
    "source": "Business Standard Markets",
-   "status": "ok",
-   "items": 35
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "Business Standard Companies",
-   "status": "ok",
-   "items": 35
+   "status": "failed: HTTPError",
+   "items": 0
   },
   {
    "source": "BusinessLine Markets",
@@ -451,17 +451,17 @@
   {
    "source": "Google News · Results/orders",
    "status": "ok",
-   "items": 50
+   "items": 54
   },
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 81
+   "items": 84
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 8
+   "items": 2
   },
   {
    "source": "BSE filings",
