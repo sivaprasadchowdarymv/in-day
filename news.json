@@ -1,39 +1,53 @@
 {
- "generated_at": "2027-01-01T14:24:27.321092+05:30",
- "generated_ist": "Fri 01 Jan 2027, 14:24 IST",
+ "generated_at": "2027-01-01T16:26:28.507897+05:30",
+ "generated_ist": "Fri 01 Jan 2027, 16:26 IST",
  "brief": {
-  "bullish": 14,
-  "bearish": 24,
-  "news_tone": -0.26,
+  "bullish": 15,
+  "bearish": 23,
+  "news_tone": -0.21,
   "top_positive": [
+   "HUHTAMAKI",
    "HIRECT",
    "TEJASNET",
    "KAMAHOLD",
    "IRCTC",
-   "BEL",
-   "HAL"
+   "JTLIND"
   ],
   "top_negative": [
    "RVNL",
    "CUPID",
+   "TREEHOUSE",
    "STARCEMENT",
    "JBMA",
-   "PATANJALI",
-   "YESBANK"
+   "PATANJALI"
   ],
   "macro_themes": [
    "tariff / sanctions risk",
-   "geopolitical risk",
    "crude up",
-   "Fed hawkish",
    "rupee weak",
-   "positive open cue"
+   "geopolitical risk",
+   "Fed hawkish",
+   "negative open cue"
   ]
  },
  "news": [
   {
    "#": 1,
-   "impact": 1.617,
+   "impact": 1.55,
+   "sentiment": "🟢 Bullish",
+   "stocks": "HUHTAMAKI",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Huhtamaki India receives ₹84.97 crore transfer pricing adjustment order",
+   "summary": "Huhtamaki India receives ₹84.97 crore transfer pricing adjustment order",
+   "why": "Bullish for HUHTAMAKI (order win).",
+   "sources": "scanx.trade (via Google News)",
+   "time": "01 Jan 15:41",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUllEQlZjYjFHTnFiSGk3bHhaVVJvbVR4Nm9nekhEYV9laHpVQmRSR2taMVhXWm11OWhaY1ZKU2JWMG4yZDljYmRrc1htZEdqQVVfSGFsN18zdERxYmVqZVQ4S0trOEp6NUpTRmN1eEJEODhRSjBaVV9rWmVmaENsN2Q1eDdqTjhaOFFyWU9xcHRkb1lBdTRoZ1VpNUVHNU9TWjBIc3JlTXBRU01YR0ZLNUNKajJuVXpkZkZ1VWU4cWtERk9EVGc?oc=5"
+  },
+  {
+   "#": 2,
+   "impact": 1.493,
    "sentiment": "🟢 Bullish",
    "stocks": "HIRECT",
    "sectors": "—",
@@ -46,8 +60,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html"
   },
   {
-   "#": 2,
-   "impact": 1.33,
+   "#": 3,
+   "impact": 1.24,
    "sentiment": "🟢 Bullish",
    "stocks": "IRCTC, KAMAHOLD",
    "sectors": "—",
@@ -60,8 +74,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html"
   },
   {
-   "#": 3,
-   "impact": 1.167,
+   "#": 4,
+   "impact": 1.182,
+   "sentiment": "🟢 Bullish",
+   "stocks": "JTLIND",
+   "sectors": "—",
+   "type": "news",
+   "headline": "JTL Industries shares gain Q3 sales volume rises 21%; 9-month sales hit record high",
+   "summary": "JTL Industries shares gain Q3 sales volume rises 21%; 9-month sales hit record high",
+   "why": "Bullish for JTLIND (sales growth, momentum high).",
+   "sources": "IndiaIPO (via Google News)",
+   "time": "01 Jan 16:04",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzlYQ1B4YkRNZVJwRDZCVXJMcVRFaFdDcTRXb1NnTjZWeFB0dE1Ua3VqM3V2djNYWkhsZFdVMllsZWxQWm5IcFdVbW9SV0E3U1B1UWFMU0FWZEZ4WU41WnRRV2Q3SE1hZnB3VnRzMzNaUm5DUFpuaWszYkFwR21ySjJPMDZDUmJfZ3JOanBFNUpkeHJEbDVQcjFyb1A3RWM3MUd6akUwSGE1UHpVcFBOYUpkNGV6R3ZP?oc=5"
+  },
+  {
+   "#": 5,
+   "impact": 1.095,
    "sentiment": "🟢 Bullish",
    "stocks": "TEJASNET",
    "sectors": "—",
@@ -74,8 +102,8 @@
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNXJ4RHJaeXQyMEgwTEJYN3RESlhwaFd4b3lYeXJZaVFBY0dwWmo0SnpMTHFxNkdINXBwQldVLWtZUEpVUTNqaENDTzFndmk3SHhIbUhiTF9EbzJ0VVVIVlVja2VrSng5R2R4Ym1zR3htajc5NHVYNllaUjYxaTU2Vm1qRjVDSWd2Sm5yY1pLT09fNDZBVU9QRUVLcXN1Wmo0VGd0WWpwVlFMUTZVejR0dkx6S2RGbGVacHZfVFpCY19YSlJxaWJfR093MlZpMEtjQUxKWllGbC1lYkwxdUl2U19jalBmdlltS1Racmwxd2xpR2Nxc3dpMWhGTW5rdG9Ua3NhZ2lmYUtKZE5rYXA4Mk5B?oc=5"
   },
   {
-   "#": 4,
-   "impact": 1.132,
+   "#": 6,
+   "impact": 1.049,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters), Exporters, Metals, Auto parts",
@@ -88,8 +116,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms"
   },
   {
-   "#": 5,
-   "impact": 0.999,
+   "#": 7,
+   "impact": 0.921,
    "sentiment": "🟢 Bullish",
    "stocks": "TCS, SCPL, SHUKRAMED",
    "sectors": "—",
@@ -102,8 +130,22 @@
    "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html"
   },
   {
-   "#": 6,
+   "#": 8,
    "impact": 0.854,
+   "sentiment": "🟡 Two-way",
+   "stocks": "WORTHPERI",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Worth Peripherals Limited: General Updates",
+   "summary": "Worth Peripherals Limited has informed the Exchange about General Updates about acquisition of securities under regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015",
+   "why": "Two-way for WORTHPERI (M&A).",
+   "sources": "NSE filing",
+   "time": "01 Jan 15:43",
+   "url": "https://nsearchives.nseindia.in/corporate/WORTH_01012027153440_Intimation.pdf"
+  },
+  {
+   "#": 9,
+   "impact": 0.804,
    "sentiment": "🟢 Bullish",
    "stocks": "HAL, BEL",
    "sectors": "—",
@@ -116,8 +158,22 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVVFbGppbXZSUTlnMXVPTWd3Ym5Obkg0dTJ3b0xzOEFZZWVfTHJrLW94MWhWRWtOTENzd1g2dFZGM1kxSjg2MUw5ZnFOY29uelRDT3BMMmdnVElVSWRVSDdlR2dhSGJCU0Y3Z1B1cEtkN0tqRHA4RzRHOF91R3AyOVVzSDF5ZURjdGdjeEtwQVUwV2RIMmtnSzhmMUlURWFrZE1ZMDZxamMydS1QZEgtMXBXNHNQQ0tWVFFtckJJam0tSUtHUkx4YXNYang4US1GcWdueWNnbkhqTFNBZ3FyYmZwakw3UdIB7AFBVV95cUxORXFESXBWZHJSdDF5Zzg5VGs3c2hwZEVGUW5ZOGVPX0dXZDdIQlFwVERjbE5IS182MmltQnBkOVk3SnBFZmFFR25LdzV2NG0xbVBLZUxtbDhrLXpsQlhFc2cyMElTSGpzQWpNOU1lS1NwUjBjSGN2UjZSMHZCTG9zX1hyb0trVXhXQWtDbmotRG13dW1ZVTVxSFRvU3RvbmxIWWI2UHNyS3RKWlA0UGxNa1ZCLWhpSnpfeGdHLVRjM3FJRlktR0hyLUh0UEFTWERaWjlETEtuQ1RESl9UR3dYc0YxbEViMkVvYlNxNg?oc=5"
   },
   {
-   "#": 7,
-   "impact": 0.737,
+   "#": 10,
+   "impact": 0.76,
+   "sentiment": "🟢 Bullish",
+   "stocks": "UNITDSPR",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Stock to buy in 2027: Brokerage gives a buy rating on this midcap stock, sees up to 28% returns; check target price",
+   "summary": "Stock to buy in 2027: Elara Capital has a buy rating on United Spirits, with a target price of ₹1,730, implying nearly 28 per cent upside.",
+   "why": "Bullish for UNITDSPR (ESG/cert, sales growth).",
+   "sources": "Mint Markets",
+   "time": "01 Jan 15:14",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-in-2027-buy-rating-midcap-stock-28-percent-returns-united-spirits-share-price-target-11798789704569.html"
+  },
+  {
+   "#": 11,
+   "impact": 0.681,
    "sentiment": "🟢 Bullish",
    "stocks": "EICHERMOT, M&M",
    "sectors": "—",
@@ -130,22 +186,50 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWUFSNXFkdmdSYVFtck5rbUxkX05xSVlGNXd2OUVNV2dOUXN2bHNMYTVna1Q5dlJfcGRtRUFWajZXenhTY05vMDNVTjE0TlZHdUxRLWczMHFXcFphWFZmb0hDX3RFWWZ6bTJDWC1mWGJGZ0VQUjhuX2FuOUJlenI5M3VYMi0tbTZzUTFmRUctaXZnUlhWWEtNYjNBQnF0QkFRR0l5MGFleUJRX29nekY3cWYzeWhBSEM3ZkNvanJPcTN2VER2b1RmU1pzU0RpdWMweTRudHllYjJiSzdBMzBMOTY0TU5TdGJvUEtnU2hpeVc5NDdRNE9tSTFR0gH_AUFVX3lxTE5UQlZVQjJYUlVnZ0xJekVOeG1jN2pEUDI5SUNFZVBkU0pIbWRhRVFjWXpEMDlmVlRJNFdXSVN1R0NMeWE3Z0JvUHd1ck1XVGxYcEdMZzNmRzVrd29PdFpwNC01X1ViaHM4cERVRFE0dTVQT2pDUmdPNU83OHI5dm9mMm1saHNoQ3B1OG1PN0FFOXhCVk1kbVY5VHhBdERXNkFJelBFT2ZWLVRNU1ExOUpqdmRjMEpfakpPQnJCN2lLUGdHM3RxZVU3Njc5RVRhS244ckFwNnlMTmpFLWs2Y3NYWnR1eEZQeWE4dTZTajRwaml4QVpCcUFLMWFscktNYw?oc=5"
   },
   {
-   "#": 8,
-   "impact": 0.672,
+   "#": 12,
+   "impact": 0.656,
+   "sentiment": "🔴 Bearish",
+   "stocks": "TREEHOUSE",
+   "sectors": "—",
+   "type": "filing",
+   "headline": "Tree House Education & Accessories Limited: Resignation of Director/KMP/SMP",
+   "summary": "Tree House Education & Accessories Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "why": "Bearish for TREEHOUSE (board change).",
+   "sources": "NSE filing",
+   "time": "01 Jan 16:17",
+   "url": "https://nsearchives.nseindia.in/corporate/TREEHOUSE_ROID_106685_KMP_Doc.zip"
+  },
+  {
+   "#": 13,
+   "impact": 0.626,
+   "sentiment": "🟢 Bullish",
+   "stocks": "SMLMAH",
+   "sectors": "—",
+   "type": "news",
+   "headline": "SML Mahindra shares gain nearly 5% as December sales grow 18%",
+   "summary": "SML Mahindra shares gain nearly 5% as December sales grow 18%",
+   "why": "Bullish for SMLMAH (sales growth).",
+   "sources": "Business Standard (via Google News)",
+   "time": "01 Jan 10:08",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjZXeXk3Vlg0YndiTGN2U2NNcndRZ3RwZnd6akhqM2Nub09KVno0UkZPWkVBLW9JVzd5SXRMd3NZUVFWSkVCM19lSjFlek5yel9Yd1IwMWphaDVJdE9tcHhaczhQX3hYd01uS18tY0poY0t1RVh6TFdWSG9mT202ZzJLbTBMMml1eW1tUkpuV19FRzl1NWlBUGh2a2Vnck5Xb1pwYWRIX2FwSjZXc1RveEM1aEhONGJmNjNHRzI4Skd4U0ZL0gHKAUFVX3lxTE5pQmV3U05faE1CWmtIYWdFZjFmYzd4ZjJmTDlNN2JBajlPZ3JkdnFuNC1JckJQX0JYQWxFMFV5bERwTi1Xb3YwdlpQU1pFXzRyMTZycWcxUlpPSzR6MlgwQ2tLYV96YW9uTDNXbFBSMVV4YWMza08zSmpWSGQ4cnd4YmlQSDBOOVFfTTBPak9iOFNURVZMTnJaYVVZemE2N1puQVJ6aEhnZ3lKNG1jNzBVbjV0Q1VuQVZpWWlMdktSYVFTWUZjT2ZPN1E?oc=5"
+  },
+  {
+   "#": 14,
+   "impact": 0.62,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Broad market, OMCs",
    "type": "macro",
-   "headline": "Stock Market Today: Sensex and Nifty Volatile; High Oil Prices and Geopolitical Worries Affect Sentiment",
-   "summary": "Stock Market Today: Sensex and Nifty Volatile; High Oil Prices and Geopolitical Worries Affect Sentiment",
+   "headline": "Share Market Today: Sensex Today and Nifty Volatile; High Oil Prices and Geopolitical Worries Affect Sentiment",
+   "summary": "Share Market Today: Sensex Today and Nifty Volatile; High Oil Prices and Geopolitical Worries Affect Sentiment",
    "why": "Bearish for Broad market, OMCs (geopolitical risk).",
    "sources": "Kotak Neo (via Google News)",
    "time": "01 Jan 12:45",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNDY4QlFEMWQzNGs0Y1B5TnBoTzlWSHlrV1ZyYUkyLUZHOThvOUN2ZnA2R2J6QWxnOXl1WE40SVRXRnpZc293WFVyX2JrdXY5RElCbkN1aWk1MjIzd0pfUjdUN1FzaUZZVkZTS2VCU21KdWNkY1MyUUdmMF9rMUVQX01adFUyQ1lJQ0M3SWlhT01Gc3FEMnkyQjZSWmpZMDFKTWpTanRPTG9pUldiWkpxMGIzVVJIUkc5YktBZ3ZDNEZ3ekExNjM5RmU1cUlSNzZqTEpCWHcyVEttSDhVVXc?oc=5"
   },
   {
-   "#": 9,
-   "impact": 0.641,
+   "#": 15,
+   "impact": 0.591,
    "sentiment": "🔴 Bearish",
    "stocks": "RVNL",
    "sectors": "—",
@@ -158,8 +242,8 @@
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece"
   },
   {
-   "#": 10,
-   "impact": 0.622,
+   "#": 16,
+   "impact": 0.579,
    "sentiment": "🔴 Bearish",
    "stocks": "CUPID",
    "sectors": "—",
@@ -172,8 +256,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html"
   },
   {
-   "#": 11,
-   "impact": 0.612,
+   "#": 17,
+   "impact": 0.568,
    "sentiment": "🟢 Bullish",
    "stocks": "—",
    "sectors": "Rate-sensitives, FMCG",
@@ -186,8 +270,22 @@
    "url": "https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms"
   },
   {
-   "#": 12,
-   "impact": 0.595,
+   "#": 18,
+   "impact": 0.561,
+   "sentiment": "🟢 Bullish",
+   "stocks": "MEESHO",
+   "sectors": "—",
+   "type": "news",
+   "headline": "Meesho shares hit record high on earnings hopes",
+   "summary": "The shares have gained 9.27% in one week, 10.47% in one month and 60.37% over one year, compared with the NIFTY 200’s 1.81% decline over the year",
+   "why": "Bullish for MEESHO (momentum high); reported by 2 sources.",
+   "sources": "BusinessLine Markets, Kotak Neo (via Google News)",
+   "time": "01 Jan 15:27",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece"
+  },
+  {
+   "#": 19,
+   "impact": 0.554,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -200,22 +298,22 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGxDUl9kWVlLWVgxRkZkZ3FQYjVLcVFpdzE4MmxabkZCdnEyQXNEMUVMZTNfZGRGR0NnaFVLaFd6REhzaDdGeXBoNkdqNVVnd3ZrbWRhMXVuejhvTkpsaGdsQ3JkeDBKYzk5WGE1aU53NVBKQlRaSnJWRDZkMFVfNE5tY2hCd2tzVEpEcHZYOXpGRnVGT2I0a0NySDZKTlQ4aGF5YlExaUVWa2Z3VjFfZ2luRXlIelRFZ01LQWZaV3I2TzDSAcgBQVVfeXFMT3h0SXo3alh1Rnh2Z3N5TXB6bnA0UkZJSktsOWU5TkpGaUdrQmo1bVVUN1ZlaFEtTHliMzZFMXRsVVNtbi1xTjljckNkcUNvbjdRTUtLN3lDTUdJOER4ZzRVQWMzd2ZuS2dtc1ZCb0MyTk10Wk1KQzF0akM4bVpHTkdZNXhySk8wSWJWNEVaTjJ5dUJRa1ByUk81NWd3SlRtWDZ2U1lkQ2hvT25JcUx1SFNsTlRIMDY2eEtsWlBPQ1gwTTNDa0l0Yzg?oc=5"
   },
   {
-   "#": 13,
-   "impact": 0.582,
-   "sentiment": "🟢 Bullish",
-   "stocks": "VAML",
+   "#": 20,
+   "impact": 0.501,
+   "sentiment": "🔴 Bearish",
+   "stocks": "—",
    "sectors": "—",
    "type": "news",
-   "headline": "Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7",
-   "summary": "Company to repurchase 8 crore shares at ₹425 each via tender offer; India’s largest aluminium producer plans capacity doubling to 60 lakh TPA",
-   "why": "Bullish for VAML (buyback, expansion).",
-   "sources": "BusinessLine Markets",
-   "time": "31 Dec 22:07",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece"
+   "headline": "SpiceJet delays overdue June-quarter results amid funding crisis",
+   "summary": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31.",
+   "why": "Bearish for broad market (project delay, board change); reported by 4 sources.",
+   "sources": "ET Markets, ET Stocks, Mint Companies, The Economic Times (via Google News)",
+   "time": "01 Jan 07:22",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
   },
   {
-   "#": 14,
-   "impact": 0.524,
+   "#": 21,
+   "impact": 0.485,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Affected financials",
@@ -228,8 +326,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms"
   },
   {
-   "#": 15,
-   "impact": 0.501,
+   "#": 22,
+   "impact": 0.467,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -242,8 +340,8 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFlLM0RqdXRNTGl2ajA0VTdqMjVSWnNkQmtGYlotX1VFQ2NaTG10RUxUbllRV2IwMVdPczFfV3hmY21JUk1ScmMtdU1MeXZQbGNBTGpWdGlQUnE5NVBVNjlfOVBkaFlQZUtDOC1QYW1uX0FGSTNvUmhvaDdhTEt4Y0tDeXRXUlpUUkhZckdPWndZeVY4UkpzU29ZNFkyQVI3SjhHamdxcU00b0pCVHNueWxDdVcxbjRiNURleUpkU2tTSzVIbG9HNVd3?oc=5"
   },
   {
-   "#": 16,
-   "impact": 0.493,
+   "#": 23,
+   "impact": 0.458,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "Importers (+IT, Pharma exporters), Importers",
@@ -256,8 +354,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"
   },
   {
-   "#": 17,
-   "impact": 0.477,
+   "#": 24,
+   "impact": 0.439,
    "sentiment": "🔴 Bearish",
    "stocks": "STARCEMENT",
    "sectors": "—",
@@ -270,8 +368,8 @@
    "url": "https://www.livemint.com/market/stock-market-news/star-cement-shares-rally-14-after-recent-crash-biggest-1-day-surge-in-over-5-years-what-triggered-the-turnaround-11798788731286.html"
   },
   {
-   "#": 18,
-   "impact": 0.464,
+   "#": 25,
+   "impact": 0.435,
    "sentiment": "🔴 Bearish",
    "stocks": "—",
    "sectors": "OMCs, Paints, Aviation, Tyres",
@@ -282,104 +380,6 @@
    "sources": "The Financial Express (via Google News)",
    "time": "01 Jan 06:18",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcS1USmJKbVlabmJXSl9QSERUeUlySmZKUElpb0pnYmI2V29LTHdCV0lScTk3aWV2V1BDem1tbEpkTFhnbElmZ3c1ODlEM05nSjlEaVBzQmVjVXJNZzdzYm8wT3JyZ1plMlhRdGhFY3k5dVRnY3lNY2t5aEFWZUZMQm1CR1h2Mlkwb0drRTRya0gzZ0lrWmpXNXVwWHkxQXJLdkhjWlowS3lIemdrdFhXVXhuS3hqa0NXM0M4cnN1di1LVVpNbl9xSmJCY1JTUlFLVkE3UktvcW5Kd1hIVmh4SGptTHV0aTMzOWlsdWlsV2M3Y1RhVFHSAfwBQVVfeXFMUE5WZmdXN3oxQ3BlaUpuT0otRWU5d1psNklZQWQ2X19SOGNWSU1hOVFkdUd0WFZjak9nVXNsVm44OXBCYjlQS0lTdFg2cVdoRXhEYW53VElCa29DOGtJSTRJTFA5SzlxTVBuUnZSNXdKaVZSNlpoam1MM05LVlRJazJEOTJUMlpHV2ZpWGF6Sll3c2JaWE5WQ0s5d1hyeFVHNnVldHZ0cldzWXpCSnZaNEF5amlVaW5wVG9BOHlyVHBMdmlhazBkQVQ2d25CQ2dfMkNEeEZ5VzVSMHMyaTl0NHZ1NFFBZWtHWERzbHF6WXRBTVdPLVp6TUkyQXk5?oc=5"
-  },
-  {
-   "#": 19,
-   "impact": 0.459,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "Broad market, OMCs",
-   "type": "macro",
-   "headline": "2026 was India’s warmest year on record",
-   "summary": "IMD sees warmer-than-usual temperatures in January, but above-normal rains in north-western parts as 2026 ends with 14 per cent rain deficit",
-   "why": "Bearish for Broad market, OMCs (geopolitical risk).",
-   "sources": "BusinessLine Markets",
-   "time": "31 Dec 20:30",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece"
-  },
-  {
-   "#": 20,
-   "impact": 0.451,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "—",
-   "type": "news",
-   "headline": "SpiceJet delays overdue June-quarter results amid funding crisis",
-   "summary": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31.",
-   "why": "Bearish for broad market (project delay, board change); reported by 3 sources.",
-   "sources": "ET Markets, ET Stocks, Mint Companies",
-   "time": "01 Jan 07:22",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
-  },
-  {
-   "#": 21,
-   "impact": 0.449,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
-   "summary": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "The Economic Times (via Google News)",
-   "time": "01 Jan 11:35",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
-  },
-  {
-   "#": 22,
-   "impact": 0.448,
-   "sentiment": "🔴 Bearish",
-   "stocks": "—",
-   "sectors": "IT, Metals, Broad market",
-   "type": "macro",
-   "headline": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-   "summary": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013",
-   "why": "Bearish for IT, Metals, Broad market (Fed hawkish).",
-   "sources": "Mint Markets",
-   "time": "01 Jan 00:32",
-   "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html"
-  },
-  {
-   "#": 23,
-   "impact": 0.442,
-   "sentiment": "🟢 Bullish",
-   "stocks": "M&M, EICHERMOT, TMCV, HEROMOTOCO",
-   "sectors": "Broad market, OMCs",
-   "type": "news",
-   "headline": "M&M, Eicher Motors, Tata Motors CV: HSBC Warns Auto Stocks May Lag Market In FY28, Upgrades Hero MotoCorp To 'Buy'",
-   "summary": "M&M, Eicher Motors, Tata Motors CV: HSBC Warns Auto Stocks May Lag Market In FY28, Upgrades Hero MotoCorp To 'Buy'",
-   "why": "Bullish for M&M, EICHERMOT, TMCV, HEROMOTOCO (broker upgrade, geopolitical risk).",
-   "sources": "NDTV Profit (via Google News)",
-   "time": "01 Jan 08:20",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQc0F4Q2JoNm5DZmRYUGppdXVMTnBONVVJYmozNktwMlFRcFZCY3dYQnQtMm5hR2Z3X2RKWlA1VWxuWnM4c01fWXgtZ0tTZ080Ml84QzItdDZoZHBTVDlkQnBMdkxibnZUTWEwT0c5cWFINDYtbk14cENrY25XcHFGanpSeWdzS2c1UWVMV3ZiOHFaNmFvbmhZLWlDX0VvTDBYNFc3SW5fMFBCNE5POTR2eGVmVERQU0pIaFhBY1pDZEpwczhIOUFmU3Ztd2Jxajc4V3JjQnYwV2VSQzBTTlJwcVlNVzdzT3V1TzBoM2VCN21BazQ1S3BzaU9aN05QOTBVX05HZzdlNGphWGZwLTFZSUVFRE1GemphTlRwTmVSMNIBpwJBVV95cUxNRHJGQlNvbGdfRF9idzZLOGdJT1ZLNW1rLVlBQ3VGb0taM3ZaY2NRS253VzZOQ2ZsMmNKQllZdEwwRE14dm1OeWlwU1FXazVjREcwOHNuQ25MTlN4UmJUM3NuNUI0SnJBeEhzMDh1bGhVT0RuaERLUnhkZFNrSVpBNWxWQzRuSDBrZmZ0VmRRWVZ2eEQ2VVlPeWZKTWRRekZqR2prZHhSZWlmTWh2emxCa0twd1ZsNHpSWVk2R0FhWjJwN2pZeWw1bVAySHBSWTZuOGJpV294Rmg0TkZwaU1JRk14cnZaWUNHNWg2NWd5SUYwWVBBU2FGNnpraUhoelZmTVI5S3BuRUhINmV5cWFoLXMtTFlja2NYdVhMZTlnWjJJUlZQbGxJ?oc=5"
-  },
-  {
-   "#": 24,
-   "impact": 0.44,
-   "sentiment": "🟢 Bullish",
-   "stocks": "POLYCAB",
-   "sectors": "—",
-   "type": "news",
-   "headline": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
-   "summary": "Polycab’s 25–30% share-price decline reflects valuation compression and concerns over copper-led destocking, slower volume growth, and new competition from UltraTech, rather than weakening reported results.&nbsp;",
-   "why": "Bullish for POLYCAB (sales growth).",
-   "sources": "Mint Markets",
-   "time": "01 Jan 11:16",
-   "url": "https://www.livemint.com/market/shares-of-polycab-have-corrected-25-30-from-recent-peak-what-lies-ahead-for-investors-11798697637947.html"
-  },
-  {
-   "#": 25,
-   "impact": 0.428,
-   "sentiment": "🔴 Bearish",
-   "stocks": "JBMA",
-   "sectors": "—",
-   "type": "news",
-   "headline": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
-   "summary": "JBM Auto shares surged nearly 8.7% to ₹470.05 in Friday intraday trading as volumes spiked, including an 8,758% jump in the one-week average volume difference. The stock was still down about 35% over six months.",
-   "why": "Bearish for JBMA (sales decline, sales growth).",
-   "sources": "Mint Markets",
-   "time": "01 Jan 10:34",
-   "url": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html"
   }
  ],
  "sources": [
@@ -456,12 +456,12 @@
   {
    "source": "Google News · Global cues",
    "status": "ok",
-   "items": 73
+   "items": 68
   },
   {
    "source": "NSE filings",
    "status": "ok",
-   "items": 16
+   "items": 15
   },
   {
    "source": "BSE filings",
